@@ -1,0 +1,13 @@
+city,true_retention,rule,p_stop,p_wrong
+Mumbai,as assumed (90%),2 consecutive weeks below break-even (4 weeks),0.0,0.0
+Mumbai,as assumed (90%),"Cumulative retention, 8 weeks",0.0,0.0
+Mumbai,10 pp below break-even,2 consecutive weeks below break-even (4 weeks),1.0,0.0
+Mumbai,10 pp below break-even,"Cumulative retention, 8 weeks",1.0,0.0
+Gurugram,as assumed (90%),2 consecutive weeks below break-even (4 weeks),0.37795,0.37795
+Gurugram,as assumed (90%),"Cumulative retention, 8 weeks",0.32965,0.32965
+Gurugram,10 pp below break-even,2 consecutive weeks below break-even (4 weeks),0.9987,0.0012999999999999678
+Gurugram,10 pp below break-even,"Cumulative retention, 8 weeks",1.0,0.0
+Hyderabad,as assumed (90%),2 consecutive weeks below break-even (4 weeks),0.0713,0.0713
+Hyderabad,as assumed (90%),"Cumulative retention, 8 weeks",0.0214,0.0214
+Hyderabad,10 pp below break-even,2 consecutive weeks below break-even (4 weeks),0.9996,0.00039999999999995595
+Hyderabad,10 pp below break-even,"Cumulative retention, 8 weeks",1.0,0.0

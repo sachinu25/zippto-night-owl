@@ -1,0 +1,98 @@
+{
+  "most_profitable_hours_by_cm_per_order": [
+    {
+      "hour_ist": 12,
+      "cm_po": 99.32494481811943,
+      "orders": 8742
+    },
+    {
+      "hour_ist": 13,
+      "cm_po": 98.95578050340704,
+      "orders": 7191
+    },
+    {
+      "hour_ist": 16,
+      "cm_po": 98.89041905721643,
+      "orders": 8931
+    }
+  ],
+  "most_profitable_hours_by_total_cm": [
+    {
+      "hour_ist": 19,
+      "cm": 1296203.3216,
+      "orders": 13255
+    },
+    {
+      "hour_ist": 20,
+      "cm": 1275319.3902,
+      "orders": 13008
+    },
+    {
+      "hour_ist": 21,
+      "cm": 1152999.8444,
+      "orders": 11713
+    }
+  ],
+  "worst_hour": {
+    "hour_ist": 1,
+    "cm_po": -21.8427066926072
+  },
+  "most_loss_making_stores": [
+    {
+      "store_id": "SHYD00",
+      "city": "Hyderabad",
+      "night_cm": -67813.49239999999,
+      "avg_orders_per_night": 22.5,
+      "break_even_orders": 47.51870723615595
+    },
+    {
+      "store_id": "SGUR01",
+      "city": "Gurugram",
+      "night_cm": -67436.81719999999,
+      "avg_orders_per_night": 23.928571428571427,
+      "break_even_orders": 50.22555642273496
+    },
+    {
+      "store_id": "SGUR00",
+      "city": "Gurugram",
+      "night_cm": -67416.6304,
+      "avg_orders_per_night": 22.660714285714285,
+      "break_even_orders": 47.54870934944568
+    },
+    {
+      "store_id": "SHYD02",
+      "city": "Hyderabad",
+      "night_cm": -67020.5756,
+      "avg_orders_per_night": 22.142857142857142,
+      "break_even_orders": 46.16423716631455
+    },
+    {
+      "store_id": "SGUR03",
+      "city": "Gurugram",
+      "night_cm": -66291.6608,
+      "avg_orders_per_night": 23.607142857142858,
+      "break_even_orders": 48.64310968607529
+    }
+  ],
+  "profitable_stores": [
+    "SBEN01"
+  ],
+  "best_city_night": {
+    "city": "Bengaluru",
+    "cm_po": -1.769187964250248
+  },
+  "stores_profitable_if_all_paid": 8,
+  "break_even_orders_blended": 47.21859240663862,
+  "break_even_orders_paid": 37.105582883940166,
+  "marginal_cm_per_extra_night_order": 48.70962650035784,
+  "night_fixed_share_of_cost": 0.5193424048567385,
+  "rider_cost_change_needed_for_break_even_pct": -37.10650778485616,
+  "customer_value": {
+    "customers": 40334,
+    "total_cm": 27362903.985799998,
+    "top10_share_pct": 28.19849549961879,
+    "negative_cm_customers": 912,
+    "night_customers_negative_night_cm_pct": 71.86663693131133
+  },
+  "waived_fee_8wk": 393850.0
+}

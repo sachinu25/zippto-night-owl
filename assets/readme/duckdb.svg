@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="20" role="img" aria-label="SQL DuckDB">
+  <title>SQL DuckDB</title>
+  <rect rx="4" width="106" height="20" fill="#122541"/>
+  <path fill="#175C82" d="M40 0h62q4 0 4 4v12q0 4-4 4H40Z"/>
+  <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" fill="white" text-anchor="middle">
+    <text x="20.0" y="14">SQL</text>
+    <text x="73.0" y="14">DuckDB</text>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+refund_treatment,label,retention,cm,cm_lo95,cm_hi95,p_positive
+none,Official definition (refunds not deducted),0.9,170430.58185320496,120363.27722566528,220201.89915288356,1.0
+margin,Goods margin on refunded amount reversed,0.9,97822.23403228715,50831.24164343467,145182.75312570212,1.0
+full,Refunded amount fully written off,0.9,-159607.36278733064,-204771.98208342545,-114048.5717870582,0.0

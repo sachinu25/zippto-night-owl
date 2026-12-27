@@ -1,0 +1,25 @@
+{
+  "raw_rows": 340249,
+  "raw_distinct_order_ids": 336547,
+  "raw_utc_rows": 102224,
+  "raw_refund_rows": 10128,
+  "duplicate_order_rows_removed": 3579,
+  "duplicate_refund_rows_removed": 123,
+  "duplicate_rows_removed_total": 3702,
+  "duplicates_byte_identical": 1133,
+  "test_rows_removed": 900,
+  "orders_clean_rows": 325642,
+  "cancelled_orders": 8661,
+  "delivered_orders": 316981,
+  "refunds_clean_rows": 10005,
+  "ts_format_by_source": {
+    "IST_NAIVE": {
+      "app": 238025,
+      "legacy_pos": 0
+    },
+    "UTC_ISO_Z": {
+      "app": 0,
+      "legacy_pos": 102224
+    }
+  }
+}

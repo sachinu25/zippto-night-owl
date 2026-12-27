@@ -1,0 +1,12 @@
+kind,group,base_gmv,amount,pct_of_gmv,margin_impact,orders_affected,margin_impact_note
+discount,Night,13940154.260000002,318078.94,2.281746199270538,-69977.3668,5317,22% goods margin on the amount (official CM excludes refunds)
+refund,Night,13940154.260000002,378998.27999999997,2.7187524107068235,-83379.6216,1357,22% goods margin on the amount (official CM excludes refunds)
+discount,Day,83063651.18,1693106.8199999998,2.038324581146831,-372483.50039999996,25832,22% goods margin on the amount (official CM excludes refunds)
+refund,Day,83063651.18,1503782.75,1.8103980846462953,-330832.205,4320,22% goods margin on the amount (official CM excludes refunds)
+discount_by_code,SAVE15,14842280.68,1693106.8199999998,11.407322476265149,-372483.50039999996,25832,22% goods margin on the amount (official CM excludes refunds)
+discount_by_code,NIGHT15,2511379.2,318078.94,12.665508259366009,-69977.3668,5317,22% goods margin on the amount (official CM excludes refunds)
+waived_night_fee,free_delivery arm,7491593.21,393850.0,5.257226186203989,-393850.0,15754,fee revenue forgone (100% margin)
+night_refund_by_city,Bengaluru,4806626.25,133805.16,2.7837645999623954,-29437.1352,466,22% goods margin on the amount (official CM excludes refunds)
+night_refund_by_city,Mumbai,4243680.65,119528.60999999999,2.816625940031561,-26296.294199999997,440,22% goods margin on the amount (official CM excludes refunds)
+night_refund_by_city,Gurugram,2469618.56,67463.41,2.7317340051088697,-14841.950200000001,241,22% goods margin on the amount (official CM excludes refunds)
+night_refund_by_city,Hyderabad,2420228.8,58201.1,2.4047767715184616,-12804.242,210,22% goods margin on the amount (official CM excludes refunds)

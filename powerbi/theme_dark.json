@@ -1,0 +1,41 @@
+{
+  "name": "Zippto Night Owl - Dark",
+  "dataColors": ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"],
+  "background": "#191919",
+  "foreground": "#efefef",
+  "tableAccent": "#338ced",
+  "good": "#0aac23",
+  "neutral": "#383838",
+  "bad": "#dc3c3d",
+  "maximum": "#338ced",
+  "center": "#383838",
+  "minimum": "#eb6263",
+  "null": "#666666",
+  "textClasses": {
+    "callout": {"fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#efefef"},
+    "title": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#efefef"},
+    "header": {"fontSize": 11, "fontFace": "Segoe UI Semibold", "color": "#efefef"},
+    "label": {"fontSize": 10, "fontFace": "Segoe UI", "color": "#9c9c9c"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#191919"}}, "transparency": 0}],
+        "border": [{"show": false}],
+        "dropShadow": [{"show": false}],
+        "visualHeader": [{"show": true, "foreground": {"solid": {"color": "#9c9c9c"}}}],
+        "title": [{"show": true, "fontColor": {"solid": {"color": "#efefef"}}, "fontSize": 12}],
+        "categoryAxis": [{"gridlineShow": false, "labelColor": {"solid": {"color": "#9c9c9c"}}}],
+        "valueAxis": [{"gridlineShow": true, "gridlineColor": {"solid": {"color": "#383838"}}, "gridlineThickness": 1,
+                       "labelColor": {"solid": {"color": "#9c9c9c"}}}],
+        "legend": [{"show": true, "position": "Top", "labelColor": {"solid": {"color": "#9c9c9c"}}}]
+      }
+    },
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#0b0b0b"}}, "transparency": 0}]}},
+    "lineChart": {"*": {"lineStyles": [{"strokeWidth": 2, "showMarker": false}]}},
+    "card": {"*": {"labels": [{"color": {"solid": {"color": "#efefef"}}, "fontSize": 28}],
+                   "categoryLabels": [{"color": {"solid": {"color": "#9c9c9c"}}, "fontSize": 10}]}},
+    "tableEx": {"*": {"grid": [{"gridHorizontal": true, "gridHorizontalColor": {"solid": {"color": "#383838"}}}]}},
+    "pivotTable": {"*": {"grid": [{"gridHorizontal": true, "gridHorizontalColor": {"solid": {"color": "#383838"}}}]}}
+  }
+}

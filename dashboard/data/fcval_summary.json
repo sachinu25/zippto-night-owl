@@ -1,0 +1,19 @@
+{
+  "total": {
+    "model": "ses",
+    "forecast_28d": 14153.558509361688,
+    "lo80": 13755.899406119477,
+    "hi80": 14551.2176126039,
+    "lo95": 13545.403201656682,
+    "hi95": 14761.713817066695,
+    "error_pct": 2.192263663250646,
+    "bias_pct": 1.139079020062268,
+    "origins_used": 22,
+    "last_28d": 14280.0,
+    "inside_80_pct": 81.81818181818183,
+    "inside_95_pct": 95.45454545454545
+  },
+  "clearly_better_than_last_week": 5,
+  "clearly_better_than_mean14": 1,
+  "series": 5
+}

@@ -1,0 +1,33 @@
+claim,sql_value,python_value,difference,match
+night: repeat pairs,20375.0,20375.0,0.0,True
+"night: next order from the same store, %",25.074847,25.074847,0.0,True
+"night: same store if routing were random, %",25.009401,25.009401,0.0,True
+day: repeat pairs,247789.0,247789.0,0.0,True
+"day: next order from the same store, %",14.340427,14.340427,0.0,True
+"day: same store if routing were random, %",14.286857,14.286857,0.0,True
+All earlier orders from stores open at night: customers,8333.0,8333.0,0.0,True
+All earlier orders from stores open at night: night orders each,0.658826,0.658826,0.0,True
+All earlier orders from stores shut at night: customers,4996.0,4996.0,0.0,True
+All earlier orders from stores shut at night: night orders each,0.706165,0.706165,0.0,True
+most orders one store handled in one night hour,36.0,36.0,0.0,True
+"on-time in store-hours with 19+ orders, %",80.507937,80.507937,0.0,True
+"on-time in store-hours with 1-3 orders, %",79.654747,79.654747,0.0,True
+Free delivery: loss-making night orders,3545.0,3545.0,0.0,True
+Free delivery: total loss on them,-49574.693,-49574.693,0.0,True
+"Free delivery: margin per order, basket 200-299",-10.51487,-10.51487,0.0,True
+Pays INR 25: loss-making night orders,447.0,447.0,0.0,True
+Pays INR 25: total loss on them,-2815.7728,-2815.7728,0.0,True
+"Pays INR 25: margin per order, basket 200-299",14.66649,14.66649,0.0,True
+NIGHT15 night orders,5317.0,5317.0,0.0,True
+NIGHT15 discount given,318078.94,318078.94,0.0,True
+same customers: night basket minus day basket,-99.401633,-99.401633,0.0,True
+before launch: active customers,29774.0,29774.0,0.0,True
+"before launch: silent for the next 4 weeks, %",22.109895,22.109895,0.0,True
+"experiment: lift, all 8 weeks, %",14.854998,14.854998,0.0,True
+"experiment: lift, weeks 13-16, %",7.459496,7.459496,0.0,True
+"experiment: lift after the first week, %",36.573467,36.573467,0.0,True
+experiment: fee given up per extra order,193.293529,193.293529,0.0,True
+"plan margin, refunds none, discount share 0",170430.581853,170430.581853,0.0,True
+"plan margin, refunds none, discount share 1",-45388.387568,-45388.387568,0.0,True
+"plan margin, refunds margin, discount share 0",97822.234032,97822.234032,0.0,True
+"plan margin, refunds margin, discount share 1",-117996.735389,-117996.735389,0.0,True

@@ -1,0 +1,23 @@
+{
+  "train_customers": 36244,
+  "test_customers": 37233,
+  "silent_pct": 20.065533263502807,
+  "memoryless": {
+    "window": "Before the night launch (weeks 1-4, then 5-8)",
+    "customers": 29774,
+    "expected_silent_pct": 21.81047488028631,
+    "actual_silent_pct": 22.109894538859407,
+    "excess_pp": 0.2994196585730968,
+    "excess_lo95": -0.1571642020840488,
+    "excess_hi95": 0.7560035192302424,
+    "share_explained_by_chance_pct": 98.64576622902091
+  },
+  "auc_full": 0.7164350678682299,
+  "auc_count_only": 0.7154356273507388,
+  "auc_service": 0.49876350956512167,
+  "top_decile_actual_pct": 41.245972073039745,
+  "significant_drivers": [
+    "Orders in the last 8 weeks (log)",
+    "Different stores used"
+  ]
+}

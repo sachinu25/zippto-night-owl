@@ -1,0 +1,11 @@
+claim,evidence_type,support
+Free delivery increased night orders per assigned user by about 15% over 8 weeks,Causal (randomised ITT),"experiment_outcomes.csv primary row; robust to bootstrap, Poisson, regression adjustment"
+The effect declines over the weeks (novelty),Causal (ITT by week) + statistical trend test,treat x week slope p < 1e-13; weekly CIs include 0 by week 16
+Free delivery reduced night variable CM per assigned user,Causal (randomised ITT),"night variable CM per user -31%, CI excludes 0"
+Free delivery did not change day orders,"Causal (ITT), null result","+0.95%, p = 0.28: absence of evidence, not proof of zero"
+Effect differs by city / cohort,Exploratory subgroup analysis,see experiment_hte.csv and Cochran's Q
+Converted users order more often under free delivery,Descriptive only,"conditions on conversion, which is itself affected by treatment"
+Night customers have an 86% repeat rate,Descriptive,consistent with order frequency alone; not evidence of habit
+Nights lose money because of the fixed store-night cost,Accounting identity on observed data,reconciles to the cost sheet exactly
+Consolidating stores would make Hyderabad/Gurugram break even,Hypothetical model,what-if simulator; demand retention after consolidation was never observed
+Long-term habit or loyalty from free delivery,Not supported,"8 weeks of data; the lift is fading, not compounding"

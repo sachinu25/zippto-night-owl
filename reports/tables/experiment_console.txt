@@ -1,0 +1,99 @@
+{
+ "srm": {
+  "n_treatment": 21098,
+  "n_control": 20902,
+  "share_treatment": 0.5023333333333333,
+  "chi2": 0.9146666666666666,
+  "p_value": 0.33887923920748797,
+  "verdict": "no sample-ratio mismatch"
+ },
+ "assignment": {
+  "assigned_at": [
+   "2026-09-28"
+  ],
+  "unassigned_customers": 0,
+  "invalid_groups": 0
+ },
+ "city_balance_p": 0.49248947810412347,
+ "cohort_balance_p": 0.030828678784935917,
+ "bootstrap_lift_ci_pct": [
+  10.150489277103002,
+  19.670724859676987
+ ],
+ "poisson_rate_ratio": {
+  "rate_ratio": 1.1492899897828994,
+  "ci": [
+   1.1015478660212257,
+   1.1991013022304065
+  ],
+  "p_value": 1.294808646657525e-10
+ },
+ "novelty_early_vs_late": {
+  "lift_weeks_9_10_pct": 31.895009905407168,
+  "lift_weeks_15_16_pct": 3.6650202281824695,
+  "diff_pp": 28.229989677224697,
+  "diff_ci_pp": [
+   21.072408065406858,
+   36.13519967966269
+  ]
+ }
+}
+{'treat_effect_week9': 0.02388339314306799, 'treat_x_week_slope': -0.0033746596603892705, 'slope_ci': [-0.004253899145467387, -0.0024954201753111544], 'slope_p': 5.367675313689427e-14, 'control_week_slope': 0.0004664625394702445, 'control_slope_p': 0.12038224851187926}
+                  metric  treatment_mean  control_mean  std_mean_diff   p_value
+0             pre_orders        3.407574      3.414123      -0.002149  0.825681
+1                pre_gmv     1961.779445   1972.910632      -0.006074  0.533723
+2                 pre_cm      331.398221    333.569227      -0.006823  0.484471
+3             pre_active        0.868187      0.857669       0.030584  0.001728
+4  tenure_days_at_launch      253.617168    256.568797      -0.025550  0.008847
+                                                                   metric  treatment_mean  control_mean  abs_diff   ci_low  ci_high  rel_lift_pct  rel_lift_ci_low  rel_lift_ci_high  p_value  p_holm
+0                                         night_orders_per_user [PRIMARY]          0.7467        0.6501    0.0966   0.0670   0.1262       14.8550           9.9866           19.7234   0.0000  0.0000
+1                                      night conversion (>=1 night order)          0.2153        0.2118    0.0035  -0.0043   0.0114        1.6675          -2.0651            5.4001   0.3773  1.0000
+2                                                    any-order conversion          0.8950        0.8946    0.0004  -0.0055   0.0063        0.0459          -0.6104            0.7022   0.8909  1.0000
+3                                                   total orders per user          4.2006        4.0714    0.1292   0.0635   0.1949        3.1735           1.5357            4.8112   0.0001  0.0013
+4                                                     day orders per user          3.4539        3.4213    0.0326  -0.0260   0.0912        0.9537          -0.7672            2.6747   0.2752  1.0000
+5                       night repeat (>=2 night orders) per assigned user          0.1897        0.1763    0.0134   0.0060   0.0208        7.5935           3.2409           11.9462   0.0004  0.0039
+6                                        night net revenue per user (INR)         76.3569       82.5568   -6.1999  -9.6693  -2.7306       -7.5099         -11.5425           -3.4772   0.0005  0.0042
+7                        night variable CM per user (INR, pre store cost)         27.8211       40.2984  -12.4774 -14.1554 -10.7994      -30.9625         -34.3630          -27.5620   0.0000  0.0000
+8                                        total net revenue per user (INR)        557.3239      557.1441    0.1798  -8.9268   9.2865        0.0323          -1.6025            1.6671   0.9691  1.0000
+9                                        total variable CM per user (INR)        364.3706      371.8357   -7.4650 -13.7719  -1.1581       -2.0076          -3.6869           -0.3283   0.0204  0.1628
+10                          night-active in weeks 13-16 (retention proxy)          0.1760        0.1734    0.0026  -0.0047   0.0099        1.5040          -2.7164            5.7245   0.4816  1.0000
+11                                   night AOV (GMV per night order, INR)        475.5359      474.5427    0.9932  -4.2065   6.1929        0.2093          -0.8876            1.3062   0.7081  1.0000
+12                                night variable CM per night order (INR)         37.2584       61.9853  -24.7269 -25.8681 -23.5857      -39.8916         -41.3898          -38.3933   0.0000  0.0000
+13  returning night user (wk13-16 | active wk9-12) [conditional, not ITT]          0.7888        0.7754    0.0135  -0.0052   0.0322        1.7403          -0.6969            4.1775   0.1578  1.0000
+   week_num  treatment_mean  ...  rel_lift_ci_low  rel_lift_ci_high
+0         9           0.108  ...           26.611            46.536
+1        10           0.100  ...           17.883            36.493
+2        11           0.095  ...            3.847            20.246
+3        12           0.090  ...            5.927            22.920
+4        13           0.088  ...            1.927            18.455
+5        14           0.092  ...            4.209            20.809
+6        15           0.088  ...           -0.661            15.595
+7        16           0.084  ...           -7.496             7.439
+
+[8 rows x 6 columns]
+{
+ "all_users_free_delivery": {
+  "night_orders_8wk": 31361.64565361646,
+  "variable_cm_per_order": 37.25838391519614,
+  "night_variable_cm": 1168484.2339747844,
+  "store_cost": 2060800.0,
+  "night_cm": -892315.7660252156,
+  "night_cm_per_order": -28.45245354407346
+ },
+ "all_users_paid_fee_25": {
+  "night_orders_8wk": 27305.425318151374,
+  "variable_cm_per_order": 61.985281492383535,
+  "night_variable_cm": 1692534.474614869,
+  "store_cost": 2060800.0,
+  "night_cm": -368265.5253851309,
+  "night_cm_per_order": -13.486899438271161
+ },
+ "free_minus_paid_night_cm_8wk": -524050.2406400847,
+ "per_treated_user_8wk": {
+  "incremental_night_orders": 0.0965766746539306,
+  "night_variable_cm_diff": -12.477386681906783,
+  "total_variable_cm_diff": -7.46502986405352,
+  "fee_revenue_forgone_on_baseline_orders": 16.253229356042485
+ },
+ "break_even_lift_pct": 66.3659959956082
+}

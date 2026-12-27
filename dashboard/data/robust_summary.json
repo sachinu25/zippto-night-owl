@@ -1,0 +1,29 @@
+{
+  "all_looks_critical_z": 2.3220503259683034,
+  "randomisation": {
+    "observed_diff": 0.0965766746539306,
+    "shuffles": 200000,
+    "as_extreme": 0,
+    "p_value": 4.9999750001249995e-06,
+    "null_sd": 0.015122512645544197,
+    "largest_shuffled_diff": 0.06771890333865682,
+    "z": 6.38628493277449
+  },
+  "steady_state": {
+    "plateau_pct": 2.1792520935577953,
+    "plateau_upper95": 7.826624588018812,
+    "starting_extra_pct": 33.72393120866632,
+    "half_life_weeks": 1.8121979940212491,
+    "chi2": 5.503331778003923,
+    "dof": 5,
+    "constant_lift_p": 1.730213732402962e-07
+  },
+  "lift_needed_to_pay_pct": 66.3659959956082,
+  "specifications": 17,
+  "full_window_specs": 13,
+  "full_window_min": 1.6675307369645065,
+  "full_window_max": 17.067713377743353,
+  "full_window_excluding_zero": 12,
+  "highest_upper_bound_pct": 23.197915680565877,
+  "any_spec_reaches_break_even": false
+}

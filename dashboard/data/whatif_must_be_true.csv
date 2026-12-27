@@ -1,0 +1,7 @@
+lever,label,unit,setting,break_even,profitable_when,no_effect,cm_now
+demand_retention,Demand that follows after stores close,share,0.9,0.7448748956652014,higher,False,170430.58185320452
+demand_change_pct,Night orders,% change,0.0,-10.73760698676891,higher,False,170430.58185320452
+customer_retention_pct,Customers still ordering,%,100.0,89.262393013231,higher,False,170430.58185320452
+rider_cost_change_pct,Rider cost per order,% change,0.0,11.508335797534336,lower,False,170430.58185320452
+store_cost_per_night,Store cost per night,INR,2300.0,2576.673022488965,lower,False,170430.58185320452
+discount_borne_pct,Share of each discount Zippto bears,%,22.0,83.59600066756916,lower,False,170430.58185320452

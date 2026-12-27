@@ -1,0 +1,29 @@
+{
+  "customers": 42000,
+  "validated_segments": [
+    "Night loyalists",
+    "High-value regulars",
+    "Daytime-only",
+    "Inactive since launch"
+  ],
+  "not_validated": [
+    "Discount-sensitive",
+    "Occasional night shoppers"
+  ],
+  "segment_stability": 0.7950714285714285,
+  "best_silhouette": 0.34793688736709555,
+  "clustering_verdict": "weak, overlapping structure: use rules, not clusters",
+  "build_window": "weeks 1-14 (night: 9-14)",
+  "holdout_window": "weeks 15-16",
+  "poisson_repeat_test": {
+    "night_customers": 8968,
+    "lambda_8wk": 3.1287440338285566,
+    "observed_repeat_rate": 0.8571587867975022,
+    "implied_repeat_rate": 0.8567770400729829,
+    "chi2": 4.593010588564171,
+    "dof": 8,
+    "p_value": 0.8000571750783944,
+    "min_expected_cell": 14.047961931928572,
+    "verdict": "zero-truncated Poisson fits (no evidence of misfit): repeat rate is what frequency alone produces"
+  }
+}

@@ -1,0 +1,37 @@
+# Runs on a clean Linux machine with the exact pinned dependencies and NO raw data, which is what
+# Streamlit Community Cloud gets. Tests that need the raw competition files skip with instructions.
+name: checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ZIPPTO_FORCE_OFFLINE: "1"      # never call a paid API from CI
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0             # the release audit reads the whole history
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - name: Install pinned dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Tests
+        run: python -m pytest -q -rs
+      - name: Pipeline from raw files to answers, on synthetic data
+        run: python scripts/run_demo.py
+      - name: Every dashboard page, and every suggested copilot question
+        run: python scripts/smoke_dashboard.py --ask
+      - name: Copilot evaluation (questions, SQL attacks, sandbox)
+        run: python -m ai_assistant.eval_suite
+      - name: Nothing private in any version of any file
+        run: python scripts/release_audit.py

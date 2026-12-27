@@ -1,0 +1,58 @@
+topic,fact,statement,value,low,high,range_type,unit,evidence,source
+night economics,night_orders,Night orders delivered since launch,29343.0,,,,orders,OBSERVED,answers
+night economics,night_cm_total,Night contribution margin over 8 weeks,-631513.43,,,,INR,OBSERVED,answers
+night economics,night_cm_per_order,Contribution margin per night order,-21.52177452,,,,INR,OBSERVED,answers
+night economics,day_cm_per_order,Contribution margin per day order,97.17427785,,,,INR,OBSERVED,answers
+night economics,break_even_orders,Orders a store-night needs to break even today,47.21859240663862,,,,orders,OBSERVED,intel_summary
+night economics,break_even_orders_paid,Orders a store-night needs if everyone pays INR 25,37.105582883940166,,,,orders,OBSERVED,intel_summary
+night economics,extra_order_margin,Margin of one more night order once a store is open,48.70962650035784,,,,INR,OBSERVED,intel_summary
+experiment,lift,"Extra night orders from free delivery, 8 weeks",14.854997818945147,9.986630841312227,19.723364796578068,95% interval,%,CAUSAL,experiment_outcomes
+experiment,lift_needed,Lift needed for free delivery to pay for itself,66.3659959956082,,,,%,OBSERVED,robust_summary
+experiment,shuffles_as_extreme,"Random re-shuffles as extreme as the result, out of 200,000",0.0,,,,shuffles,CAUSAL,robust_summary
+experiment,half_life,Weeks for the extra orders to halve,1.8121979940212491,,,,weeks,CAUSAL,robust_summary
+experiment,plateau_upper,Highest lasting lift the data allows (95%),7.826624588018812,,,,%,CAUSAL,robust_summary
+experiment,price_per_extra_order_8wk,"Fees given up per extra night order, all 8 weeks",193.29352858010202,151.13050967676557,270.4604512524098,95% interval,INR,CAUSAL,robust_price_of_order
+experiment,price_per_extra_order_4wk,"Fees given up per extra night order, last 4 weeks",360.1433042439348,220.4564266311192,1010.8839990520115,95% interval,INR,CAUSAL,robust_price_of_order
+experiment,margin_paid_order,Margin of a paid night order before store cost,61.985281492383535,,,,INR,OBSERVED,robust_price_of_order
+demand,same_store,Next night order comes from the same store,25.074846625766874,24.480195403187853,25.66949784834589,95% interval,%,OBSERVED,port_routing
+demand,same_store_random,Same store if orders were routed at random,25.009400502225787,,,,%,OBSERVED,port_routing
+demand,as_if_closure,"Night demand of customers whose usual stores are shut at night, against customers whose stores are open",105.5627471003316,98.39922664699937,112.72626755366385,95% interval,%,OBSERVED,port_summary
+demand,assumed_retention,Demand assumed to follow when stores close,90.0,,,,%,JUDGEMENT,port_summary
+demand,later_orders_per_minute,Change in later orders per extra delivery minute,-0.05215346685863863,-0.5761759527171874,0.4718690189999101,95% interval,%,OBSERVED,port_summary
+promise,minutes_now,Average night delivery time with 4 stores,12.51439866407661,,,,minutes,OBSERVED,port_promise
+promise,on_time_now,Night orders within 15 minutes with 4 stores,80.31216985311659,,,,%,OBSERVED,port_promise
+promise,minutes_2_stores,Average night delivery time with 2 stores,16.402123902779817,15.106215489878748,17.698032315680887,range of two travel-time assumptions,minutes,HYPOTHETICAL,port_promise
+promise,on_time_2_stores,Night orders within 15 minutes with 2 stores,39.05531131786116,28.35088436765157,49.75973826807075,range of two travel-time assumptions,%,HYPOTHETICAL,port_promise
+promise,within_25_2_stores,Night orders within 25 minutes with 2 stores,95.58327369389633,92.3491122243806,98.81743516341206,range of two travel-time assumptions,%,HYPOTHETICAL,port_promise
+capacity,store_hour_record,Most orders one store has handled in a night hour,36.0,,,,orders,OBSERVED,port_summary
+capacity,plan_peak,"Busiest planned store-hour, 95th percentile night",31.0,,,,orders,HYPOTHETICAL,fcval_capacity
+capacity,riders_needed,"Riders needed on a busy night, largest city",38.207531985870354,,,,riders,HYPOTHETICAL,fcval_capacity
+order size,break_even_basket_free,Basket that covers rider and packaging with free delivery,295.45454545454544,,,,INR,OBSERVED,margin_break_even_basket
+order size,break_even_basket_paid,Basket that covers rider and packaging with the INR 25 fee,181.8181818181818,,,,INR,OBSERVED,margin_break_even_basket
+order size,same_customer_gap,"Night basket minus day basket, same customers",-99.40163327544676,-104.46756948850981,-94.3356970623837,95% interval,INR,OBSERVED,margin_summary
+promo code,night15_share,Night orders that use NIGHT15,18.120164945642912,,,,%,OBSERVED,margin_summary
+promo code,night15_discount,NIGHT15 discounts given in 8 weeks,318078.94,,,,INR,OBSERVED,margin_summary
+promo code,night15_must_be_extra,NIGHT15 orders that must be extra for the code to pay,26.02371771431431,,,,%,OBSERVED,margin_summary
+promo code,night15_basket_gap,Basket with NIGHT15 minus basket without a code,-3.3460319839055064,-10.024471759335556,3.3324077915245436,95% interval,INR,OBSERVED,margin_summary
+churn,silent,Customers silent for 4 weeks,22.109894538859407,,,,%,OBSERVED,churn_summary
+churn,silent_by_chance,Silent for 4 weeks if nobody had left,21.81047488028631,,,,%,OBSERVED,churn_summary
+churn,excess,"Silent beyond chance, percentage points",0.2994196585730968,-0.1571642020840488,0.7560035192302424,95% interval,points,OBSERVED,churn_summary
+churn,auc_full,"How well all behaviours rank who goes silent (AUC, 0.5 = coin toss)",0.7164350678682299,,,,AUC,OBSERVED,churn_summary
+churn,auc_count,The same with order count alone (AUC),0.7154356273507388,,,,AUC,OBSERVED,churn_summary
+churn,auc_service,"The same with late, refunded and slow orders alone (AUC)",0.49876350956512167,,,,AUC,OBSERVED,churn_summary
+forecast,orders_28d,Night orders over the next 28 nights,14153.558509361688,13545.403201656682,14761.713817066695,95% interval,orders,FORECAST,fcval_totals
+forecast,typical_error,Typical error of a 4-week total,2.192263663250646,,,,%,OBSERVED,fcval_totals
+forecast,cm_28d_no_change,Night margin over the next 28 nights if nothing changes,-331065.14641223,,,,INR,FORECAST,fcval_scenarios
+forecast,cm_28d_plan,Night margin over the next 28 nights under the plan,99673.13501128182,,,,INR,HYPOTHETICAL,fcval_scenarios
+plan,plan_cm,"Plan margin over 8 weeks, base case",170430.58185320496,120363.27722566528,220201.89915288356,95% interval,INR,HYPOTHETICAL,decision_risk_summary
+plan,plan_conservative,"Plan margin over 8 weeks, conservative case",-207838.34510535022,,,,INR,HYPOTHETICAL,whatif_presets
+plan,plan_optimistic,"Plan margin over 8 weeks, optimistic case",448307.76421086723,,,,INR,HYPOTHETICAL,whatif_presets
+plan,plan_refund_margin,Plan margin if refunds reverse the goods margin,97822.23403228715,,,,INR,HYPOTHETICAL,decision_accounting
+plan,plan_refund_full,Plan margin if refunds are written off in full,-159607.36278733064,,,,INR,HYPOTHETICAL,decision_accounting
+plan,plan_discount_full,Plan margin if Zippto pays the whole discount,-45388.38756811884,,,,INR,HYPOTHETICAL,decision_accounting
+plan,plan_both,Plan margin if refunds reverse margin and Zippto pays the whole discount,-117996.73538903674,,,,INR,HYPOTHETICAL,decision_accounting
+plan,discount_break_even,Share of discounts Zippto can bear before the plan loses money,83.59600066756934,,,,%,HYPOTHETICAL,decision_risk_summary
+plan,gain_vs_4_stores,"Plan margin minus 4 paid stores per city, lowest of 9 accounting views",534133.4619022252,534133.4619022252,571787.9366882276,range over 9 accounting views,INR,HYPOTHETICAL,decision_accounting
+plan,retention_needed,Share of demand that must follow for the plan to break even,74.48748956652014,,,,%,HYPOTHETICAL,whatif_must_be_true
+plan,cost_of_waiting,Margin given up per week by keeping 4 paid stores in every city,66766.68273777814,,,,INR per week,HYPOTHETICAL,decision_cost_of_waiting
+monitor,past_action_line,"City measures past their action line in the latest week, out of 16",6.0,,,,measures,OBSERVED,monitor_status

@@ -1,0 +1,62 @@
+{
+  "causal_day_orders": {
+    "metric": "day orders/user (ITT)",
+    "treatment_mean": 3.4539292823964356,
+    "control_mean": 3.421299397186872,
+    "abs_diff": 0.03262988520956345,
+    "ci_low": -0.025975857290023066,
+    "ci_high": 0.09123562770914996,
+    "p_value": 0.2751700305902763,
+    "rel_lift_pct": 0.9537278507806946,
+    "rel_lift_ci_low": -0.7672329782007717,
+    "rel_lift_ci_high": 2.674688679762161,
+    "cohens_d": 0.010648191348111092,
+    "n_t": 21098,
+    "n_c": 20902
+  },
+  "causal_day_cm": {
+    "metric": "day CM/user (ITT)",
+    "treatment_mean": 336.54957241444686,
+    "control_mean": 331.5372155965936,
+    "abs_diff": 5.012356817853231,
+    "ci_low": -1.068557390553078,
+    "ci_high": 11.09327102625954,
+    "p_value": 0.10619852061643004,
+    "rel_lift_pct": 1.511853445723621,
+    "rel_lift_ci_low": -0.33583335639766,
+    "rel_lift_ci_high": 3.359540247844902,
+    "cohens_d": 0.015763955224801778,
+    "n_t": 21098,
+    "n_c": 20902
+  },
+  "raw_comparison": [
+    {
+      "group": "night adopters",
+      "users": 8968,
+      "pre_day_orders_per_user": 3.4539473684210527,
+      "post_day_orders_per_user": 3.4391168599464765,
+      "pre_day_gmv_per_user": 1991.0788927297058,
+      "post_day_gmv_per_user": 1976.5446788581623,
+      "post_day_cm_per_user": 333.88194382247985,
+      "change_day_orders": -0.01483050847457612
+    },
+    {
+      "group": "non-adopters",
+      "users": 33032,
+      "pre_day_orders_per_user": 3.399128118188423,
+      "post_day_orders_per_user": 3.437303221118915,
+      "pre_day_gmv_per_user": 1960.8684079074837,
+      "post_day_gmv_per_user": 1978.0212672559942,
+      "post_day_cm_per_user": 334.1020975720513,
+      "change_day_orders": 0.03817510293049198
+    }
+  ],
+  "did_day_orders_per_user": -0.034301244397980275,
+  "did_day_orders_ci": [
+    -0.09310682737447469,
+    0.023146986385495862
+  ],
+  "did_day_gmv_per_user": -21.32048074221057,
+  "matched_post_day_orders_gap": -0.030338261970902555,
+  "baseline_post_day_orders_nonadopters": 3.437303221118915
+}

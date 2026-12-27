@@ -1,0 +1,36 @@
+{
+  "conditions": {
+    "night_variable_cm_per_order": 48.70962650035784,
+    "break_even_orders_per_store_night": 47.21859240663862,
+    "actual_avg_orders_per_store_night": 32.74888392857143,
+    "share_store_nights_above_break_even": 0.12053571428571429,
+    "vcm_per_order_control": 61.98528149238354,
+    "break_even_orders_control": 37.105582883940166,
+    "vcm_per_order_free_delivery": 37.25838391519614,
+    "break_even_orders_free_delivery": 61.73107253484298,
+    "avg_store_cost_per_night_order": 70.23140101557442,
+    "break_even_night_aov_at_current_volume": 575.1864881467284
+  },
+  "overall": {
+    "Day": {
+      "orders": 144383,
+      "gmv": 83063651.18,
+      "net_revenue": 20067264.7592,
+      "variable_cm": 14030313.7592,
+      "store_cost_total": 0.0,
+      "cm": 14030313.7592,
+      "cm_per_order": 97.17427785265578,
+      "aov": 575.3007707278558
+    },
+    "Night": {
+      "orders": 29343,
+      "gmv": 13940154.26,
+      "net_revenue": 3336581.5704,
+      "variable_cm": 1429286.5704,
+      "store_cost_total": 2060800.0,
+      "cm": -631513.4295999999,
+      "cm_per_order": -21.521774515216574,
+      "aov": 475.07597246361996
+    }
+  }
+}

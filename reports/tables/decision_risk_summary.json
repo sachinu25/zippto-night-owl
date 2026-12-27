@@ -1,0 +1,68 @@
+{
+  "plan_cm": 170430.58185320496,
+  "plan_cm_ci95": [
+    120363.27722566528,
+    220201.89915288356
+  ],
+  "plan_cm_refund_margin": 97822.23403228715,
+  "plan_cm_refund_full": -159607.36278733064,
+  "plan_cm_discount_full": -45388.38756811884,
+  "plan_cm_refund_margin_discount_full": -117996.73538903674,
+  "discount_break_even_pct": 83.59600066756934,
+  "break_even_retention": {
+    "none": {
+      "Mumbai": 0.7621063874559267,
+      "Gurugram": 0.889004340185041,
+      "Hyderabad": 0.8532988777553335
+    },
+    "margin": {
+      "Mumbai": 0.8001245100824629,
+      "Gurugram": 0.9320776273916563,
+      "Hyderabad": 0.8891360577527404
+    },
+    "full": {
+      "Mumbai": 0.9720477499347283,
+      "Gurugram": 1.1254004578396515,
+      "Hyderabad": 1.0446946254993392
+    }
+  },
+  "dispersion": {
+    "Bengaluru": 1.0,
+    "Mumbai": 1.0,
+    "Gurugram": 1.166983037926434,
+    "Hyderabad": 1.067240988437996
+  },
+  "weeks_needed": {
+    "Mumbai": 1,
+    "Gurugram": null,
+    "Hyderabad": null
+  },
+  "next_test_bengaluru_3": {
+    "cm": 152188.56507590762,
+    "gain": 68956.82610267692,
+    "orders_per_store_night": 51.17346487267474,
+    "retention_needed": 0.7847707739883737
+  },
+  "load_cap": 44.955357142857146,
+  "load_max": 66,
+  "retention_priors": {
+    "central": [
+      0.7,
+      0.9,
+      1.0
+    ],
+    "pessimistic": [
+      0.6,
+      0.8,
+      1.0
+    ]
+  },
+  "refund_treatments": {
+    "none": "Official definition (refunds not deducted)",
+    "margin": "Goods margin on refunded amount reversed",
+    "full": "Refunded amount fully written off"
+  },
+  "bootstrap_draws": 4000,
+  "simulations": 20000,
+  "seed": 20261226
+}

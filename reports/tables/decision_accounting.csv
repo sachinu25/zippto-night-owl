@@ -1,0 +1,10 @@
+refund_treatment,discount_share,zippto_bears_pct,refund_label,discount_label,plan_cm,plan_lo95,plan_hi95,p_positive,all_pay_4_stores_cm,gain_vs_4_stores
+none,0.0,22.0,Official definition (refunds not deducted),Zippto bears 22% of each discount (official formula),170430.58185320496,120363.27722566528,220201.89915288356,1.0,-363702.8800490202,534133.4619022252
+none,0.5,61.0,Official definition (refunds not deducted),Zippto bears 61% of each discount,62521.097142542945,15582.063394317685,109517.3655022068,0.99575,-479155.6765563638,541676.7736989068
+none,1.0,100.0,Official definition (refunds not deducted),Zippto bears the whole discount,-45388.38756811884,-89514.601298833,-1521.970578586576,0.02125,-594608.4730637071,549220.0854955883
+margin,0.0,22.0,Goods margin on refunded amount reversed,Zippto bears 22% of each discount (official formula),97822.23403228715,50831.24164343467,145182.75312570212,1.0,-441276.1551323187,539098.3891646059
+margin,0.5,61.0,Goods margin on refunded amount reversed,Zippto bears 61% of each discount,-10087.250678374752,-54439.90011930606,34772.69008637529,0.33575,-556728.951639662,546641.7009612872
+margin,1.0,100.0,Goods margin on refunded amount reversed,Zippto bears the whole discount,-117996.73538903674,-159751.36470489527,-75831.3618983845,0.0,-672181.7481470057,554185.012757969
+full,0.0,22.0,Refunded amount fully written off,Zippto bears 22% of each discount (official formula),-159607.36278733064,-204771.98208342545,-114048.5717870582,0.0,-716308.6758821951,556701.3130948645
+full,0.5,61.0,Refunded amount fully written off,Zippto bears 61% of each discount,-267516.84749799257,-309937.7382965889,-224194.09704443256,0.0,-831761.4723895385,564244.624891546
+full,1.0,100.0,Refunded amount fully written off,Zippto bears the whole discount,-375426.33220865444,-415503.7954813399,-334451.1792382722,0.0,-947214.2688968821,571787.9366882276

@@ -1,0 +1,6 @@
+scenario,rows,night_orders_since_launch,night_share_pct,night_cm_per_order,pre_launch_night_orders,gmv_since_launch
+"Naive: raw DELIVERED rows, no UTC fix, dups + tests kept",321328,24154,13.730650946774826,-33.32947130909994,3490,97998211.35
+UTC fixed only,321328,29752,16.896289313176517,-20.817797492605532,0,98079510.86
+UTC fixed + duplicates removed,317851,29422,16.891915167242704,-21.613221113452518,0,97004257.44
+Fully cleaned (UTC + dedupe + tests removed),316981,29343,16.890390615106547,-21.521774515216574,0,97003805.44
+Alt: exact-row dedupe only (misses UTC/IST twins),319394,29565,16.890328551596482,-20.985804457973956,0,97746926.26

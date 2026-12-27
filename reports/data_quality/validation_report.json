@@ -1,0 +1,233 @@
+{
+  "checks": 25,
+  "passed": 25,
+  "failed_errors": 0,
+  "warnings": 0,
+  "results": [
+    {
+      "check": "order_id is unique",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "unique",
+      "expected": "unique",
+      "error": null
+    },
+    {
+      "check": "status in {DELIVERED, CANCELLED}",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "['CANCELLED', 'DELIVERED']",
+      "expected": "subset",
+      "error": null
+    },
+    {
+      "check": "city is one of the 4 canonical cities",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "['Bengaluru', 'Gurugram', 'Hyderabad', 'Mumbai']",
+      "expected": "['Bengaluru', 'Gurugram', 'Hyderabad', 'Mumbai']",
+      "error": null
+    },
+    {
+      "check": "is_night == IST hour < 4",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "match",
+      "expected": "match",
+      "error": null
+    },
+    {
+      "check": "no test orders remain",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "0",
+      "expected": "0",
+      "error": null
+    },
+    {
+      "check": "gmv > 0 and 0 <= discount <= gmv",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "all rows",
+      "expected": "all rows",
+      "error": null
+    },
+    {
+      "check": "fee policy: day 15, night 0 (free) / 25 (control)",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "0",
+      "expected": "0",
+      "error": null
+    },
+    {
+      "check": "no night orders before launch",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "0",
+      "expected": "0",
+      "error": null
+    },
+    {
+      "check": "delivered rows have delivered_minutes",
+      "table": "orders_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "0",
+      "expected": "0",
+      "error": null
+    },
+    {
+      "check": "every refund has a delivered parent",
+      "table": "refunds_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "all",
+      "expected": "all",
+      "error": null
+    },
+    {
+      "check": "refund amount within (0, parent GMV]",
+      "table": "refunds_clean",
+      "severity": "error",
+      "passed": true,
+      "observed": "all",
+      "expected": "all",
+      "error": null
+    },
+    {
+      "check": "delivered orders = Q1 answer",
+      "table": "order_economics",
+      "severity": "error",
+      "passed": true,
+      "observed": "316981",
+      "expected": "316981",
+      "error": null
+    },
+    {
+      "check": "net revenue = 22% x (GMV - discount) + fee",
+      "table": "order_economics",
+      "severity": "error",
+      "passed": true,
+      "observed": "all",
+      "expected": "all",
+      "error": null
+    },
+    {
+      "check": "variable CM = net revenue - rider - packaging",
+      "table": "order_economics",
+      "severity": "error",
+      "passed": true,
+      "observed": "all",
+      "expected": "all",
+      "error": null
+    },
+    {
+      "check": "store cost allocated + unabsorbed = 16 x 56 x 2,300",
+      "table": "order_economics",
+      "severity": "error",
+      "passed": true,
+      "observed": "2060800.0",
+      "expected": "2060800.0",
+      "error": null
+    },
+    {
+      "check": "day orders carry no store cost",
+      "table": "order_economics",
+      "severity": "error",
+      "passed": true,
+      "observed": "0.0",
+      "expected": "0.0",
+      "error": null
+    },
+    {
+      "check": "store-night grid = 16 stores x 56 nights",
+      "table": "store_nights",
+      "severity": "error",
+      "passed": true,
+      "observed": "896",
+      "expected": "896",
+      "error": null
+    },
+    {
+      "check": "zero-order store-nights carry unabsorbed cost",
+      "table": "store_nights",
+      "severity": "error",
+      "passed": true,
+      "observed": "0",
+      "expected": "each = 2,300",
+      "error": null
+    },
+    {
+      "check": "store-nights with < 10 orders (thin nights)",
+      "table": "store_nights",
+      "severity": "warn",
+      "passed": true,
+      "observed": "0",
+      "expected": "0",
+      "error": null
+    },
+    {
+      "check": "42,000 assigned users, unique, 2 groups",
+      "table": "experiment_users",
+      "severity": "error",
+      "passed": true,
+      "observed": "42000",
+      "expected": "42000",
+      "error": null
+    },
+    {
+      "check": "experiment night orders = night orders since launch",
+      "table": "experiment_users",
+      "severity": "error",
+      "passed": true,
+      "observed": "29343",
+      "expected": "29343",
+      "error": null
+    },
+    {
+      "check": "SQL vs pandas: all answer checks match",
+      "table": "reconciliation",
+      "severity": "error",
+      "passed": true,
+      "observed": "27",
+      "expected": "27",
+      "error": null
+    },
+    {
+      "check": "dashboard totals: orders in every split = economics rows",
+      "table": "dashboard_bundle",
+      "severity": "error",
+      "passed": true,
+      "observed": "[316981]",
+      "expected": "316981",
+      "error": null
+    },
+    {
+      "check": "dashboard totals: at least 10 orders in every group",
+      "table": "dashboard_bundle",
+      "severity": "error",
+      "passed": true,
+      "observed": "10",
+      "expected": "10",
+      "error": null
+    },
+    {
+      "check": "dashboard bundle CM total = economics CM total",
+      "table": "dashboard_bundle",
+      "severity": "error",
+      "passed": true,
+      "observed": "27362903.985803",
+      "expected": "27362903.985799998",
+      "error": null
+    }
+  ]
+}

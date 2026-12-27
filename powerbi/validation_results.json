@@ -1,0 +1,686 @@
+[
+ {
+  "area":"Answers",
+  "check":"Q1 Delivered Orders (16 weeks)",
+  "power_bi_emulation":316981.0,
+  "expected":316981.0,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Total Orders (delivered and cancelled, 16 weeks)",
+  "power_bi_emulation":325642.0,
+  "expected":325642.0,
+  "diff":0.0,
+  "source":"cleaning_summary.json",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Cancelled Orders (16 weeks)",
+  "power_bi_emulation":8661.0,
+  "expected":8661.0,
+  "diff":0.0,
+  "source":"cleaning_summary.json",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Net Revenue, night",
+  "power_bi_emulation":3336581.5704000001,
+  "expected":3336581.5703999996,
+  "diff":0.0000000005,
+  "source":"whatif_presets.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Total Operating Cost, night",
+  "power_bi_emulation":3968095.0,
+  "expected":3968095.0,
+  "diff":0.0,
+  "source":"whatif_presets.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Discounts, night",
+  "power_bi_emulation":318078.9399999999,
+  "expected":318078.94,
+  "diff":-0.0000000001,
+  "source":"econ_waterfall.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q2 Net GMV Bengaluru (refunds on parent order)",
+  "power_bi_emulation":32123771.7399999984,
+  "expected":32123771.7399999984,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q2 Net GMV Mumbai (refunds on parent order)",
+  "power_bi_emulation":29164027.4899999984,
+  "expected":29164027.4899999984,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q2 Net GMV Gurugram (refunds on parent order)",
+  "power_bi_emulation":17017372.6599999964,
+  "expected":17017372.6600000001,
+  "diff":-0.0000000037,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q2 Net GMV Hyderabad (refunds on parent order)",
+  "power_bi_emulation":16815852.5199999996,
+  "expected":16815852.5199999996,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q3 Night Order Share %",
+  "power_bi_emulation":16.8903906151,
+  "expected":16.89039062,
+  "diff":-0.0000000049,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q4 AOV night",
+  "power_bi_emulation":475.0759724636,
+  "expected":475.07597246,
+  "diff":0.0000000036,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q4 AOV day",
+  "power_bi_emulation":575.3007707279,
+  "expected":575.30077073,
+  "diff":-0.0000000021,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q5 On-Time % night",
+  "power_bi_emulation":80.3121698531,
+  "expected":80.31216985,
+  "diff":0.0000000031,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q5 On-Time % day",
+  "power_bi_emulation":66.5840161238,
+  "expected":66.58401612,
+  "diff":0.0000000038,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q6 Contribution Margin night",
+  "power_bi_emulation":-631513.4295999999,
+  "expected":-631513.4300000001,
+  "diff":0.0004000001,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q6 Contribution Margin day",
+  "power_bi_emulation":14030313.7591999993,
+  "expected":14030313.7599999998,
+  "diff":-0.0008000005,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q6 CM per Order night",
+  "power_bi_emulation":-21.5217745152,
+  "expected":-21.52177452,
+  "diff":0.0000000048,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q6 CM per Order day",
+  "power_bi_emulation":97.1742778527,
+  "expected":97.17427785,
+  "diff":0.0000000027,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q7 CM per night order Bengaluru",
+  "power_bi_emulation":-1.7691879643,
+  "expected":-1.76918796,
+  "diff":-0.0000000043,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q7 CM per night order Mumbai",
+  "power_bi_emulation":-9.4084008247,
+  "expected":-9.40840082,
+  "diff":-0.0000000047,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q7 CM per night order Gurugram",
+  "power_bi_emulation":-50.6546958962,
+  "expected":-50.6546959,
+  "diff":0.0000000038,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q7 CM per night order Hyderabad",
+  "power_bi_emulation":-52.1430891919,
+  "expected":-52.14308919,
+  "diff":-0.0000000019,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q8 night customers",
+  "power_bi_emulation":8968.0,
+  "expected":8968.0,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q8 repeat night customers",
+  "power_bi_emulation":7687.0,
+  "expected":7687.0,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q8 Repeat Rate %",
+  "power_bi_emulation":85.7158786798,
+  "expected":85.71587868,
+  "diff":-0.0000000002,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q9 Refund Rate % night",
+  "power_bi_emulation":2.7187524107,
+  "expected":2.71875241,
+  "diff":0.0000000007,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q9 Refund Rate % day",
+  "power_bi_emulation":1.8103980846,
+  "expected":1.81039808,
+  "diff":0.0000000046,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q12 Assigned Users control",
+  "power_bi_emulation":20902.0,
+  "expected":20902.0,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q12 Assigned Users free_delivery",
+  "power_bi_emulation":21098.0,
+  "expected":21098.0,
+  "diff":0.0,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q12 night orders per user, free",
+  "power_bi_emulation":0.7467058489,
+  "expected":0.746706,
+  "diff":-0.0000001511,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q12 night orders per user, control",
+  "power_bi_emulation":0.6501291742,
+  "expected":0.650129,
+  "diff":0.0000001742,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Answers",
+  "check":"Q12 Experiment Lift %",
+  "power_bi_emulation":14.8549978189,
+  "expected":14.85499782,
+  "diff":-0.0000000011,
+  "source":"answers.json (SQL == pandas)",
+  "status":"PASS"
+ },
+ {
+  "area":"Experiment",
+  "check":"Night Variable CM per Assigned User, free",
+  "power_bi_emulation":27.8210531899,
+  "expected":27.8210531899,
+  "diff":0.0,
+  "source":"experiment_outcomes.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Experiment",
+  "check":"Margin Lift per Assigned User %",
+  "power_bi_emulation":-30.9624559204,
+  "expected":-30.9624559204,
+  "diff":0.0,
+  "source":"experiment_outcomes.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Experiment",
+  "check":"Total Variable CM per Assigned User, control",
+  "power_bi_emulation":371.8356554684,
+  "expected":371.8356554684,
+  "diff":0.0,
+  "source":"experiment_outcomes.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Experiment",
+  "check":"Night Conversion, free",
+  "power_bi_emulation":0.2152810693,
+  "expected":0.2152810693,
+  "diff":0.0,
+  "source":"experiment_outcomes.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Experiment",
+  "check":"Weekly Lift % (max abs diff over post-launch weeks)",
+  "power_bi_emulation":0.0,
+  "expected":0.0,
+  "diff":0.0,
+  "source":"experiment_weekly.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Store-night",
+  "check":"Break-even Orders per Store-Night",
+  "power_bi_emulation":47.2185924066,
+  "expected":47.2185924066,
+  "diff":0.0,
+  "source":"intel_summary.json",
+  "status":"PASS"
+ },
+ {
+  "area":"Store-night",
+  "check":"Store-Nights",
+  "power_bi_emulation":896.0,
+  "expected":896.0,
+  "diff":0.0,
+  "source":"cost sheet: 16 stores x 56 nights",
+  "status":"PASS"
+ },
+ {
+  "area":"Store-night",
+  "check":"Night Store Cost = cost sheet total",
+  "power_bi_emulation":2060800.0,
+  "expected":2060800.0,
+  "diff":0.0,
+  "source":"cost sheet",
+  "status":"PASS"
+ },
+ {
+  "area":"Store-night",
+  "check":"Zero-order store-nights in data",
+  "power_bi_emulation":0.0,
+  "expected":0.0,
+  "diff":0.0,
+  "source":"store_nights.parquet",
+  "status":"PASS"
+ },
+ {
+  "area":"Store-night",
+  "check":"Night CM by store (max abs diff, 16 stores)",
+  "power_bi_emulation":0.0,
+  "expected":0.0,
+  "diff":0.0,
+  "source":"intel_store_breakeven.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Store-night",
+  "check":"Allocated cost per store-night = allocated_cost (max abs diff)",
+  "power_bi_emulation":0.0,
+  "expected":0.0,
+  "diff":0.0,
+  "source":"FactOrders vs FactStoreCosts",
+  "status":"PASS"
+ },
+ {
+  "area":"Additivity",
+  "check":"Night CM: sum over cities = total",
+  "power_bi_emulation":-631513.4295999999,
+  "expected":-631513.4295999999,
+  "diff":0.0,
+  "source":"same measure, different grain",
+  "status":"PASS"
+ },
+ {
+  "area":"Additivity",
+  "check":"Night CM: sum over hours 00-03 = total (0 zero-order nights)",
+  "power_bi_emulation":-631513.4296000001,
+  "expected":-631513.4295999999,
+  "diff":-0.0000000002,
+  "source":"same measure, different grain",
+  "status":"PASS"
+ },
+ {
+  "area":"Additivity",
+  "check":"Night CM: sum over arms = total (0 zero-order nights)",
+  "power_bi_emulation":-631513.4296000003,
+  "expected":-631513.4295999999,
+  "diff":-0.0000000003,
+  "source":"same measure, different grain",
+  "status":"PASS"
+ },
+ {
+  "area":"Additivity",
+  "check":"Refund GMV: FactRefunds = FactOrders[refund_amount] (since launch)",
+  "power_bi_emulation":1882781.0299999998,
+  "expected":1882781.03,
+  "diff":-0.0000000002,
+  "source":"two facts, same refunds",
+  "status":"PASS"
+ },
+ {
+  "area":"Additivity",
+  "check":"Cancelled rows carry no GMV",
+  "power_bi_emulation":0.0,
+  "expected":0.0,
+  "diff":0.0,
+  "source":"structural",
+  "status":"PASS"
+ },
+ {
+  "area":"Timezone",
+  "check":"Night orders since launch (IST hour < 4)",
+  "power_bi_emulation":29343.0,
+  "expected":29343.0,
+  "diff":0.0,
+  "source":"experiment readout (13,589 + 15,754)",
+  "status":"PASS"
+ },
+ {
+  "area":"Model",
+  "check":"Every fact key has a dimension row (no blank members)",
+  "power_bi_emulation":"",
+  "expected":"",
+  "diff":"",
+  "source":"structural",
+  "status":"PASS"
+ },
+ {
+  "area":"Model",
+  "check":"Dimension keys are unique (one-to-many relationships)",
+  "power_bi_emulation":"",
+  "expected":"",
+  "diff":"",
+  "source":"structural",
+  "status":"PASS"
+ },
+ {
+  "area":"Model",
+  "check":"Order and refund ids unique",
+  "power_bi_emulation":"",
+  "expected":"",
+  "diff":"",
+  "source":"structural",
+  "status":"PASS"
+ },
+ {
+  "area":"Forecast",
+  "check":"Forecast Night Orders, Total (28 days)",
+  "power_bi_emulation":14153.5585093617,
+  "expected":14153.5585093617,
+  "diff":0.0,
+  "source":"forecast_28d.csv",
+  "status":"PASS"
+ },
+ {
+  "area":"Forecast",
+  "check":"Forecast rows start after the last actual date (no overlap)",
+  "power_bi_emulation":"",
+  "expected":"",
+  "diff":"",
+  "source":"structural",
+  "status":"PASS"
+ },
+ {
+  "area":"What-if",
+  "check":"Scenario Night CM vs simulate(): max abs diff over 72 parameter combinations",
+  "power_bi_emulation":0.0000000005,
+  "expected":0.0,
+  "diff":0.0000000005,
+  "source":"src\/bonus\/whatif.simulate",
+  "status":"PASS"
+ },
+ {
+  "area":"What-if",
+  "check":"Control night rate Bengaluru: FactExperiment vs simulator input",
+  "power_bi_emulation":0.6645596292,
+  "expected":0.6645596292,
+  "diff":0.0,
+  "source":"whatif.baseline_inputs",
+  "status":"PASS"
+ },
+ {
+  "area":"What-if",
+  "check":"Control night rate Mumbai: FactExperiment vs simulator input",
+  "power_bi_emulation":0.6503038056,
+  "expected":0.6503038056,
+  "diff":0.0,
+  "source":"whatif.baseline_inputs",
+  "status":"PASS"
+ },
+ {
+  "area":"What-if",
+  "check":"Control night rate Gurugram: FactExperiment vs simulator input",
+  "power_bi_emulation":0.6279620853,
+  "expected":0.6279620853,
+  "diff":0.0,
+  "source":"whatif.baseline_inputs",
+  "status":"PASS"
+ },
+ {
+  "area":"What-if",
+  "check":"Control night rate Hyderabad: FactExperiment vs simulator input",
+  "power_bi_emulation":0.6448673278,
+  "expected":0.6448673278,
+  "diff":0.0,
+  "source":"whatif.baseline_inputs",
+  "status":"PASS"
+ },
+ {
+  "area":"SQL on star schema",
+  "check":"Night CM per order, Mumbai",
+  "power_bi_emulation":-9.4084008247,
+  "expected":-9.40840082,
+  "diff":-0.0000000047,
+  "source":"DuckDB over powerbi\/data vs answers.json",
+  "status":"PASS"
+ },
+ {
+  "area":"SQL on star schema",
+  "check":"Night CM per order, Hyderabad",
+  "power_bi_emulation":-52.1430891919,
+  "expected":-52.14308919,
+  "diff":-0.0000000019,
+  "source":"DuckDB over powerbi\/data vs answers.json",
+  "status":"PASS"
+ },
+ {
+  "area":"SQL on star schema",
+  "check":"Night CM per order, Gurugram",
+  "power_bi_emulation":-50.6546958962,
+  "expected":-50.6546959,
+  "diff":0.0000000038,
+  "source":"DuckDB over powerbi\/data vs answers.json",
+  "status":"PASS"
+ },
+ {
+  "area":"SQL on star schema",
+  "check":"Night CM per order, Bengaluru",
+  "power_bi_emulation":-1.7691879643,
+  "expected":-1.76918796,
+  "diff":-0.0000000043,
+  "source":"DuckDB over powerbi\/data vs answers.json",
+  "status":"PASS"
+ },
+ {
+  "area":"SQL on star schema",
+  "check":"Night CM total",
+  "power_bi_emulation":-631513.4295999984,
+  "expected":-631513.4300000001,
+  "diff":0.0004000016,
+  "source":"DuckDB over powerbi\/data vs answers.json",
+  "status":"PASS"
+ },
+ {
+  "area":"SQL on star schema",
+  "check":"Experiment lift % (ITT)",
+  "power_bi_emulation":14.8549978189,
+  "expected":14.85499782,
+  "diff":-0.0000000011,
+  "source":"DuckDB over powerbi\/data vs answers.json",
+  "status":"PASS"
+ },
+ {
+  "area":"SQL on star schema",
+  "check":"Night refund rate %",
+  "power_bi_emulation":2.7187524107,
+  "expected":2.71875241,
+  "diff":0.0000000007,
+  "source":"DuckDB over powerbi\/data vs answers.json",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Synthetic: 10 orders of SGUR02 on 20261122 removed; allocated cost removed",
+  "power_bi_emulation":2300.0,
+  "expected":2300.0,
+  "diff":0.0,
+  "source":"synthetic test",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Night Store Cost (all nights) still = cost sheet total",
+  "power_bi_emulation":2060800.0,
+  "expected":2060800.0,
+  "diff":0.0,
+  "source":"synthetic test \/ cost sheet",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Unabsorbed cost visible with city filter",
+  "power_bi_emulation":2300.0,
+  "expected":2300.0,
+  "diff":0.0,
+  "source":"synthetic test",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Store filter: Night Store Cost = 56 nights x INR 2,300",
+  "power_bi_emulation":128800.0,
+  "expected":128800.0,
+  "diff":0.0,
+  "source":"synthetic test",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Hour 00 only: unabsorbed cost NOT added (no hour to carry it)",
+  "power_bi_emulation":0.0,
+  "expected":0.0,
+  "diff":0.0,
+  "source":"synthetic test",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Arm filter: unabsorbed cost NOT added (cannot be attributed to an arm)",
+  "power_bi_emulation":0.0,
+  "expected":0.0,
+  "diff":0.0,
+  "source":"synthetic test",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Arms + unabsorbed = total (no double count, nothing lost)",
+  "power_bi_emulation":2060800.0000000002,
+  "expected":2060800.0,
+  "diff":0.0000000002,
+  "source":"synthetic test",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Sum over cities = total",
+  "power_bi_emulation":2060800.0,
+  "expected":2060800.0,
+  "diff":0.0,
+  "source":"synthetic test",
+  "status":"PASS"
+ },
+ {
+  "area":"Zero-order store-night",
+  "check":"Sum over stores = total",
+  "power_bi_emulation":2060800.0,
+  "expected":2060800.0,
+  "diff":0.0,
+  "source":"synthetic test",
+  "status":"PASS"
+ }
+]

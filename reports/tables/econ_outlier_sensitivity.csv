@@ -1,0 +1,3 @@
+scenario,orders,orders_removed,night_cm_per_order,night_aov,day_cm_per_order,largest_basket
+All delivered orders,173726,0,-21.521774515216574,475.07597246362,97.17427785265579,4088.4
+Without the GMV outliers,172920,806,-22.040661193011196,473.11790062790067,95.60807356004902,4088.4

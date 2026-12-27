@@ -1,0 +1,935 @@
+document,figure,status,source,context
+README.md,3.11,input,Python version,"g src=""assets/readme/python.svg"" alt=""Python 3.11"">   <img src=""assets/readme/duckdb"
+README.md,₹6.32 lakh,named,"night margin, 8 weeks",n · modelled | |:---:|:---:|:---:|:---:| | **−₹6.32 lakh** | **−₹21.52** | **+14.85%** | **
+README.md,₹21.52,named,night margin per order,--:|:---:|:---:|:---:| | **−₹6.32 lakh** | **−₹21.52** | **+14.85%** | **+₹1.70 lakh**
+README.md,14.85%,named,lift,:|:---:| | **−₹6.32 lakh** | **−₹21.52** | **+14.85%** | **+₹1.70 lakh** | | 8 weeks |
+README.md,₹1.70 lakh,named,plan,₹6.32 lakh** | **−₹21.52** | **+14.85%** | **+₹1.70 lakh** | | 8 weeks | After fixed store
+README.md,₹25,input,fee tested,"| After fixed store costs | Free delivery vs ₹25 | 8 weeks, base case |  **Recommen"
+README.md,₹25,input,fee tested,"ks, base case |  **Recommendation** — Charge ₹25 for night delivery and keep 11 of"
+README.md,₹575.30,matched,answers.q04_aov_day,ht | |---|---:|---:| | Average order value | ₹575.30 | ₹475.08 | | Contribution per ord
+README.md,₹475.08,matched,answers.q04_aov_night,---:|---:| | Average order value | ₹575.30 | ₹475.08 | | Contribution per order | +₹97.
+README.md,₹97.17,named,day margin per order,75.30 | ₹475.08 | | Contribution per order | +₹97.17 | −₹21.52 | | Delivered on time by
+README.md,₹21.52,named,night margin per order,75.08 | | Contribution per order | +₹97.17 | −₹21.52 | | Delivered on time by day and n
+README.md,66.58%,named,on time by day,.52 | | Delivered on time by day and night | 66.58% | 80.31% | | Refund rate | 1.81% |
+README.md,80.31%,named,on time at night,elivered on time by day and night | 66.58% | 80.31% | | Refund rate | 1.81% | 2.72% |
+README.md,1.81%,named,refund rate by day,nd night | 66.58% | 80.31% | | Refund rate | 1.81% | 2.72% |  A night order contribut
+README.md,2.72%,named,refund rate at night,| 66.58% | 80.31% | | Refund rate | 1.81% | 2.72% |  A night order contributes **₹48
+README.md,₹48.71,named,margin before store cost,1.81% | 2.72% |  A night order contributes **₹48.71** before store costs. Each store c
+README.md,"₹2,300",input,cost sheet,".71** before store costs. Each store costs **₹2,300** per night and needs **47 orders*"
+README.md,32.7,named,orders per store-night,rders** to break even. The average is only **32.7**. Hyderabad and Gurugram account
+README.md,84%,named,share of loss in two cities,32.7**. Hyderabad and Gurugram account for **84%** of the loss. Day contribution is
+README.md,"42,000",matched,cust_summary.customers,"experiment  The randomised test included all 42,000 assigned customers, including thos"
+README.md,0.7467,named,"orders per user, free",". Customers offered free delivery averaged **0.7467** night orders each, compared with"
+README.md,0.6501,named,"orders per user, control","*0.7467** night orders each, compared with **0.6501** in the ₹25 control group. The li"
+README.md,₹25,input,fee tested,"orders each, compared with **0.6501** in the ₹25 control group. The lift was **14.8"
+README.md,14.85%,named,lift,"1** in the ₹25 control group. The lift was **14.85%** (95% CI, 10.0% to 19.7%).  The l"
+README.md,95%,input,interval level,"₹25 control group. The lift was **14.85%** (95% CI, 10.0% to 19.7%).  The lift fel"
+README.md,10.0%,named,"lift, low","trol group. The lift was **14.85%** (95% CI, 10.0% to 19.7%).  The lift fell from 32%"
+README.md,19.7%,named,"lift, high","p. The lift was **14.85%** (95% CI, 10.0% to 19.7%).  The lift fell from 32% in weeks"
+README.md,32%,named,lift weeks 9-10,"95% CI, 10.0% to 19.7%).  The lift fell from 32% in weeks 9–10 to 3.7% in weeks 15–"
+README.md,3.7%,named,lift weeks 15-16,%).  The lift fell from 32% in weeks 9–10 to 3.7% in weeks 15–16. Zippto gave up **₹
+README.md,₹193,named,fees per extra order,–10 to 3.7% in weeks 15–16. Zippto gave up **₹193 in fees per extra order**. A paid
+README.md,₹62,named,margin of a paid order,fees per extra order**. A paid order earns **₹62** before store costs. Free deliver
+README.md,66%,named,lift needed,re store costs. Free delivery would need a **66%** lift to pay for itself.  [Experi
+README.md,90%,input,"retention assumption, or the service guardrail",mptions  > [!IMPORTANT] > **The plan assumes 90% of night demand follows the remain
+README.md,25.1%,named,same store,"e next night order comes from the same store 25.1% of the time, close to 25.0% by cha"
+README.md,25.0%,named,same store by chance,"m the same store 25.1% of the time, close to 25.0% by chance. That tells us customers"
+README.md,60%,input,a what-if setting,ly slower delivery.  | Demand that follows | 60% | 70% | 80% | **90% assumed** | 10
+README.md,70%,input,a what-if setting,wer delivery.  | Demand that follows | 60% | 70% | 80% | **90% assumed** | 100% | |
+README.md,80%,input,a what-if setting,livery.  | Demand that follows | 60% | 70% | 80% | **90% assumed** | 100% | |---|--
+README.md,90%,input,"retention assumption, or the service guardrail",| Demand that follows | 60% | 70% | 80% | **90% assumed** | 100% | |---|--:|--:|--
+README.md,100%,input,a what-if setting,ollows | 60% | 70% | 80% | **90% assumed** | 100% | |---|--:|--:|--:|--:|--:| | 8-we
+README.md,₹1.59 lakh,named,plan if 60% follows,| |---|--:|--:|--:|--:|--:| | 8-week plan | −₹1.59 lakh | −₹0.49 lakh | +₹0.61 lakh | **+₹
+README.md,₹0.49 lakh,named,plan if 70% follows,:|--:|--:|--:| | 8-week plan | −₹1.59 lakh | −₹0.49 lakh | +₹0.61 lakh | **+₹1.70 lakh** |
+README.md,₹0.61 lakh,named,plan if 80% follows,| 8-week plan | −₹1.59 lakh | −₹0.49 lakh | +₹0.61 lakh | **+₹1.70 lakh** | +₹2.80 lakh |
+README.md,₹1.70 lakh,named,plan,−₹1.59 lakh | −₹0.49 lakh | +₹0.61 lakh | **+₹1.70 lakh** | +₹2.80 lakh |  The plan breaks
+README.md,₹2.80 lakh,named,plan if 100% follows,₹0.49 lakh | +₹0.61 lakh | **+₹1.70 lakh** | +₹2.80 lakh |  The plan breaks even at **74%**
+README.md,74%,named,retention needed,* | +₹2.80 lakh |  The plan breaks even at **74%** overall. To beat closing nights
+README.md,76%,named,Mumbai beats closing,"o beat closing nights entirely, Mumbai needs 76%, Hyderabad 85% and Gurugram 89%. T"
+README.md,85%,named,Hyderabad beats closing,"nights entirely, Mumbai needs 76%, Hyderabad 85% and Gurugram 89%. The separate con"
+README.md,89%,named,Gurugram beats closing,"Mumbai needs 76%, Hyderabad 85% and Gurugram 89%. The separate conservative and opt"
+README.md,₹2.08 lakh,named,"plan, conservative","and rider costs as well, giving a range of **−₹2.08 lakh to +₹4.48 lakh**.  **Accounting ca"
+README.md,₹4.48 lakh,named,"plan, optimistic","as well, giving a range of **−₹2.08 lakh to +₹4.48 lakh**.  **Accounting can reverse the d"
+README.md,22%,input,goods margin in the cost sheet,lation leaves refunds out and assigns Zippto 22% of promotional discounts. Writing
+README.md,₹1.60 lakh,named,"plan, refunds full, 22% of discounts",scounts. Writing refunds off in full gives **−₹1.60 lakh**. Funding discounts in full gives
+README.md,₹0.45 lakh,named,"plan, refunds none, 100% of discounts",60 lakh**. Funding discounts in full gives **−₹0.45 lakh**. Each sensitivity changes one ac
+README.md,₹0,input,zero,"vers eight weeks. The experiment tested only ₹0 and ₹25 fees, so higher prices req"
+README.md,₹25,input,fee tested,"ght weeks. The experiment tested only ₹0 and ₹25 fees, so higher prices require ext"
+README.md,19 pages,count,project_counts.pages = 19,uery and result table. |  [Guide to all 19 pages](docs/DASHBOARD.md) · [Executive Overvi
+README.md,19 pages,count,project_counts.pages = 19,RS.md) | | Dashboard smoke test | 19 of 19 pages loaded | [Smoke test](scripts/smoke_das
+README.md,32 attacks,count,project_counts.ai_attacks = 32,eport.md) | | Query protections | 32 of 32 attacks and 5 of 5 sandbox checks blocked | [Gu
+README.md,27 checks agree,count,project_counts.sql_python_checks = 27,| | SQL and Python reconciliation | All 27 checks agree across 12 answers | [Answer guide](docs
+docs/CFO_MEMO.md,"316,981",matched,answers.q01_delivered_orders,"losing money?  **Data:**   –   (56 nights), 316,981 cleaned delivered orders  ## Botto"
+docs/CFO_MEMO.md,₹6.32 lakh,named,"night margin, 8 weeks",ttom line  **Night delivery is losing money: −₹6.32 lakh in 8 weeks (−₹21.52 per order).**
+docs/CFO_MEMO.md,₹21.52,named,night margin per order,ery is losing money: −₹6.32 lakh in 8 weeks (−₹21.52 per order).** Day orders earn +₹97
+docs/CFO_MEMO.md,₹97.17,named,day margin per order,weeks (−₹21.52 per order).** Day orders earn +₹97.17 each. Free night delivery made the
+docs/CFO_MEMO.md,₹25,input,fee tested,End free night delivery and charge everyone ₹25. 2. Keep Bengaluru's 4 night store
+docs/CFO_MEMO.md,₹1.70 lakh,named,plan,minutes.  Modelled result (hypothetical): **+₹1.70 lakh per 8 weeks instead of −₹6.32 lakh
+docs/CFO_MEMO.md,₹6.32 lakh,named,"night margin, 8 weeks","tical): **+₹1.70 lakh per 8 weeks instead of −₹6.32 lakh**, with a range from −₹2.08 lakh ("
+docs/CFO_MEMO.md,₹2.08 lakh,named,"plan, conservative","instead of −₹6.32 lakh**, with a range from −₹2.08 lakh (conservative) to +₹4.48 lakh (opt"
+docs/CFO_MEMO.md,₹4.48 lakh,named,"plan, optimistic",h a range from −₹2.08 lakh (conservative) to +₹4.48 lakh (optimistic).  **This rests on one
+docs/CFO_MEMO.md,90%,input,"retention assumption, or the service guardrail","obody has measured: when night stores close, 90% of the city's night orders still c"
+docs/CFO_MEMO.md,80%,input,a what-if setting,"l come.** No night store has ever closed. If 80% follow, the plan makes +₹0.61 lakh"
+docs/CFO_MEMO.md,₹0.61 lakh,named,plan if 80% follows,"s ever closed. If 80% follow, the plan makes +₹0.61 lakh; if 70% follow, −₹0.49 lakh. It br"
+docs/CFO_MEMO.md,70%,input,a what-if setting,"f 80% follow, the plan makes +₹0.61 lakh; if 70% follow, −₹0.49 lakh. It breaks eve"
+docs/CFO_MEMO.md,₹0.49 lakh,named,plan if 70% follows,", the plan makes +₹0.61 lakh; if 70% follow, −₹0.49 lakh. It breaks even at 74%.  ## Why ni"
+docs/CFO_MEMO.md,74%,named,retention needed,"f 70% follow, −₹0.49 lakh. It breaks even at 74%.  ## Why nights lose money  - **Th"
+docs/CFO_MEMO.md,₹48.71,named,margin before store cost,"lem, not the order.** Each night order makes ₹48.71 before store cost: ₹102 goods marg"
+docs/CFO_MEMO.md,₹102,named,goods margin per night order,night order makes ₹48.71 before store cost: ₹102 goods margin + ₹12 fee − ₹58 rider
+docs/CFO_MEMO.md,₹12,named,fee per night order,48.71 before store cost: ₹102 goods margin + ₹12 fee − ₹58 rider − ₹7 packaging. Th
+docs/CFO_MEMO.md,₹58,input,cost sheet,re store cost: ₹102 goods margin + ₹12 fee − ₹58 rider − ₹7 packaging. The fixed ₹2
+docs/CFO_MEMO.md,₹7,input,cost sheet,"t: ₹102 goods margin + ₹12 fee − ₹58 rider − ₹7 packaging. The fixed ₹2,300 per st"
+docs/CFO_MEMO.md,"₹2,300",input,cost sheet,"12 fee − ₹58 rider − ₹7 packaging. The fixed ₹2,300 per store per night then costs ₹70"
+docs/CFO_MEMO.md,₹70.23,named,store cost per order,"fixed ₹2,300 per store per night then costs ₹70.23 per order. Break-even is **47 orde"
+docs/CFO_MEMO.md,32.7,named,orders per store-night,7 orders per store-night**; stores average **32.7**. 15 of 16 night stores lose mone
+docs/CFO_MEMO.md,₹52.14,named,Hyderabad margin per order,f 16 night stores lose money. - **Hyderabad (−₹52.14 per order) and Gurugram (−₹50.65)
+docs/CFO_MEMO.md,₹50.65,named,Gurugram margin per order,"*Hyderabad (−₹52.14 per order) and Gurugram (−₹50.65) carry 84% of the loss**, with abo"
+docs/CFO_MEMO.md,84%,named,share of loss in two cities,"2.14 per order) and Gurugram (−₹50.65) carry 84% of the loss**, with about 23 order"
+docs/CFO_MEMO.md,₹25,input,fee tested,"23 orders per store-night. If everyone paid ₹25, Bengaluru would earn ₹83,232 with"
+docs/CFO_MEMO.md,"₹83,232",matched,city_recommendations.cm_all_pay_4_stores_base,". If everyone paid ₹25, Bengaluru would earn ₹83,232 with 4 stores; Mumbai would still"
+docs/CFO_MEMO.md,"₹8,184",named,"Mumbai, 4 paid stores","3,232 with 4 stores; Mumbai would still lose ₹8,184, so it needs one store fewer. - **"
+docs/CFO_MEMO.md,₹97.17,named,day margin per order,"sheet gives day operations no fixed cost, so +₹97.17 is not a fully loaded profit. Serv"
+docs/CFO_MEMO.md,80.3%,named,on time at night,lly loaded profit. Service is not the cause: 80.3% of night orders arrive on time.  #
+docs/CFO_MEMO.md,14.85%,named,lift,*It raised night orders per assigned user by 14.85%** (95% CI 10.0% to 19.7%) in a cle
+docs/CFO_MEMO.md,95%,input,interval level,night orders per assigned user by 14.85%** (95% CI 10.0% to 19.7%) in a clean rand
+docs/CFO_MEMO.md,10.0%,named,"lift, low",orders per assigned user by 14.85%** (95% CI 10.0% to 19.7%) in a clean randomised te
+docs/CFO_MEMO.md,19.7%,named,"lift, high","r assigned user by 14.85%** (95% CI 10.0% to 19.7%) in a clean randomised test of 42,"
+docs/CFO_MEMO.md,"42,000",matched,cust_summary.customers,"0.0% to 19.7%) in a clean randomised test of 42,000 customers. It holds in 200,000 ran"
+docs/CFO_MEMO.md,"200,000",input,number of shuffles,"omised test of 42,000 customers. It holds in 200,000 random re-shuffles. It did not bri"
+docs/CFO_MEMO.md,32%,named,lift weeks 9-10,. - **The lift is a novelty effect.** It was 32% in weeks 9–10 and 3.7% in weeks 15
+docs/CFO_MEMO.md,3.7%,named,lift weeks 15-16,velty effect.** It was 32% in weeks 9–10 and 3.7% in weeks 15–16. - **It costs more
+docs/CFO_MEMO.md,₹193,named,fees per extra order,than it brings.** Each extra order gives up ₹193 in fees; a paid night order makes
+docs/CFO_MEMO.md,₹62,named,margin of a paid order,es up ₹193 in fees; a paid night order makes ₹62 before store cost. Free delivery w
+docs/CFO_MEMO.md,66%,named,lift needed,cost. Free delivery would pay only with a **66% lift**.  ## Options (8-week night
+docs/CFO_MEMO.md,50%,input,share of customers with free delivery,"ion | Night CM, 8 weeks | |---|---| | Today (50% free) | −₹6.32 lakh | | All free |"
+docs/CFO_MEMO.md,₹6.32 lakh,named,"night margin, 8 weeks","CM, 8 weeks | |---|---| | Today (50% free) | −₹6.32 lakh | | All free | −₹8.96 lakh | | All"
+docs/CFO_MEMO.md,₹8.96 lakh,named,everyone free,"oday (50% free) | −₹6.32 lakh | | All free | −₹8.96 lakh | | All pay ₹25, 16 stores | −₹3.6"
+docs/CFO_MEMO.md,₹25,input,fee tested,"lakh | | All free | −₹8.96 lakh | | All pay ₹25, 16 stores | −₹3.64 lakh | | **Rec"
+docs/CFO_MEMO.md,₹3.64 lakh,named,"everyone pays, 16 stores","e | −₹8.96 lakh | | All pay ₹25, 16 stores | −₹3.64 lakh | | **Recommended: all pay ₹25, 11"
+docs/CFO_MEMO.md,₹25,input,fee tested,"res | −₹3.64 lakh | | **Recommended: all pay ₹25, 11 stores** | **+₹1.70 lakh** (−₹"
+docs/CFO_MEMO.md,₹1.70 lakh,named,plan,"**Recommended: all pay ₹25, 11 stores** | **+₹1.70 lakh** (−₹2.08 to +₹4.48 lakh) | | All"
+docs/CFO_MEMO.md,₹2.08 lakh,named,"plan, conservative","all pay ₹25, 11 stores** | **+₹1.70 lakh** (−₹2.08 to +₹4.48 lakh) | | All pay ₹25, c"
+docs/CFO_MEMO.md,₹4.48 lakh,named,"plan, optimistic","25, 11 stores** | **+₹1.70 lakh** (−₹2.08 to +₹4.48 lakh) | | All pay ₹25, close Hyderabad"
+docs/CFO_MEMO.md,₹25,input,fee tested,"0 lakh** (−₹2.08 to +₹4.48 lakh) | | All pay ₹25, close Hyderabad and Gurugram nigh"
+docs/CFO_MEMO.md,₹0.75 lakh,named,close Hyderabad and Gurugram,"y ₹25, close Hyderabad and Gurugram nights | +₹0.75 lakh | | Close all nights | ₹0 |  All o"
+docs/CFO_MEMO.md,₹0,input,zero,"nights | +₹0.75 lakh | | Close all nights | ₹0 |  All options except ""Today"" are"
+docs/CFO_MEMO.md,76%,named,Mumbai beats closing,"llow?** To beat closing nights, Mumbai needs 76%, Hyderabad 85% and Gurugram 89%. T"
+docs/CFO_MEMO.md,85%,named,Hyderabad beats closing,"closing nights, Mumbai needs 76%, Hyderabad 85% and Gurugram 89%. The data is enco"
+docs/CFO_MEMO.md,89%,named,Gurugram beats closing,"Mumbai needs 76%, Hyderabad 85% and Gurugram 89%. The data is encouraging, not proo"
+docs/CFO_MEMO.md,22%,input,goods margin in the cost sheet,result.** The official margin charges Zippto 22% of each promo discount and ignores
+docs/CFO_MEMO.md,₹0.45 lakh,named,"plan, refunds none, 100% of discounts","ippto pays discounts in full, the plan makes −₹0.45 lakh; if refunds are written off in ful"
+docs/CFO_MEMO.md,₹1.60 lakh,named,"plan, refunds full, 22% of discounts","45 lakh; if refunds are written off in full, −₹1.60 lakh. It still beats today either way,"
+docs/CFO_MEMO.md,28%,named,"within 15, 2 stores, low",". - **Slower delivery.** With 2 stores, only 28–50% of orders would arrive within"
+docs/CFO_MEMO.md,50%,named,"within 15, 2 stores, high","**Slower delivery.** With 2 stores, only 28–50% of orders would arrive within 15 m"
+docs/CFO_MEMO.md,92%,named,"within 25, 2 stores, low","f orders would arrive within 15 minutes, but 92–99% within 25 (modelled). - **Wait"
+docs/CFO_MEMO.md,99%,named,"within 25, 2 stores, high","rders would arrive within 15 minutes, but 92–99% within 25 (modelled). - **Waiting"
+docs/CFO_MEMO.md,"₹67,000",input,"cost of waiting (Rs 66,767), rounded","ithin 25 (modelled). - **Waiting costs about ₹67,000 a week** once everyone pays, so we"
+docs/CFO_MEMO.md,₹25,input,fee tested,"ested:** (1) from next week, charge everyone ₹25, change the night promise, and run"
+docs/CFO_MEMO.md,"₹2,300",input,cost sheet,"ked, and that closing a store at night saves ₹2,300; (3) after 8 weeks, close nights i"
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,siness recommendations  **Decision:** charge ₹25 at night in every city and loosen
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail","ody has measured:** when night stores close, 90% of that city's night orders still"
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail",of that city's night orders still come. The 90% is our judgement; no night store h
+docs/BUSINESS_RECOMMENDATIONS.md,80%,input,a what-if setting,"udgement; no night store has ever closed. If 80% follow, the plan makes +₹0.61 L; i"
+docs/BUSINESS_RECOMMENDATIONS.md,₹0.61 L,named,plan if 80% follows,"s ever closed. If 80% follow, the plan makes +₹0.61 L; if 70% follow, −₹0.49 L; it break"
+docs/BUSINESS_RECOMMENDATIONS.md,70%,input,a what-if setting,". If 80% follow, the plan makes +₹0.61 L; if 70% follow, −₹0.49 L; it breaks even a"
+docs/BUSINESS_RECOMMENDATIONS.md,₹0.49 L,named,plan if 70% follows,"low, the plan makes +₹0.61 L; if 70% follow, −₹0.49 L; it breaks even at 74%.  All P&L f"
+docs/BUSINESS_RECOMMENDATIONS.md,74%,named,retention needed,"; if 70% follow, −₹0.49 L; it breaks even at 74%.  All P&L figures for the plan are"
+docs/BUSINESS_RECOMMENDATIONS.md,₹6.32 L,named,"night margin, 8 weeks","here we are (OBSERVED,   –  )  - Night CM: **−₹6.32 L** over 8 weeks, **−₹21.52 per nigh"
+docs/BUSINESS_RECOMMENDATIONS.md,₹21.52,named,night margin per order,")  - Night CM: **−₹6.32 L** over 8 weeks, **−₹21.52 per night order**. Day orders earn"
+docs/BUSINESS_RECOMMENDATIONS.md,₹97.17,named,day margin per order,"**−₹21.52 per night order**. Day orders earn +₹97.17 each, but the cost sheet gives day"
+docs/BUSINESS_RECOMMENDATIONS.md,₹48.71,named,margin before store cost,"a fully loaded profit. - A night order earns ₹48.71 before store cost. The ₹2,300 stor"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹2,300",input,cost sheet,"ht order earns ₹48.71 before store cost. The ₹2,300 store-night needs **47.2 orders**"
+docs/BUSINESS_RECOMMENDATIONS.md,47.2,named,break-even orders,"e store cost. The ₹2,300 store-night needs **47.2 orders** to break even at today's"
+docs/BUSINESS_RECOMMENDATIONS.md,37.1,named,"break-even orders, all paid","ers** to break even at today's fee mix, or **37.1** if everyone pays ₹25. Stores ave"
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,"oday's fee mix, or **37.1** if everyone pays ₹25. Stores average 32.7. **15 of 16 n"
+docs/BUSINESS_RECOMMENDATIONS.md,32.7,named,orders per store-night,*37.1** if everyone pays ₹25. Stores average 32.7. **15 of 16 night stores lose mone
+docs/BUSINESS_RECOMMENDATIONS.md,14.85%,named,lift,"even. - Free delivery raised night orders by 14.85% (CAUSAL), but the lift fell from 3"
+docs/BUSINESS_RECOMMENDATIONS.md,32%,named,lift weeks 9-10,"s by 14.85% (CAUSAL), but the lift fell from 32% to 3.7% within 8 weeks, and it cut"
+docs/BUSINESS_RECOMMENDATIONS.md,3.7%,named,lift weeks 15-16,".85% (CAUSAL), but the lift fell from 32% to 3.7% within 8 weeks, and it cut night m"
+docs/BUSINESS_RECOMMENDATIONS.md,31%,named,night margin per user,"8 weeks, and it cut night margin per user by 31%.  ## The plan and its range  | Cas"
+docs/BUSINESS_RECOMMENDATIONS.md,₹6.32 L,named,"night margin, 8 weeks",M | |---|---|---| | Observed | as recorded | −₹6.32 L | | Conservative | 80% of demand f
+docs/BUSINESS_RECOMMENDATIONS.md,80%,input,a what-if setting,"| as recorded | −₹6.32 L | | Conservative | 80% of demand follows consolidation, r"
+docs/BUSINESS_RECOMMENDATIONS.md,10%,input,"rider-cost case, or the dropped hold-out","of demand follows consolidation, rider cost +10%, demand −5%, 5% of customers lost"
+docs/BUSINESS_RECOMMENDATIONS.md,5%,input,case settings,"llows consolidation, rider cost +10%, demand −5%, 5% of customers lost | **−₹2.08 L"
+docs/BUSINESS_RECOMMENDATIONS.md,5%,input,case settings,"consolidation, rider cost +10%, demand −5%, 5% of customers lost | **−₹2.08 L** |"
+docs/BUSINESS_RECOMMENDATIONS.md,₹2.08 L,named,"plan, conservative","t +10%, demand −5%, 5% of customers lost | **−₹2.08 L** | | **Base** | 90% of demand fol"
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail","customers lost | **−₹2.08 L** | | **Base** | 90% of demand follows consolidation, c"
+docs/BUSINESS_RECOMMENDATIONS.md,₹1.70 L,named,plan,"follows consolidation, costs as observed | **+₹1.70 L** (95% sampling interval +₹1.20 L"
+docs/BUSINESS_RECOMMENDATIONS.md,95%,input,interval level,"olidation, costs as observed | **+₹1.70 L** (95% sampling interval +₹1.20 L to +₹2."
+docs/BUSINESS_RECOMMENDATIONS.md,₹1.20 L,named,"plan, low",served | **+₹1.70 L** (95% sampling interval +₹1.20 L to +₹2.20 L) | | Optimistic | all
+docs/BUSINESS_RECOMMENDATIONS.md,₹2.20 L,named,"plan, high",₹1.70 L** (95% sampling interval +₹1.20 L to +₹2.20 L) | | Optimistic | all demand follo
+docs/BUSINESS_RECOMMENDATIONS.md,5%,input,case settings,"Optimistic | all demand follows, rider cost −5%, demand +5% | +₹4.48 L |  In the c"
+docs/BUSINESS_RECOMMENDATIONS.md,5%,input,case settings,"| all demand follows, rider cost −5%, demand +5% | +₹4.48 L |  In the conservative"
+docs/BUSINESS_RECOMMENDATIONS.md,₹4.48 L,named,"plan, optimistic","demand follows, rider cost −5%, demand +5% | +₹4.48 L |  In the conservative case the pl"
+docs/BUSINESS_RECOMMENDATIONS.md,₹4.24 L,named,conservative case against today,"servative case the plan still beats today by ₹4.24 L, but it loses money, and closing n"
+docs/BUSINESS_RECOMMENDATIONS.md,₹0,input,zero,"it loses money, and closing nights entirely (₹0) would be better.  **The base case"
+docs/BUSINESS_RECOMMENDATIONS.md,₹1.70 L,named,plan,|---| | Not deducted (official definition) | +₹1.70 L | none | | Goods margin on refunds
+docs/BUSINESS_RECOMMENDATIONS.md,₹0.98 L,named,"plan, refunds margin, 22% of discounts",none | | Goods margin on refunds reversed | +₹0.98 L | Gurugram | | Refunds written off
+docs/BUSINESS_RECOMMENDATIONS.md,₹1.60 L,named,"plan, refunds full, 22% of discounts",| Gurugram | | Refunds written off in full | −₹1.60 L | all four: close nights |  **Who
+docs/BUSINESS_RECOMMENDATIONS.md,22%,input,goods margin in the cost sheet,estion.** The official margin charges Zippto 22% of each discount:  | Share of each
+docs/BUSINESS_RECOMMENDATIONS.md,22%,input,goods margin in the cost sheet,margin on refunds reversed | |---|---|---| | 22% (official definition) | +₹1.70 L |
+docs/BUSINESS_RECOMMENDATIONS.md,₹1.70 L,named,plan,|---|---|---| | 22% (official definition) | +₹1.70 L | +₹0.98 L | | 61% | +₹0.63 L | −₹
+docs/BUSINESS_RECOMMENDATIONS.md,₹0.98 L,named,"plan, refunds margin, 22% of discounts",--| | 22% (official definition) | +₹1.70 L | +₹0.98 L | | 61% | +₹0.63 L | −₹0.10 L | |
+docs/BUSINESS_RECOMMENDATIONS.md,61%,named,61% of discounts,ficial definition) | +₹1.70 L | +₹0.98 L | | 61% | +₹0.63 L | −₹0.10 L | | 100% | −
+docs/BUSINESS_RECOMMENDATIONS.md,₹0.63 L,named,"plan, refunds none, 61% of discounts",definition) | +₹1.70 L | +₹0.98 L | | 61% | +₹0.63 L | −₹0.10 L | | 100% | −₹0.45 L | −
+docs/BUSINESS_RECOMMENDATIONS.md,₹0.10 L,named,"plan, refunds margin, 61% of discounts",) | +₹1.70 L | +₹0.98 L | | 61% | +₹0.63 L | −₹0.10 L | | 100% | −₹0.45 L | −₹1.18 L |
+docs/BUSINESS_RECOMMENDATIONS.md,100%,input,"whole, or upper end of the retention prior",| +₹0.98 L | | 61% | +₹0.63 L | −₹0.10 L | | 100% | −₹0.45 L | −₹1.18 L |  The plan
+docs/BUSINESS_RECOMMENDATIONS.md,₹0.45 L,named,"plan, refunds none, 100% of discounts",8 L | | 61% | +₹0.63 L | −₹0.10 L | | 100% | −₹0.45 L | −₹1.18 L |  The plan breaks even
+docs/BUSINESS_RECOMMENDATIONS.md,₹1.18 L,named,"plan, refunds margin, 100% of discounts",| +₹0.63 L | −₹0.10 L | | 100% | −₹0.45 L | −₹1.18 L |  The plan breaks even when Zippt
+docs/BUSINESS_RECOMMENDATIONS.md,83.6%,named,share of discounts at break-even,L |  The plan breaks even when Zippto bears 83.6%. In all nine combinations of refun
+docs/BUSINESS_RECOMMENDATIONS.md,₹5.34 L,named,plan against 4 paid stores,"it beats 4 paid stores per city by at least ₹5.34 L, so the direction does not depend"
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail","ll customers follow? (OBSERVED, supports the 90% assumption, does not prove it)  -"
+docs/BUSINESS_RECOMMENDATIONS.md,25.1%,named,same store,e next night order comes from the same store 25.1% of the time; picking among 4 store
+docs/BUSINESS_RECOMMENDATIONS.md,25.0%,named,same store by chance,time; picking among 4 stores at random gives 25.0%. - **Customers whose usual stores
+docs/BUSINESS_RECOMMENDATIONS.md,106%,named,demand of customers of shut stores,ight order as much at night as the others:** 106% of their level (95% interval 98% t
+docs/BUSINESS_RECOMMENDATIONS.md,95%,input,interval level,"night as the others:** 106% of their level (95% interval 98% to 113%, 36,244 custo"
+docs/BUSINESS_RECOMMENDATIONS.md,98%,named,"..., low","others:** 106% of their level (95% interval 98% to 113%, 36,244 customers). - **Sl"
+docs/BUSINESS_RECOMMENDATIONS.md,113%,named,"..., high",":** 106% of their level (95% interval 98% to 113%, 36,244 customers). - **Slower del"
+docs/BUSINESS_RECOMMENDATIONS.md,"36,244",matched,churn_summary.train_customers,"6% of their level (95% interval 98% to 113%, 36,244 customers). - **Slower delivery ha"
+docs/BUSINESS_RECOMMENDATIONS.md,0.05%,named,later orders per minute,lower delivery has not cost orders so far:** −0.05% later orders per extra minute (95%
+docs/BUSINESS_RECOMMENDATIONS.md,95%,input,interval level,far:** −0.05% later orders per extra minute (95% interval −0.58% to +0.47%). - **Wh
+docs/BUSINESS_RECOMMENDATIONS.md,0.58%,named,"..., low",later orders per extra minute (95% interval −0.58% to +0.47%). - **What breaks is the
+docs/BUSINESS_RECOMMENDATIONS.md,0.47%,named,"..., high",ers per extra minute (95% interval −0.58% to +0.47%). - **What breaks is the promise.*
+docs/BUSINESS_RECOMMENDATIONS.md,28%,named,"within 15, 2 stores, low","es (HYPOTHETICAL, no distances in the data), 28–50% of night orders would arrive w"
+docs/BUSINESS_RECOMMENDATIONS.md,50%,named,"within 15, 2 stores, high","(HYPOTHETICAL, no distances in the data), 28–50% of night orders would arrive withi"
+docs/BUSINESS_RECOMMENDATIONS.md,80%,named,on time at night,"rs would arrive within 15 minutes instead of 80%, but 92–99% within 25. Change the"
+docs/BUSINESS_RECOMMENDATIONS.md,92%,named,"within 25, 2 stores, low","arrive within 15 minutes instead of 80%, but 92–99% within 25. Change the promise"
+docs/BUSINESS_RECOMMENDATIONS.md,99%,named,"within 25, 2 stores, high","ive within 15 minutes instead of 80%, but 92–99% within 25. Change the promise befo"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹83,232",matched,city_recommendations.cm_all_pay_4_stores_base,"-| | Bengaluru | **Maintain** | Medium | 4 | +₹83,232 | (no change) | orders per store-n"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹69,914",matched,city_recommendations.cm_recommended_base,"37 | | Mumbai | **Optimize** | Medium | 3 | +₹69,914 | 75% of demand follows | 76% foll"
+docs/BUSINESS_RECOMMENDATIONS.md,75%,named,Mumbai beats 4 stores,"bai | **Optimize** | Medium | 3 | +₹69,914 | 75% of demand follows | 76% follows |"
+docs/BUSINESS_RECOMMENDATIONS.md,76%,named,Mumbai beats closing,"ium | 3 | +₹69,914 | 75% of demand follows | 76% follows | | Gurugram | **Optimize*"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹3,186",named,Gurugram plan,"lows | | Gurugram | **Optimize** | Low | 2 | +₹3,186 | 11% follows | 89% follows | | Hy"
+docs/BUSINESS_RECOMMENDATIONS.md,11%,named,Gurugram beats 4 stores,"urugram | **Optimize** | Low | 2 | +₹3,186 | 11% follows | 89% follows | | Hyderaba"
+docs/BUSINESS_RECOMMENDATIONS.md,89%,named,Gurugram beats closing,"timize** | Low | 2 | +₹3,186 | 11% follows | 89% follows | | Hyderabad | **Optimize"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹14,098",matched,city_recommendations.cm_recommended_base,"ows | | Hyderabad | **Optimize** | Low | 2 | +₹14,098 | 15% follows | 85% follows |  Rul"
+docs/BUSINESS_RECOMMENDATIONS.md,15%,named,Hyderabad beats 4 stores,"erabad | **Optimize** | Low | 2 | +₹14,098 | 15% follows | 85% follows |  Rules ( )"
+docs/BUSINESS_RECOMMENDATIONS.md,85%,named,Hyderabad beats closing,"imize** | Low | 2 | +₹14,098 | 15% follows | 85% follows |  Rules ( ): *Expand* = p"
+docs/BUSINESS_RECOMMENDATIONS.md,110%,input,rule for Expand,ase and conservative cases and utilisation ≥ 110% of paid break-even; *Maintain* = p
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail",is within 5 percentage points of the assumed 90%. No city qualifies for Expand.  Gu
+docs/BUSINESS_RECOMMENDATIONS.md,"₹28,578",named,Gurugram waiting,"** With everyone paying, 4 stores still lose ₹28,578 a week more than the plan in Gurug"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹28,426",named,Hyderabad waiting,"8,578 a week more than the plan in Gurugram, ₹28,426 in Hyderabad and ₹9,762 in Mumbai."
+docs/BUSINESS_RECOMMENDATIONS.md,"₹9,762",named,Mumbai waiting,"e plan in Gurugram, ₹28,426 in Hyderabad and ₹9,762 in Mumbai. - **The first question"
+docs/BUSINESS_RECOMMENDATIONS.md,85%,named,Hyderabad beats closing,r in Gurugram and Hyderabad unless more than 85% of demand disappears. - **The seco
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail","ot can barely answer.** If retention is near 90%, 8 weeks can detect a gap of about"
+docs/BUSINESS_RECOMMENDATIONS.md,1.1,named,Gurugram pilot gap,"p of about 6 points, but the expected gap is 1.1 points in Gurugram and 4.7 in Hyde"
+docs/BUSINESS_RECOMMENDATIONS.md,4.7,named,Hyderabad pilot gap,e expected gap is 1.1 points in Gurugram and 4.7 in Hyderabad. The two options are
+docs/BUSINESS_RECOMMENDATIONS.md,13.8,named,Mumbai pilot gap,"wrong choice costs little. - Mumbai's gap is 13.8 points, so 8 weeks will settle it."
+docs/BUSINESS_RECOMMENDATIONS.md,0.80,named,Poisson repeat p,"te explained by frequency alone, Poisson p = 0.80). - **Do not keep a free-delivery"
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,"The control group already measures demand at ₹25, and the plan's value does not dep"
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,ng correction. - **Do not plan on fees above ₹25 from this data.** Only ₹0 vs ₹25 w
+docs/BUSINESS_RECOMMENDATIONS.md,₹0,input,zero,lan on fees above ₹25 from this data.** Only ₹0 vs ₹25 was tested; the simulator e
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,fees above ₹25 from this data.** Only ₹0 vs ₹25 was tested; the simulator extrapol
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,d; the simulator extrapolates linearly above ₹25. - **Do not shorten hours as the f
+docs/BUSINESS_RECOMMENDATIONS.md,₹48,named,"margin before store cost, worst night hour","first lever.** Every night hour earns about ₹48–49 per order before store cost, so"
+docs/BUSINESS_RECOMMENDATIONS.md,₹300,input,minimum order tested,"a minimum order once the fee is charged.** A ₹300 minimum gains ₹48,117 on free orde"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹48,117",named,"minimum, free","e the fee is charged.** A ₹300 minimum gains ₹48,117 on free orders but loses ₹31,735 o"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹31,735",named,"minimum, paid","nimum gains ₹48,117 on free orders but loses ₹31,735 on paid ones (HYPOTHETICAL, 8 week"
+docs/BUSINESS_RECOMMENDATIONS.md,22.1%,named,silent,s. - **Do not spend on win-back discounts.** 22.1% of customers went silent for 4 wee
+docs/BUSINESS_RECOMMENDATIONS.md,21.8%,named,silent by chance,"1% of customers went silent for 4 weeks, but 21.8% would by chance alone. Poor servic"
+docs/BUSINESS_RECOMMENDATIONS.md,₹3.18 L,named,NIGHT15 discounts,"en NIGHT15 before testing it.** It gave away ₹3.18 L in 8 weeks, baskets with it are no"
+docs/BUSINESS_RECOMMENDATIONS.md,26%,named,NIGHT15 orders that must be extra,"are no larger, and it pays only if more than 26% of its orders are extra. - **Do no"
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,PTO  ## 30 days: stop the loss  - Charge the ₹25 night fee everywhere. - **Change t
+docs/BUSINESS_RECOMMENDATIONS.md,"₹2,300",input,cost sheet,"a store for the night really save the whole ₹2,300? The first two can overturn the pl"
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,n the city divided by the orders expected at ₹25 from the control group. - **Stoppi
+docs/BUSINESS_RECOMMENDATIONS.md,89%,named,Gurugram beats closing,"ts in a city that is below its bar (Gurugram 89%, Hyderabad 85%, Mumbai 76%). Stop"
+docs/BUSINESS_RECOMMENDATIONS.md,85%,named,Hyderabad beats closing,"at is below its bar (Gurugram 89%, Hyderabad 85%, Mumbai 76%). Stop earlier only be"
+docs/BUSINESS_RECOMMENDATIONS.md,76%,named,Mumbai beats closing,"its bar (Gurugram 89%, Hyderabad 85%, Mumbai 76%). Stop earlier only below the week"
+docs/BUSINESS_RECOMMENDATIONS.md,"1,475",named,Mumbai trip-wire,"ich allows for repeated looks: after 2 weeks 1,475 orders in Mumbai, 968 in Gurugram"
+docs/BUSINESS_RECOMMENDATIONS.md,968,named,Gurugram trip-wire,"looks: after 2 weeks 1,475 orders in Mumbai, 968 in Gurugram and 949 in Hyderabad ("
+docs/BUSINESS_RECOMMENDATIONS.md,949,named,Hyderabad trip-wire,"1,475 orders in Mumbai, 968 in Gurugram and 949 in Hyderabad ( , Risk Monitor page"
+docs/BUSINESS_RECOMMENDATIONS.md,38%,named,Gurugram two bad weeks,"s in a row"". It would wrongly close Gurugram 38% of the time and Hyderabad 7% even"
+docs/BUSINESS_RECOMMENDATIONS.md,7%,named,Hyderabad two bad weeks,close Gurugram 38% of the time and Hyderabad 7% even if retention were 90%; the 8-
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail",time and Hyderabad 7% even if retention were 90%; the 8-week rule does so 33% and 2
+docs/BUSINESS_RECOMMENDATIONS.md,33%,named,Gurugram 8-week rule,retention were 90%; the 8-week rule does so 33% and 2% of the time. - **Service gu
+docs/BUSINESS_RECOMMENDATIONS.md,2%,named,Hyderabad 8-week rule,on were 90%; the 8-week rule does so 33% and 2% of the time. - **Service guardrail
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail",. - **Service guardrail:** act if fewer than 90% of night orders arrive within 25 m
+docs/BUSINESS_RECOMMENDATIONS.md,92%,named,"within 25, 2 stores, low",0% of night orders arrive within 25 minutes (92–99% expected with 2 stores). Do no
+docs/BUSINESS_RECOMMENDATIONS.md,99%,named,"within 25, 2 stores, high",of night orders arrive within 25 minutes (92–99% expected with 2 stores). Do not us
+docs/BUSINESS_RECOMMENDATIONS.md,70%,input,"the withdrawn guardrail, or the retention prior","r stores lower it by design, and our earlier 70% limit would have stopped the plan"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹68,957",matched,decision_risk_summary.next_test_bengaluru_3.gain,"**Bengaluru on 3 night stores.** Modelled at ₹68,957 better than 4 over 8 weeks if 90%"
+docs/BUSINESS_RECOMMENDATIONS.md,90%,input,"retention assumption, or the service guardrail","led at ₹68,957 better than 4 over 8 weeks if 90% of demand follows; it needs 78%. I"
+docs/BUSINESS_RECOMMENDATIONS.md,78%,named,Bengaluru on 3 stores needs,r 8 weeks if 90% of demand follows; it needs 78%. It would run at 51 orders per sto
+docs/BUSINESS_RECOMMENDATIONS.md,₹25,input,fee tested,"far was 66). - Run a **randomised fee test (₹25 vs ₹35)** in one city, to replace"
+docs/BUSINESS_RECOMMENDATIONS.md,₹35,input,proposed test fee,"s 66). - Run a **randomised fee test (₹25 vs ₹35)** in one city, to replace the sim"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹3,192",named,"Bengaluru, discounts in full","Gurugram and Hyderabad; Bengaluru (4 stores, +₹3,192) and Mumbai (3 stores, +₹7,761) ro"
+docs/BUSINESS_RECOMMENDATIONS.md,"₹7,761",named,"Mumbai, discounts in full","ru (4 stores, +₹3,192) and Mumbai (3 stores, +₹7,761) roughly break even ( ) | | Refund"
+docs/BUSINESS_RECOMMENDATIONS.md,80%,input,retention case or test power,ds margin | close Gurugram; the bars rise to 80% (Mumbai) and 89% (Hyderabad) | | C
+docs/BUSINESS_RECOMMENDATIONS.md,89%,named,Gurugram beats closing,Gurugram; the bars rise to 80% (Mumbai) and 89% (Hyderabad) | | Cumulative retenti
+docs/BUSINESS_RECOMMENDATIONS.md,₹0,input,zero,ow a city's bar | close nights in that city (₹0 beats a loss) | | Closing a store
+docs/BUSINESS_RECOMMENDATIONS.md,"₹2,300",input,cost sheet,"| | Closing a store at night saves less than ₹2,300 | consolidation is worth less; re-"
+docs/BUSINESS_RECOMMENDATIONS.md,1%,named,"weekly trend, low",open may pay | | Night orders keep falling ≈ 1–2% a week (the current trend) | th
+docs/BUSINESS_RECOMMENDATIONS.md,2%,named,"weekly trend, high",en may pay | | Night orders keep falling ≈ 1–2% a week (the current trend) | the b
+docs/PRESENTATION.md,700,input,length of the script,here to click.  ## Five-minute script (about 700 words)  **  – The answer first (30
+docs/PRESENTATION.md,6.3 lakh,named,"night margin, 8 weeks",ghts making money? *[slide 2]* No. They lost 6.3 lakh rupees. The good news: the orders
+docs/PRESENTATION.md,"340,000",input,"raw rows, rounded","any number, the data. Almost a third of the 340,000 rows are stamped in UTC while the"
+docs/PRESENTATION.md,"3,490",named,fake night orders,"p runs on Indian time. Leave that alone, and 3,490 night orders appear before night d"
+docs/PRESENTATION.md,₹48.71,named,margin before store cost,"oney (45 s) · slide 4** ""A night order earns ₹48.71 before store cost. The open store"
+docs/PRESENTATION.md,"₹2,300",input,cost sheet,"8.71 before store cost. The open store costs ₹2,300 a night, whether it gets 5 orders"
+docs/PRESENTATION.md,84%,named,share of loss in two cities,"w the line, and Hyderabad and Gurugram cause 84% of the loss.""  **  – What free del"
+docs/PRESENTATION.md,"42,000",matched,cust_summary.customers,"ree delivery was a proper randomised test on 42,000 customers. It did raise night orde"
+docs/PRESENTATION.md,14.85%,named,lift,"000 customers. It did raise night orders, by 14.85%. We re-shuffled the groups 200,000"
+docs/PRESENTATION.md,"200,000",input,number of shuffles,"orders, by 14.85%. We re-shuffled the groups 200,000 times and never got a gap that lar"
+docs/PRESENTATION.md,32%,named,lift weeks 9-10,t a gap that large by luck. But it starts at 32% and ends at 3.7%. People tried it;
+docs/PRESENTATION.md,3.7%,named,lift weeks 15-16,ge by luck. But it starts at 32% and ends at 3.7%. People tried it; they did not for
+docs/PRESENTATION.md,₹193,named,fees per extra order,"And it is expensive. Each extra order costs ₹193 in fees we gave up, to win an orde"
+docs/PRESENTATION.md,₹62,named,margin of a paid order,"fees we gave up, to win an order that makes ₹62. It would need a 66% lift to pay."""
+docs/PRESENTATION.md,66%,named,lift needed,"win an order that makes ₹62. It would need a 66% lift to pay.""  **  – The question"
+docs/PRESENTATION.md,25.1%,named,same store,s next night order comes from the same store 25.1% of the time. Picking one of four s
+docs/PRESENTATION.md,25.0%,named,same store by chance,. Picking one of four stores at random gives 25.0%. Customers do not have a store. Th
+docs/PRESENTATION.md,28%,named,"within 15, 2 stores, low","break is the promise. With two stores, only 28 to 50% of orders would arrive in 1"
+docs/PRESENTATION.md,50%,named,"within 15, 2 stores, high","is the promise. With two stores, only 28 to 50% of orders would arrive in 15 minut"
+docs/PRESENTATION.md,92%,named,"within 25, 2 stores, low","0% of orders would arrive in 15 minutes, but 92 to 99% in 25. So change the promis"
+docs/PRESENTATION.md,99%,named,"within 25, 2 stores, high","orders would arrive in 15 minutes, but 92 to 99% in 25. So change the promise first"
+docs/PRESENTATION.md,₹25,input,fee tested,"n and its price (45 s) · slide 8–9** ""Charge ₹25 everywhere. Keep four stores in Be"
+docs/PRESENTATION.md,6.3 lakh,named,"night margin, 8 weeks",in Hyderabad and Gurugram. That turns minus 6.3 lakh into plus 1.7 per eight weeks. It
+docs/PRESENTATION.md,1.7,named,plan,"urugram. That turns minus 6.3 lakh into plus 1.7 per eight weeks. It is a model, no"
+docs/PRESENTATION.md,2.1,named,"plan, conservative","s a model, not a promise: the range is minus 2.1 to plus 4.5, and it breaks even if"
+docs/PRESENTATION.md,4.5,named,"plan, optimistic","ot a promise: the range is minus 2.1 to plus 4.5, and it breaks even if 74% of dema"
+docs/PRESENTATION.md,74%,named,retention needed,"minus 2.1 to plus 4.5, and it breaks even if 74% of demand follows. *[slide 9]* The"
+docs/PRESENTATION.md,0.45 lakh,named,"plan, refunds none, 100% of discounts","romo discounts in full, the plan makes minus 0.45 lakh. If you write refunds off in full,"
+docs/PRESENTATION.md,1.6,named,"plan, refunds full, 22% of discounts","akh. If you write refunds off in full, minus 1.6.""  **  – Rolling it out (30 s) · s"
+docs/PRESENTATION.md,968,named,Gurugram trip-wire,"ity every Monday: if Gurugram has fewer than 968 orders after two weeks, stop. Afte"
+docs/PRESENTATION.md,₹6.3 lakh,named,"night margin, 8 weeks","inute executive pitch  ""Night delivery loses ₹6.3 lakh every eight weeks: −₹21.52 per ord"
+docs/PRESENTATION.md,₹21.52,named,night margin per order,delivery loses ₹6.3 lakh every eight weeks: −₹21.52 per order. It isn't small baskets
+docs/PRESENTATION.md,"₹2,300",input,cost sheet,"isn't small baskets or slow riders. It is a ₹2,300 cost per open store that needs 47"
+docs/PRESENTATION.md,84%,named,share of loss in two cities,res average 33. Hyderabad and Gurugram cause 84% of the loss. Free delivery made it
+docs/PRESENTATION.md,14.85%,named,lift,"worse. In a clean randomised test it brought 14.85% more night orders, but 32% in the"
+docs/PRESENTATION.md,32%,named,lift weeks 9-10,"est it brought 14.85% more night orders, but 32% in the first fortnight became 3.7%"
+docs/PRESENTATION.md,3.7%,named,lift weeks 15-16,"rders, but 32% in the first fortnight became 3.7% in the last, and each extra order"
+docs/PRESENTATION.md,₹193,named,fees per extra order,"3.7% in the last, and each extra order cost ₹193 in fees to win ₹62. So charge ever"
+docs/PRESENTATION.md,₹62,named,margin of a paid order,nd each extra order cost ₹193 in fees to win ₹62. So charge everyone ₹25 and run 11
+docs/PRESENTATION.md,₹25,input,fee tested,₹193 in fees to win ₹62. So charge everyone ₹25 and run 11 night stores instead of
+docs/PRESENTATION.md,6.3 lakh,named,"night margin, 8 weeks","stores instead of 16. Modelled result: from −6.3 lakh to +1.7 lakh, with a range of −2.1"
+docs/PRESENTATION.md,1.7 lakh,named,plan,"ad of 16. Modelled result: from −6.3 lakh to +1.7 lakh, with a range of −2.1 to +4.5. We"
+docs/PRESENTATION.md,2.1,named,"plan, conservative","from −6.3 lakh to +1.7 lakh, with a range of −2.1 to +4.5. We need 74% of demand to"
+docs/PRESENTATION.md,4.5,named,"plan, optimistic","3 lakh to +1.7 lakh, with a range of −2.1 to +4.5. We need 74% of demand to follow;"
+docs/PRESENTATION.md,74%,named,retention needed,"lakh, with a range of −2.1 to +4.5. We need 74% of demand to follow; customers sho"
+docs/PRESENTATION.md,90%,input,"retention assumption, or the service guardrail","ustomers show no attachment to any store, so 90% is a fair assumption, but it is st"
+docs/PRESENTATION.md,25.1%,named,same store,"* | ""Will they follow? Same store next time: 25.1%. Pure chance: 25.0%. And here is t"
+docs/PRESENTATION.md,25.0%,named,same store by chance,w? Same store next time: 25.1%. Pure chance: 25.0%. And here is the promise that woul
+docs/PRESENTATION.md,74%,named,retention needed,"ase case"", then drag demand retained down to 74% | ""The plan reaches zero here. The"
+docs/PRESENTATION.md,"3,490",named,fake night orders,"ix: night orders before the launch fall from 3,490 to exactly 0. 2. **Customers have"
+docs/PRESENTATION.md,25.1%,named,same store,"ctly 0. 2. **Customers have no home store.** 25.1% same store next time, 25.0% by cha"
+docs/PRESENTATION.md,25.0%,named,same store by chance,"no home store.** 25.1% same store next time, 25.0% by chance. It turns ""will demand f"
+docs/PRESENTATION.md,28%,named,"within 15, 2 stores, low",ores the 15-minute promise would be kept for 28–50% of orders. A naive on-time gua
+docs/PRESENTATION.md,50%,named,"within 15, 2 stores, high",s the 15-minute promise would be kept for 28–50% of orders. A naive on-time guardra
+docs/PRESENTATION.md,22.1%,named,silent,"ies to keep. 5. **Churn that is not churn.** 22.1% of customers fell silent, 21.8% wo"
+docs/PRESENTATION.md,21.8%,named,silent by chance,"not churn.** 22.1% of customers fell silent, 21.8% would by chance. 6. **An 86% repea"
+docs/PRESENTATION.md,86%,named,repeat rate,"fell silent, 21.8% would by chance. 6. **An 86% repeat rate is not loyalty.** Rand"
+docs/PRESENTATION.md,"₹67,000",input,"cost of waiting (Rs 66,767), rounded","the expensive option.** Waiting costs about ₹67,000 a week, and in Hyderabad and Gurug"
+docs/PRESENTATION.md,15%,named,Hyderabad beats 4 stores,ad and Gurugram two stores beat four if only 15% and 11% of demand follows.
+docs/PRESENTATION.md,11%,named,Gurugram beats 4 stores,urugram two stores beat four if only 15% and 11% of demand follows.
+docs/PRESENTATION.md,12 slides,count,project_counts.slides = 12,"../reports/Zippto_Night_Owl_Deck.pptx) (12 slides, speaker notes included). The notes und"
+docs/PRESENTATION.md,all 27 checks,count,project_counts.sql_python_checks = 27,"in SQL, and the twelve answers match on all 27 checks.""  **1:10 – Why nights lose money (45 s"
+docs/JUDGE_QA.md,"102,224",matched,answers.q11_utc_rows,"* - **What we saw:**   comes in two formats. 102,224 rows end in   (ISO UTC); the rest"
+docs/JUDGE_QA.md,"3,490",named,fake night orders,"exactly 0. Without the conversion there are 3,490, which is impossible. - **Why it m"
+docs/JUDGE_QA.md,"17,710",named,rows that switch night and day,"ers:** night is defined in IST. Unconverted, 17,710 orders switch between night and da"
+docs/JUDGE_QA.md,₹33.33,named,margin without cleaning,"tween night and day, and night CM looks like −₹33.33 instead of −₹21.52. - **Knock-on d"
+docs/JUDGE_QA.md,₹21.52,named,night margin per order,", and night CM looks like −₹33.33 instead of −₹21.52. - **Knock-on decision:** duplicat"
+docs/JUDGE_QA.md,"2,569",named,duplicates that are not identical copies,"duplicates are detected *after* conversion. 2,569 of the 3,702 duplicates are the sa"
+docs/JUDGE_QA.md,"3,702",named,duplicates,"re detected *after* conversion. 2,569 of the 3,702 duplicates are the same order re-s"
+docs/JUDGE_QA.md,0.22,input,goods margin in the cost sheet,"d you compute margin?"" - **Per order:** CM = 0.22 × (GMV − discount) + delivery fee"
+docs/JUDGE_QA.md,₹58,input,cost sheet,"delivery fee − rider cost for that IST hour (₹58 at 00–03, ₹42 at 04/05/22/23, ₹34"
+docs/JUDGE_QA.md,₹42,input,cost sheet,"rider cost for that IST hour (₹58 at 00–03, ₹42 at 04/05/22/23, ₹34 otherwise) − ₹"
+docs/JUDGE_QA.md,₹34,input,cost sheet,"IST hour (₹58 at 00–03, ₹42 at 04/05/22/23, ₹34 otherwise) − ₹7 packaging − store-"
+docs/JUDGE_QA.md,₹7,input,cost sheet,"00–03, ₹42 at 04/05/22/23, ₹34 otherwise) − ₹7 packaging − store-cost share. - **"
+docs/JUDGE_QA.md,896,input,16 stores x 56 nights,"store (16) × every night since launch (56) = 896 store-nights, each costing ₹2,300."
+docs/JUDGE_QA.md,"₹2,300",input,cost sheet,"launch (56) = 896 store-nights, each costing ₹2,300. Divide each store-night's cost eq"
+docs/JUDGE_QA.md,"₹2,300",input,cost sheet,". A store-night with zero orders still costs ₹2,300; it goes to an ""unabsorbed"" line t"
+docs/JUDGE_QA.md,"2,300",input,cost sheet,"iation:** allocated + unabsorbed = 16 × 56 × 2,300 = ₹20,60,800 exactly. - **Night to"
+docs/JUDGE_QA.md,"₹20,60,800",matched,econ_summary.overall.Night.store_cost_total,"* allocated + unabsorbed = 16 × 56 × 2,300 = ₹20,60,800 exactly. - **Night total:** variab"
+docs/JUDGE_QA.md,"₹14,29,287",matched,econ_summary.overall.Night.variable_cm,",800 exactly. - **Night total:** variable CM ₹14,29,287 − ₹20,60,800 = −₹6,31,513 → −₹21.5"
+docs/JUDGE_QA.md,"₹20,60,800",matched,econ_summary.overall.Night.store_cost_total,"- **Night total:** variable CM ₹14,29,287 − ₹20,60,800 = −₹6,31,513 → −₹21.52 per order."
+docs/JUDGE_QA.md,"₹6,31,513",named,"night margin, 8 weeks","tal:** variable CM ₹14,29,287 − ₹20,60,800 = −₹6,31,513 → −₹21.52 per order. - **Refunds:*"
+docs/JUDGE_QA.md,₹21.52,named,night margin per order,"le CM ₹14,29,287 − ₹20,60,800 = −₹6,31,513 → −₹21.52 per order. - **Refunds:** the offi"
+docs/JUDGE_QA.md,₹24.36,named,"night margin, refunds reversed","eversing the margin on refunded orders gives −₹24.36, and a full write-off gives −₹34.4"
+docs/JUDGE_QA.md,₹34.44,named,"night margin, refunds written off","rs gives −₹24.36, and a full write-off gives −₹34.44.    ### 3. ""Could your experiment"
+docs/JUDGE_QA.md,"21,098",matched,answers.q12_assigned_users.free_delivery,"g?"" Things we checked: 1. **Randomisation:** 21,098 vs 20,902; SRM χ² p = 0.34. Balanc"
+docs/JUDGE_QA.md,"20,902",matched,answers.q12_assigned_users.control,"we checked: 1. **Randomisation:** 21,098 vs 20,902; SRM χ² p = 0.34. Balance on pre-l"
+docs/JUDGE_QA.md,0.34,named,SRM p,"andomisation:** 21,098 vs 20,902; SRM χ² p = 0.34. Balance on pre-launch orders, GMV"
+docs/JUDGE_QA.md,0.002,named,activity p,"ctivity and tenure differ statistically (p = 0.002 / 0.009), but the standardised dif"
+docs/JUDGE_QA.md,0.009,named,tenure p,"and tenure differ statistically (p = 0.002 / 0.009), but the standardised differences"
+docs/JUDGE_QA.md,0.031,named,largest standardised difference,"009), but the standardised differences are ≤ 0.031. Regression adjustment for them mo"
+docs/JUDGE_QA.md,14.85%,named,lift,sion adjustment for them moves the lift from 14.85% to 14.92%. 2. **Denominator:** we
+docs/JUDGE_QA.md,14.92%,named,"lift, adjusted",tment for them moves the lift from 14.85% to 14.92%. 2. **Denominator:** we divide by
+docs/JUDGE_QA.md,"42,000",matched,cust_summary.customers,"14.92%. 2. **Denominator:** we divide by all 42,000 *assigned* users (LEFT JOIN, zeros"
+docs/JUDGE_QA.md,10.2%,named,bootstrap low,t outcome. 3. **Chance:** p ≈   Bootstrap CI 10.2–19.7%; Poisson rate ratio 1.149; i
+docs/JUDGE_QA.md,19.7%,named,"lift, high",come. 3. **Chance:** p ≈   Bootstrap CI 10.2–19.7%; Poisson rate ratio 1.149; includi
+docs/JUDGE_QA.md,1.149,named,Poisson rate ratio,"Bootstrap CI 10.2–19.7%; Poisson rate ratio 1.149; including cancelled orders, 15.2%"
+docs/JUDGE_QA.md,15.2%,named,"lift, with cancelled orders","ate ratio 1.149; including cancelled orders, 15.2%. 4. **Arm labels:** the fee policy"
+docs/JUDGE_QA.md,100%,input,"whole, or upper end of the retention prior","labels:** the fee policy matches the arms on 100% of night orders (₹0 free, ₹25 cont"
+docs/JUDGE_QA.md,₹0,input,zero,"cy matches the arms on 100% of night orders (₹0 free, ₹25 control). 5. **Multiple"
+docs/JUDGE_QA.md,₹25,input,fee tested,"s the arms on 100% of night orders (₹0 free, ₹25 control). 5. **Multiple testing:**"
+docs/JUDGE_QA.md,14.85%,named,lift,s not.  **What *is* fragile: duration.** The 14.85% is an 8-week average of a decaying
+docs/JUDGE_QA.md,32%,named,lift weeks 9-10,"% is an 8-week average of a decaying effect: 32% in weeks 9–10, 3.7% in weeks 15–16"
+docs/JUDGE_QA.md,3.7%,named,lift weeks 15-16,"age of a decaying effect: 32% in weeks 9–10, 3.7% in weeks 15–16, with the weekly CI"
+docs/JUDGE_QA.md,15%,named,lift,"weekly CI including 0 by week 16. Promising ""+15% forever"" would be wrong; plan with"
+docs/JUDGE_QA.md,4%,named,lift weeks 15-16,"15% forever"" would be wrong; plan with about 4%. Longer-run effects (habit, churn,"
+docs/JUDGE_QA.md,"21,000",input,"customers per arm, rounded","data). Welch is robust to that and, with n ≈ 21,000 per arm, the CLT makes the mean co"
+docs/JUDGE_QA.md,"2,000",input,bootstrap draws,"hod on the ratio of means, checked against a 2,000-draw bootstrap (they agree to with"
+docs/JUDGE_QA.md,0.2,input,bootstrap against delta method,"a 2,000-draw bootstrap (they agree to within 0.2 pp). - **Why not CUPED for the pri"
+docs/JUDGE_QA.md,0.64,named,CUPED theta,"night. CUPED is applied to total orders (θ = 0.64), and regression adjustment uses p"
+docs/JUDGE_QA.md,0.0034,named,novelty slope,"week, with user-clustered SEs. The slope is −0.0034 orders per week (p ≈   the control"
+docs/JUDGE_QA.md,0.12,named,control trend p,"r week (p ≈   the control trend is flat (p = 0.12). Separately, the early-vs-late li"
+docs/JUDGE_QA.md,28.2,named,lift difference,"rately, the early-vs-late lift difference is 28.2 pp (CI 21.1–36.1). - **How do you"
+docs/JUDGE_QA.md,21.1,named,"lift difference, low",early-vs-late lift difference is 28.2 pp (CI 21.1–36.1). - **How do you prevent fore
+docs/JUDGE_QA.md,36.1,named,"lift difference, high",-vs-late lift difference is 28.2 pp (CI 21.1–36.1). - **How do you prevent forecast
+docs/JUDGE_QA.md,3.04%,named,forecast error,The model is chosen by backtest WAPE: SES at 3.04% vs the seasonal-naive baseline at
+docs/JUDGE_QA.md,4.05%,named,baseline error,S at 3.04% vs the seasonal-naive baseline at 4.05%. - **How is the SQL validated?** I
+docs/JUDGE_QA.md,95%,input,interval level,"s calibrated?** On the backtest, the total's 95% interval covered 94.3% of nights a"
+docs/JUDGE_QA.md,94.3%,named,95% coverage,"e backtest, the total's 95% interval covered 94.3% of nights and the 80% interval 85."
+docs/JUDGE_QA.md,80%,input,"interval level, or the conservative retention case",95% interval covered 94.3% of nights and the 80% interval 85.7%. - **What about the
+docs/JUDGE_QA.md,85.7%,named,80% coverage,covered 94.3% of nights and the 80% interval 85.7%. - **What about the dashboard numb
+docs/JUDGE_QA.md,₹1,input,unit,"**""Why not just raise the night fee?""** Each ₹1 of fee is worth about ₹1 of CM per"
+docs/JUDGE_QA.md,₹1,input,unit,"night fee?""** Each ₹1 of fee is worth about ₹1 of CM per order, but the store cos"
+docs/JUDGE_QA.md,₹70,named,store cost per order,"ut ₹1 of CM per order, but the store cost is ₹70 per order. Even everyone paying ₹2"
+docs/JUDGE_QA.md,₹25,input,fee tested,cost is ₹70 per order. Even everyone paying ₹25 leaves −₹3.6 lakh per 8 weeks. Uti
+docs/JUDGE_QA.md,₹3.6 lakh,named,"everyone pays, 16 stores",0 per order. Even everyone paying ₹25 leaves −₹3.6 lakh per 8 weeks. Utilisation (orders p
+docs/JUDGE_QA.md,₹0,input,zero,"Why not close nights entirely?""** That gives ₹0. The recommended plan gives +₹1.70"
+docs/JUDGE_QA.md,₹1.70 lakh,named,plan,** That gives ₹0. The recommended plan gives +₹1.70 lakh per 8 weeks in the base case: Beng
+docs/JUDGE_QA.md,"₹83,232",matched,city_recommendations.cm_all_pay_4_stores_base,"eeks in the base case: Bengaluru alone earns +₹83,232 with everyone paying. But in the c"
+docs/JUDGE_QA.md,₹2.08 lakh,named,"plan, conservative","But in the conservative case the plan loses ₹2.08 lakh, so closing would be better. That"
+docs/JUDGE_QA.md,₹10.58,named,"arm margin, Bengaluru",8-week review. (We do not use the paid arm's +₹10.58 / +₹4.31 per order for this. That
+docs/JUDGE_QA.md,₹4.31,named,"arm margin, Mumbai",iew. (We do not use the paid arm's +₹10.58 / +₹4.31 per order for this. That arm's sto
+docs/JUDGE_QA.md,"₹8,184",named,"Mumbai, 4 paid stores","all-pay world: Mumbai with 4 paid stores is −₹8,184 when simulated.) - **""Does night b"
+docs/JUDGE_QA.md,0.95%,named,day orders lift,"vidence. Free delivery's day-order effect is +0.95% (p = 0.28), and adopters vs matche"
+docs/JUDGE_QA.md,0.28,named,day orders p,"e delivery's day-order effect is +0.95% (p = 0.28), and adopters vs matched non-adop"
+docs/JUDGE_QA.md,86%,named,repeat rate,"matched non-adopters DiD is n.s. - **""Is the 86% repeat rate proof of loyalty?""** N"
+docs/JUDGE_QA.md,3.1,named,Poisson mean,"Order counts fit a Poisson distribution (λ ≈ 3.1), and an 86% repeat rate is what t"
+docs/JUDGE_QA.md,86%,named,repeat rate,"fit a Poisson distribution (λ ≈ 3.1), and an 86% repeat rate is what that frequency"
+docs/JUDGE_QA.md,53%,named,hold-out activity,"9–14 have the same hold-out activity (about 53%). - **""What's the risk in your rec"
+docs/JUDGE_QA.md,22%,input,goods margin in the cost sheet,s not deduct refunds and charges Zippto only 22% of each promo discount. A full wri
+docs/JUDGE_QA.md,₹1.60 lakh,named,"plan, refunds full, 22% of discounts",full write-off of refunds turns the plan to −₹1.60 lakh; paying discounts in full turns it
+docs/JUDGE_QA.md,₹0.45 lakh,named,"plan, refunds none, 100% of discounts","0 lakh; paying discounts in full turns it to −₹0.45 lakh. On behaviour, the plan assumes 90"
+docs/JUDGE_QA.md,90%,input,"retention assumption, or the service guardrail","−₹0.45 lakh. On behaviour, the plan assumes 90% of demand follows and breaks even"
+docs/JUDGE_QA.md,74%,named,retention needed,mes 90% of demand follows and breaks even at 74%; to beat closing nights a city nee
+docs/JUDGE_QA.md,76%,named,Mumbai beats closing,"at 74%; to beat closing nights a city needs 76% (Mumbai), 85% (Hyderabad) or 89% ("
+docs/JUDGE_QA.md,85%,named,Hyderabad beats closing,"at closing nights a city needs 76% (Mumbai), 85% (Hyderabad) or 89% (Gurugram). Ran"
+docs/JUDGE_QA.md,89%,named,Gurugram beats closing,"city needs 76% (Mumbai), 85% (Hyderabad) or 89% (Gurugram). Range on the official"
+docs/JUDGE_QA.md,₹2.08 lakh,named,"plan, conservative","9% (Gurugram). Range on the official margin: −₹2.08 lakh to +₹4.48 lakh.     - **""Why not p"
+docs/JUDGE_QA.md,₹4.48 lakh,named,"plan, optimistic","Range on the official margin: −₹2.08 lakh to +₹4.48 lakh.     - **""Why not pilot before clo"
+docs/JUDGE_QA.md,15%,named,Hyderabad beats 4 stores,Hyderabad and Gurugram: 2 stores win if only 15% or 11% of demand follows. Waiting
+docs/JUDGE_QA.md,11%,named,Gurugram beats 4 stores,ad and Gurugram: 2 stores win if only 15% or 11% of demand follows. Waiting costs a
+docs/JUDGE_QA.md,"₹28,500",input,"cost of waiting in Gurugram or Hyderabad, rounded","r 11% of demand follows. Waiting costs about ₹28,500 a week in each. The open question"
+docs/JUDGE_QA.md,90%,input,"retention assumption, or the service guardrail","rabad and Gurugram, not if retention is near 90%: 8 weeks detects a gap of about 6"
+docs/JUDGE_QA.md,4.7,named,Hyderabad pilot gap,"of about 6 points, and the expected gaps are 4.7 and 1.1. A longer test barely help"
+docs/JUDGE_QA.md,1.1,named,Gurugram pilot gap,"6 points, and the expected gaps are 4.7 and 1.1. A longer test barely helps, becau"
+docs/JUDGE_QA.md,90%,input,"retention assumption, or the service guardrail","ure are you that the plan makes money?""** At 90% retention the 95% sampling interva"
+docs/JUDGE_QA.md,95%,input,interval level,"he plan makes money?""** At 90% retention the 95% sampling interval is +₹1.20 to +₹2"
+docs/JUDGE_QA.md,₹1.20 lakh,named,"plan, low",t 90% retention the 95% sampling interval is +₹1.20 to +₹2.20 lakh. If you accept our
+docs/JUDGE_QA.md,₹2.20 lakh,named,"plan, high",ntion the 95% sampling interval is +₹1.20 to +₹2.20 lakh. If you accept our prior on retent
+docs/JUDGE_QA.md,100%,input,"whole, or upper end of the retention prior","If you accept our prior on retention (70/90/100%), the chance is above 99% on the o"
+docs/JUDGE_QA.md,99%,named,"chance, official (above)","retention (70/90/100%), the chance is above 99% on the official margin, 97% if ref"
+docs/JUDGE_QA.md,97%,named,"chance, refunds reversed","chance is above 99% on the official margin, 97% if refunds reverse the goods margi"
+docs/JUDGE_QA.md,1%,named,"chance, written off (below)","refunds reverse the goods margin, and below 1% if they are written off. The prior"
+docs/JUDGE_QA.md,₹25,input,fee tested,"s nearly break-even?""** With everyone paying ₹25 and 4 stores it still loses ₹8,184"
+docs/JUDGE_QA.md,"₹8,184",named,"Mumbai, 4 paid stores","ryone paying ₹25 and 4 stores it still loses ₹8,184 per 8 weeks (modelled). With 3 sto"
+docs/JUDGE_QA.md,"₹69,914",matched,city_recommendations.cm_recommended_base,"r 8 weeks (modelled). With 3 stores it makes +₹69,914 if at least 76% of demand follows."
+docs/JUDGE_QA.md,76%,named,Mumbai beats closing,"With 3 stores it makes +₹69,914 if at least 76% of demand follows. The rules are i"
+docs/JUDGE_QA.md,0.027,named,customer type p,"ustomers show a larger lift (Cochran's Q p = 0.027), but not after Holm across the th"
+docs/JUDGE_QA.md,0.080,named,"customer type p, Holm",Holm across the three dimensions tested (p = 0.080). We treat it as exploratory and d
+docs/JUDGE_QA.md,₹48.71,named,margin before store cost,"ts would look better. We report variable CM (₹48.71 per order, positive) separately so"
+docs/JUDGE_QA.md,"₹4,088",named,largest basket,"ep GMV outliers?""** The tail is smooth up to ₹4,088, which is plausible for grocery ba"
+docs/JUDGE_QA.md,₹21.52,named,night margin per order,askets. Excluding them changes night CM from −₹21.52 to −₹22.04: no conclusion changes.
+docs/JUDGE_QA.md,₹22.04,named,margin without outliers,"luding them changes night CM from −₹21.52 to −₹22.04: no conclusion changes. - **""The p"
+docs/JUDGE_QA.md,"21,000",input,"customers per arm, rounded","ant. Isn't the randomisation broken?""** With 21,000 per arm, tiny differences become '"
+docs/JUDGE_QA.md,0.031,named,largest standardised difference,"ificant'. The standardised differences are ≤ 0.031, and adjusting for them changes no"
+docs/JUDGE_QA.md,14.86%,input,the wrong value of error 1 in AI_JUDGMENT,"pensive option; a double-rounded Q12 answer (14.86% vs the true 14.85%), caught by the"
+docs/JUDGE_QA.md,14.85%,named,lift,"ouble-rounded Q12 answer (14.86% vs the true 14.85%), caught by the SQL-vs-Python reco"
+docs/JUDGE_QA.md,"₹8,184",named,"Mumbai, 4 paid stores","hich the city-by-city simulation overturned (−₹8,184). - **""Isn't day CM of ₹97 unfair"
+docs/JUDGE_QA.md,₹97,named,day margin per order,"n overturned (−₹8,184). - **""Isn't day CM of ₹97 unfair to nights?""** Yes, partly:"
+docs/JUDGE_QA.md,90%,input,"retention assumption, or the service guardrail","**On the demand assumption** - **""You assume 90% of demand follows. Where does 90%"
+docs/JUDGE_QA.md,90%,input,"retention assumption, or the service guardrail","You assume 90% of demand follows. Where does 90% come from?""** It is a judgement, a"
+docs/JUDGE_QA.md,25.1%,named,same store,e next night order comes from the same store 25.1% of the time against 25.0% if store
+docs/JUDGE_QA.md,25.0%,named,same store by chance,rom the same store 25.1% of the time against 25.0% if stores were picked at random; (
+docs/JUDGE_QA.md,106%,named,demand of customers of shut stores,"night order as much at night as the others (106%, 95% interval 98% to 113%, p = 0.1"
+docs/JUDGE_QA.md,95%,input,interval level,"order as much at night as the others (106%, 95% interval 98% to 113%, p = 0.13); ("
+docs/JUDGE_QA.md,98%,named,"..., low","h at night as the others (106%, 95% interval 98% to 113%, p = 0.13); (3) slower del"
+docs/JUDGE_QA.md,113%,named,"..., high","ght as the others (106%, 95% interval 98% to 113%, p = 0.13); (3) slower deliveries"
+docs/JUDGE_QA.md,0.13,named,"..., p","others (106%, 95% interval 98% to 113%, p = 0.13); (3) slower deliveries were not f"
+docs/JUDGE_QA.md,0.05%,named,later orders per minute,"eliveries were not followed by fewer orders (−0.05% per minute, −0.58% to +0.47%). Non"
+docs/JUDGE_QA.md,0.58%,named,"..., low","followed by fewer orders (−0.05% per minute, −0.58% to +0.47%). None of this is a clos"
+docs/JUDGE_QA.md,0.47%,named,"..., high","y fewer orders (−0.05% per minute, −0.58% to +0.47%). None of this is a closed store."
+docs/JUDGE_QA.md,28%,named,"within 15, 2 stores, low","livery times?""** The 15-minute promise, yes: 28–50% of orders with two stores inst"
+docs/JUDGE_QA.md,50%,named,"within 15, 2 stores, high","ery times?""** The 15-minute promise, yes: 28–50% of orders with two stores instead"
+docs/JUDGE_QA.md,80%,named,on time at night,28–50% of orders with two stores instead of 80%. A 25-minute promise would hold fo
+docs/JUDGE_QA.md,92%,named,"within 25, 2 stores, low",d of 80%. A 25-minute promise would hold for 92–99%. These figures use a rule of t
+docs/JUDGE_QA.md,99%,named,"within 25, 2 stores, high",f 80%. A 25-minute promise would hold for 92–99%. These figures use a rule of thumb
+docs/JUDGE_QA.md,1.96,input,normal limit,"lowing for eight looks raises the limit from 1.96 to 2.32 standard errors, and the t"
+docs/JUDGE_QA.md,2.32,named,limit for eight looks,"or eight looks raises the limit from 1.96 to 2.32 standard errors, and the total is"
+docs/JUDGE_QA.md,"200,000",input,number of shuffles,". The robust check needs no model at all: in 200,000 random re-shuffles of the groups,"
+docs/JUDGE_QA.md,14.85%,named,lift,"omers, and a fading effect. - **""Is the lift 14.85% or 3.7%?""** Both are right for dif"
+docs/JUDGE_QA.md,3.7%,named,lift weeks 15-16,"a fading effect. - **""Is the lift 14.85% or 3.7%?""** Both are right for different q"
+docs/JUDGE_QA.md,14.85%,named,lift,"?""** Both are right for different questions. 14.85% is what happened over 8 weeks. For"
+docs/JUDGE_QA.md,3.7%,named,lift weeks 15-16,"eks. For planning we use the last two weeks, 3.7%. A fitted curve levels off near 2%"
+docs/JUDGE_QA.md,2%,named,plateau,"weeks, 3.7%. A fitted curve levels off near 2%, and nothing above 7.8% is compati"
+docs/JUDGE_QA.md,7.8%,named,"plateau, upper","curve levels off near 2%, and nothing above 7.8% is compatible with the data. - **"""
+docs/JUDGE_QA.md,0.72,named,churn AUC,"he data. - **""Your churn model has an AUC of 0.72. Why not use it?""** Because order"
+docs/JUDGE_QA.md,0.72,named,churn AUC,** Because order count alone scores the same 0.72. A twelve-variable model that adds
+docs/JUDGE_QA.md,21.8,named,silent by chance,"adds nothing is a cost, not an insight. And 21.8 of the 22.1% who went silent would"
+docs/JUDGE_QA.md,22.1%,named,silent,"g is a cost, not an insight. And 21.8 of the 22.1% who went silent would have done so"
+docs/JUDGE_QA.md,1.2,named,"plan, low","so. It beats ""same night last week"" clearly (1.2 points lower error) and a 14-night"
+docs/JUDGE_QA.md,0.3,named,"cost of waiting, per city","error) and a 14-night average not reliably (0.3 points, interval −0.1 to 0.8). Dem"
+docs/JUDGE_QA.md,0.1,named,"..., p","t average not reliably (0.3 points, interval −0.1 to 0.8). Demand is flat.  **On the"
+docs/JUDGE_QA.md,0.8,named,"..., high","e not reliably (0.3 points, interval −0.1 to 0.8). Demand is flat.  **On the money*"
+docs/JUDGE_QA.md,22%,input,goods margin in the cost sheet,"?""** The cost sheet's formula charges Zippto 22% of each discount through the goods"
+docs/JUDGE_QA.md,₹0.45 lakh,named,"plan, refunds none, 100% of discounts","brands do not fund the rest, the plan makes −₹0.45 lakh. It breaks even when Zippto bears"
+docs/JUDGE_QA.md,84%,named,share of discounts at break-even,₹0.45 lakh. It breaks even when Zippto bears 84%. In that world Gurugram and Hydera
+docs/JUDGE_QA.md,₹300,input,minimum order tested,"stead of a fee?""** While delivery is free, a ₹300 minimum would gain ₹48,117. Once c"
+docs/JUDGE_QA.md,"₹48,117",named,"minimum, free","delivery is free, a ₹300 minimum would gain ₹48,117. Once customers pay ₹25 it loses ₹"
+docs/JUDGE_QA.md,₹25,input,fee tested,"nimum would gain ₹48,117. Once customers pay ₹25 it loses ₹31,735, because small pa"
+docs/JUDGE_QA.md,"₹31,735",named,"minimum, paid","ain ₹48,117. Once customers pay ₹25 it loses ₹31,735, because small paid orders already"
+docs/JUDGE_QA.md,₹3.18 lakh,named,NIGHT15 discounts,"NIGHT15 worth it?""** Not shown. It gave away ₹3.18 lakh, baskets with it are no larger, an"
+docs/JUDGE_QA.md,26%,named,NIGHT15 orders that must be extra,"are no larger, and it pays only if more than 26% of its orders are extra. It was no"
+docs/JUDGE_QA.md,₹48,named,"margin before store cost, worst night hour","r 3 a.m. help?""** No. Every night hour earns ₹48–49 per order before store cost, so"
+docs/JUDGE_QA.md,95/95 questions,count,project_counts.ai_questions = 95,"key is set. Evaluation on every build: 95/95 questions, 32/32 hostile queries blocked, 5/5 san"
+docs/JUDGE_QA.md,28 real cases,count,project_counts.ai_errors = 28,"ing. - **""Where did AI get it wrong?""** 28 real cases are in docs/AI_JUDGMENT.md. Three good"
+docs/SUBMISSION.md,600,input,form limit,"at you built"" (3 lines,   line breaks, limit 600)   Zippto Night Owl shows why nigh"
+docs/SUBMISSION.md,₹6.32 lakh,named,"night margin, 8 weeks",ppto Night Owl shows why night delivery lost ₹6.32 lakh over 8 weeks and how free delivery
+docs/SUBMISSION.md,90%,input,"retention assumption, or the service guardrail","much demand follows store closures, test the 90% assumption and review the ₹25 fee"
+docs/SUBMISSION.md,₹25,input,fee tested,"ures, test the 90% assumption and review the ₹25 fee and 11-store plan after 8 week"
+docs/SUBMISSION.md,365 characters including,count,project_counts.submission_characters = 365,"ion text  ## ""What you built"" (3 lines, 365 characters including line breaks, limit 600)  ``` Zippto Nig"
+reports/Zippto_Night_Owl_Deck.pptx,968,named,Gurugram trip-wire,"ity every Monday: if Gurugram has fewer than 968 orders after two weeks, stop. Afte"
+reports/Zippto_Night_Owl_Deck.pptx,6.3 lakh,named,"night margin, 8 weeks",show you the query behind it.  No. They lost 6.3 lakh rupees. The good news: the orders
+reports/Zippto_Night_Owl_Deck.pptx,"340,000",input,"raw rows, rounded","any number, the data. Almost a third of the 340,000 rows are stamped in UTC while the"
+reports/Zippto_Night_Owl_Deck.pptx,"3,490",named,fake night orders,"p runs on Indian time. Leave that alone, and 3,490 night orders appear before night d"
+reports/Zippto_Night_Owl_Deck.pptx,₹48.71,named,margin before store cost,lve answers match on  .  A night order earns ₹48.71 before store cost. The open store
+reports/Zippto_Night_Owl_Deck.pptx,"₹2,300",input,cost sheet,"8.71 before store cost. The open store costs ₹2,300 a night, whether it gets 5 orders"
+reports/Zippto_Night_Owl_Deck.pptx,84%,named,share of loss in two cities,"w the line, and Hyderabad and Gurugram cause 84% of the loss.  Free delivery was a"
+reports/Zippto_Night_Owl_Deck.pptx,"42,000",matched,cust_summary.customers,"ree delivery was a proper randomised test on 42,000 customers. It did raise night orde"
+reports/Zippto_Night_Owl_Deck.pptx,14.85%,named,lift,"000 customers. It did raise night orders, by 14.85%. We re-shuffled the groups 200,000"
+reports/Zippto_Night_Owl_Deck.pptx,"200,000",input,number of shuffles,"orders, by 14.85%. We re-shuffled the groups 200,000 times and never got a gap that lar"
+reports/Zippto_Night_Owl_Deck.pptx,32%,named,lift weeks 9-10,t a gap that large by luck. But it starts at 32% and ends at 3.7%. People tried it;
+reports/Zippto_Night_Owl_Deck.pptx,3.7%,named,lift weeks 15-16,ge by luck. But it starts at 32% and ends at 3.7%. People tried it; they did not for
+reports/Zippto_Night_Owl_Deck.pptx,₹193,named,fees per extra order,"And it is expensive. Each extra order costs ₹193 in fees we gave up, to win an orde"
+reports/Zippto_Night_Owl_Deck.pptx,₹62,named,margin of a paid order,"fees we gave up, to win an order that makes ₹62. It would need a 66% lift to pay."
+reports/Zippto_Night_Owl_Deck.pptx,66%,named,lift needed,win an order that makes ₹62. It would need a 66% lift to pay.  So: charge the fee a
+reports/Zippto_Night_Owl_Deck.pptx,25.1%,named,same store,s next night order comes from the same store 25.1% of the time. Picking one of four s
+reports/Zippto_Night_Owl_Deck.pptx,25.0%,named,same store by chance,. Picking one of four stores at random gives 25.0%. Customers do not have a store. Th
+reports/Zippto_Night_Owl_Deck.pptx,28%,named,"within 15, 2 stores, low","break is the promise. With two stores, only 28 to 50% of orders would arrive in 1"
+reports/Zippto_Night_Owl_Deck.pptx,50%,named,"within 15, 2 stores, high","is the promise. With two stores, only 28 to 50% of orders would arrive in 15 minut"
+reports/Zippto_Night_Owl_Deck.pptx,92%,named,"within 25, 2 stores, low","0% of orders would arrive in 15 minutes, but 92 to 99% in 25. So change the promis"
+reports/Zippto_Night_Owl_Deck.pptx,99%,named,"within 25, 2 stores, high","orders would arrive in 15 minutes, but 92 to 99% in 25. So change the promise first"
+reports/Zippto_Night_Owl_Deck.pptx,₹25,input,fee tested,"he promise first, then close stores.  Charge ₹25 everywhere. Keep four stores in Be"
+reports/Zippto_Night_Owl_Deck.pptx,6.3 lakh,named,"night margin, 8 weeks",in Hyderabad and Gurugram. That turns minus 6.3 lakh into plus 1.7 per eight weeks. It
+reports/Zippto_Night_Owl_Deck.pptx,1.7,named,plan,"urugram. That turns minus 6.3 lakh into plus 1.7 per eight weeks. It is a model, no"
+reports/Zippto_Night_Owl_Deck.pptx,2.1,named,"plan, conservative","s a model, not a promise: the range is minus 2.1 to plus 4.5, and it breaks even if"
+reports/Zippto_Night_Owl_Deck.pptx,4.5,named,"plan, optimistic","ot a promise: the range is minus 2.1 to plus 4.5, and it breaks even if 74% of dema"
+reports/Zippto_Night_Owl_Deck.pptx,74%,named,retention needed,"minus 2.1 to plus 4.5, and it breaks even if 74% of demand follows.  The biggest ri"
+reports/Zippto_Night_Owl_Deck.pptx,0.45 lakh,named,"plan, refunds none, 100% of discounts","romo discounts in full, the plan makes minus 0.45 lakh. If you write refunds off in full,"
+reports/Zippto_Night_Owl_Deck.pptx,1.6,named,"plan, refunds full, 22% of discounts","akh. If you write refunds off in full, minus 1.6.  Zippto Night Owl Are late-night"
+reports/Zippto_Night_Owl_Deck.pptx,₹25,input,fee tested,": 20 to 25 minutes, not 15 Next week Charge  ₹25 night fee for everyone No free gro"
+reports/Zippto_Night_Owl_Deck.pptx,₹25,input,fee tested,t: the control group already shows demand at ₹25 Next week Consolidate  Mumbai to 3
+reports/Zippto_Night_Owl_Deck.pptx,90%,input,"retention assumption, or the service guardrail",ders per city against the stop line At least 90% of orders within 25 minutes After
+reports/Zippto_Night_Owl_Deck.pptx,"₹67,000",input,"cost of waiting (Rs 66,767), rounded","One number per city says stop. Waiting costs ₹67,000 a week ‹#› HYPOTHETICAL  ·  stop l"
+reports/Zippto_Night_Owl_Deck.pptx,₹25,input,fee tested,normal weekly noise; waiting means charging ₹25 but keeping all 16 stores City Ord
+reports/Zippto_Night_Owl_Deck.pptx,"1,850",named,Mumbai orders expected in 2 weeks,"stores Demand needed to beat closing Mumbai 1,850 1,475 75% 76% Gurugram 1,064 968 1"
+reports/Zippto_Night_Owl_Deck.pptx,"1,475",named,Mumbai trip-wire,"s Demand needed to beat closing Mumbai 1,850 1,475 75% 76% Gurugram 1,064 968 11% 89%"
+reports/Zippto_Night_Owl_Deck.pptx,75%,named,Mumbai beats 4 stores,"nd needed to beat closing Mumbai 1,850 1,475 75% 76% Gurugram 1,064 968 11% 89% Hyd"
+reports/Zippto_Night_Owl_Deck.pptx,76%,named,Mumbai beats closing,"eeded to beat closing Mumbai 1,850 1,475 75% 76% Gurugram 1,064 968 11% 89% Hyderab"
+reports/Zippto_Night_Owl_Deck.pptx,"1,064",named,Gurugram orders expected in 2 weeks,"closing Mumbai 1,850 1,475 75% 76% Gurugram 1,064 968 11% 89% Hyderabad 1,082 949 15"
+reports/Zippto_Night_Owl_Deck.pptx,968,named,Gurugram trip-wire,"ng Mumbai 1,850 1,475 75% 76% Gurugram 1,064 968 11% 89% Hyderabad 1,082 949 15% 85"
+reports/Zippto_Night_Owl_Deck.pptx,11%,named,Gurugram beats 4 stores,"umbai 1,850 1,475 75% 76% Gurugram 1,064 968 11% 89% Hyderabad 1,082 949 15% 85%  W"
+reports/Zippto_Night_Owl_Deck.pptx,89%,named,Gurugram beats closing,"i 1,850 1,475 75% 76% Gurugram 1,064 968 11% 89% Hyderabad 1,082 949 15% 85%  Why n"
+reports/Zippto_Night_Owl_Deck.pptx,"1,082",named,Hyderabad orders expected in 2 weeks,"75% 76% Gurugram 1,064 968 11% 89% Hyderabad 1,082 949 15% 85%  Why not pilot one cit"
+reports/Zippto_Night_Owl_Deck.pptx,949,named,Hyderabad trip-wire,"% Gurugram 1,064 968 11% 89% Hyderabad 1,082 949 15% 85%  Why not pilot one city fi"
+reports/Zippto_Night_Owl_Deck.pptx,15%,named,Hyderabad beats 4 stores,"rugram 1,064 968 11% 89% Hyderabad 1,082 949 15% 85%  Why not pilot one city first?"
+reports/Zippto_Night_Owl_Deck.pptx,85%,named,Hyderabad beats closing,"am 1,064 968 11% 89% Hyderabad 1,082 949 15% 85%  Why not pilot one city first? In"
+reports/Zippto_Night_Owl_Deck.pptx,15%,named,Hyderabad beats 4 stores,d Gurugram two stores beat four even if only 15% and 11% of demand follows. Keeping
+reports/Zippto_Night_Owl_Deck.pptx,11%,named,Gurugram beats 4 stores,am two stores beat four even if only 15% and 11% of demand follows. Keeping four co
+reports/Zippto_Night_Owl_Deck.pptx,"₹28,500",input,"cost of waiting in Gurugram or Hyderabad, rounded","of demand follows. Keeping four costs about ₹28,500 a week in each.  What would change"
+reports/Zippto_Night_Owl_Deck.pptx,10%,named,"lift, low","mind Orders under the red number, more than 10% of night orders later than 25 minu"
+reports/Zippto_Night_Owl_Deck.pptx,₹25,input,fee tested,ns for today ‹#›   1 End free night delivery ₹25 for everyone. Free delivery needed
+reports/Zippto_Night_Owl_Deck.pptx,66%,named,lift needed,ery ₹25 for everyone. Free delivery needed a 66% lift to pay; it delivered 15%. 2 R
+reports/Zippto_Night_Owl_Deck.pptx,15%,named,lift,"ivery needed a 66% lift to pay; it delivered 15%. 2 Run 11 night stores, not 16 Ben"
+reports/Zippto_Night_Owl_Deck.pptx,₹6.32 lakh,named,"night margin, 8 weeks",_all.py  ·     ·    dashboard  ·     Losing: ₹6.32 lakh in eight weeks. The cause is store
+reports/Zippto_Night_Owl_Deck.pptx,₹21.52,named,night margin per order,"ore cost; the plan is a model, not a result  −₹21.52 average margin of a night order. A"
+reports/Zippto_Night_Owl_Deck.pptx,₹97.17,named,day margin per order,e margin of a night order. A day order makes ₹97.17.  32.7 of 47.2 orders a store gets
+reports/Zippto_Night_Owl_Deck.pptx,32.7,named,orders per store-night,of a night order. A day order makes ₹97.17.  32.7 of 47.2 orders a store gets per ni
+reports/Zippto_Night_Owl_Deck.pptx,47.2,named,break-even orders,"ht order. A day order makes ₹97.17.  32.7 of 47.2 orders a store gets per night, aga"
+reports/Zippto_Night_Owl_Deck.pptx,₹1.70 lakh,named,plan,the number it needs to pay for being open.  +₹1.70 lakh per eight weeks if everyone pays ₹
+reports/Zippto_Night_Owl_Deck.pptx,₹25,input,fee tested,+₹1.70 lakh per eight weeks if everyone pays ₹25 and 11 of 16 stores stay open at n
+reports/Zippto_Night_Owl_Deck.pptx,₹2.08 lakh,named,"plan, conservative",nd 11 of 16 stores stay open at night. Range −₹2.08 lakh to +₹4.48 lakh. Decide: charge the
+reports/Zippto_Night_Owl_Deck.pptx,₹4.48 lakh,named,"plan, optimistic","res stay open at night. Range −₹2.08 lakh to +₹4.48 lakh. Decide: charge the fee, change th"
+reports/Zippto_Night_Owl_Deck.pptx,"102,224",matched,answers.q11_utc_rows,"y rule and its row count is in the audit log 102,224 UTC timestamps converted 3,702 dup"
+reports/Zippto_Night_Owl_Deck.pptx,"3,702",named,duplicates,"e audit log 102,224 UTC timestamps converted 3,702 duplicate rows removed, after conv"
+reports/Zippto_Night_Owl_Deck.pptx,900,named,test orders,"702 duplicate rows removed, after conversion 900 test orders removed 27 of 27 answe"
+reports/Zippto_Night_Owl_Deck.pptx,₹637,named,margin of the best night store,"rugram. Dark blue: the one store above zero (+₹637), which also earns a little more p"
+reports/Zippto_Night_Owl_Deck.pptx,₹48.71,named,margin before store cost,"7), which also earns a little more per order ₹48.71 earned by one night order before t"
+reports/Zippto_Night_Owl_Deck.pptx,"₹2,300",input,cost sheet,"by one night order before the store is paid ₹2,300 to keep one store open for one nig"
+reports/Zippto_Night_Owl_Deck.pptx,84%,named,share of loss in two cities,"tore open for one night, with 5 orders or 50 84% of the loss comes from Hyderabad a"
+reports/Zippto_Night_Owl_Deck.pptx,14.85%,named,lift,"rugram  Free delivery raised night orders by 14.85%, then the effect faded ‹#› CAUSAL"
+reports/Zippto_Night_Owl_Deck.pptx,"42,000",matched,cust_summary.customers,"fect faded ‹#› CAUSAL  ·  randomised test on 42,000 customers; bars show the lift in e"
+reports/Zippto_Night_Owl_Deck.pptx,95%,input,interval level,"s show the lift in each week, thin lines the 95% interval 10–20% 95% interval of th"
+reports/Zippto_Night_Owl_Deck.pptx,10%,named,"lift, low","ft in each week, thin lines the 95% interval 10–20% 95% interval of the average li"
+reports/Zippto_Night_Owl_Deck.pptx,20%,named,"lift, high","in each week, thin lines the 95% interval 10–20% 95% interval of the average lift 0"
+reports/Zippto_Night_Owl_Deck.pptx,95%,input,interval level,"ach week, thin lines the 95% interval 10–20% 95% interval of the average lift 0 of"
+reports/Zippto_Night_Owl_Deck.pptx,"200,000",input,number of shuffles,"10–20% 95% interval of the average lift 0 of 200,000 random re-shuffles of the groups g"
+reports/Zippto_Night_Owl_Deck.pptx,32%,named,lift weeks 9-10,huffles of the groups gave a lift this large 32% → 3.7% first two weeks against the
+reports/Zippto_Night_Owl_Deck.pptx,3.7%,named,lift weeks 15-16,s of the groups gave a lift this large 32% → 3.7% first two weeks against the last t
+reports/Zippto_Night_Owl_Deck.pptx,₹193,named,fees per extra order,against the last two  Each extra order cost ₹193 in lost fees and brought in ₹62 ‹#
+reports/Zippto_Night_Owl_Deck.pptx,₹62,named,margin of a paid order,order cost ₹193 in lost fees and brought in ₹62 ‹#› CAUSAL and OBSERVED  ·  fee in
+reports/Zippto_Night_Owl_Deck.pptx,₹193,named,fees per extra order,its extra orders; margin before store cost  ₹193 of fees given up to win one extra
+reports/Zippto_Night_Owl_Deck.pptx,₹62,named,margin of a paid order,193 of fees given up to win one extra order  ₹62 earned by a paid night order befor
+reports/Zippto_Night_Owl_Deck.pptx,₹25,input,fee tested,th two stores is modelled as a range  Charge ₹25 and run 11 of 16 night stores: fro
+reports/Zippto_Night_Owl_Deck.pptx,₹6.32 lakh,named,"night margin, 8 weeks",arge ₹25 and run 11 of 16 night stores: from −₹6.32 lakh to +₹1.70 lakh ‹#› HYPOTHETICAL  ·
+reports/Zippto_Night_Owl_Deck.pptx,₹1.70 lakh,named,plan,n 11 of 16 night stores: from −₹6.32 lakh to +₹1.70 lakh ‹#› HYPOTHETICAL  ·  simulated eig
+reports/Zippto_Night_Owl_Deck.pptx,90%,input,"retention assumption, or the service guardrail","‹#› HYPOTHETICAL  ·  simulated eight weeks; 90% of demand assumed to follow, 74% n"
+reports/Zippto_Night_Owl_Deck.pptx,74%,named,retention needed,"ight weeks; 90% of demand assumed to follow, 74% needed to break even City Night st"
+reports/Zippto_Night_Owl_Deck.pptx,"₹17,816",matched,city_recommendations.observed_night_cm_8wk,"Night stores Now Plan Bengaluru 4, no change −₹17,816 +₹83,232 Mumbai 4 → 3 −₹84,422 +₹6"
+reports/Zippto_Night_Owl_Deck.pptx,"₹83,232",matched,city_recommendations.cm_all_pay_4_stores_base,"res Now Plan Bengaluru 4, no change −₹17,816 +₹83,232 Mumbai 4 → 3 −₹84,422 +₹69,914 Hyd"
+reports/Zippto_Night_Owl_Deck.pptx,"₹84,422",matched,city_recommendations.observed_night_cm_8wk,"4, no change −₹17,816 +₹83,232 Mumbai 4 → 3 −₹84,422 +₹69,914 Hyderabad 4 → 2 −₹263,896"
+reports/Zippto_Night_Owl_Deck.pptx,"₹69,914",matched,city_recommendations.cm_recommended_base,"ange −₹17,816 +₹83,232 Mumbai 4 → 3 −₹84,422 +₹69,914 Hyderabad 4 → 2 −₹263,896 +₹14,098"
+reports/Zippto_Night_Owl_Deck.pptx,"₹263,896",matched,city_recommendations.observed_night_cm_8wk,"mbai 4 → 3 −₹84,422 +₹69,914 Hyderabad 4 → 2 −₹263,896 +₹14,098 Gurugram 4 → 2 −₹265,380"
+reports/Zippto_Night_Owl_Deck.pptx,"₹14,098",matched,city_recommendations.cm_recommended_base,"−₹84,422 +₹69,914 Hyderabad 4 → 2 −₹263,896 +₹14,098 Gurugram 4 → 2 −₹265,380 +₹3,186 R"
+reports/Zippto_Night_Owl_Deck.pptx,"₹265,380",matched,city_recommendations.observed_night_cm_8wk,"abad 4 → 2 −₹263,896 +₹14,098 Gurugram 4 → 2 −₹265,380 +₹3,186 Range −₹2.08 lakh to +₹4.4"
+reports/Zippto_Night_Owl_Deck.pptx,"₹3,186",named,Gurugram plan,"−₹263,896 +₹14,098 Gurugram 4 → 2 −₹265,380 +₹3,186 Range −₹2.08 lakh to +₹4.48 lakh A"
+reports/Zippto_Night_Owl_Deck.pptx,₹2.08 lakh,named,"plan, conservative","4,098 Gurugram 4 → 2 −₹265,380 +₹3,186 Range −₹2.08 lakh to +₹4.48 lakh Assumes 90% of dema"
+reports/Zippto_Night_Owl_Deck.pptx,₹4.48 lakh,named,"plan, optimistic","4 → 2 −₹265,380 +₹3,186 Range −₹2.08 lakh to +₹4.48 lakh Assumes 90% of demand follows. Nob"
+reports/Zippto_Night_Owl_Deck.pptx,90%,input,"retention assumption, or the service guardrail",186 Range −₹2.08 lakh to +₹4.48 lakh Assumes 90% of demand follows. Nobody has meas
+reports/Zippto_Night_Owl_Deck.pptx,74%,named,retention needed,% of demand follows. Nobody has measured it; 74% is break-even Beats 16 paid stores
+reports/Zippto_Night_Owl_Deck.pptx,₹5.34 lakh,named,plan against 4 paid stores,break-even Beats 16 paid stores by at least +₹5.34 lakh in every accounting view  Two book
+reports/Zippto_Night_Owl_Deck.pptx,84%,named,share of discounts at break-even,nts? The plan stands while Zippto pays up to 84% of them. 2 How are refunds booked?
+reports/Zippto_Night_Owl_Deck.pptx,"₹2,300",input,cost sheet,"every city is better off shut at night. 3 Is ₹2,300 a night saved when a store shuts?"
+reports/Zippto_Night_Owl_Deck.pptx,19-page,count,project_counts.pages = 19,le: python run_all.py  ·  220 tests  ·  19-page dashboard  ·  95/95 questions  Losing:
+reports/Zippto_Night_Owl_Deck.pptx,95/95 questions,count,project_counts.ai_questions = 95,·  220 tests  ·  19-page dashboard  ·  95/95 questions  Losing: ₹6.32 lakh in eight weeks. The
+reports/Zippto_Night_Owl_Deck.pptx,220 tests,count,project_counts.tests = 220,rom the raw file: python run_all.py  ·  220 tests  ·  19-page dashboard  ·  95/95 questio
+reports/Zippto_Night_Owl_Deck.pptx,all 27 checks,count,project_counts.sql_python_checks = 27,"in SQL, and the twelve answers match on all 27 checks.  A night order earns ₹48.71 before sto"
+dashboard/app.py,₹25,input,fee tested,OBSERVED ·  {}  even if all paid ₹25
+dashboard/app.py,90%,input,"retention assumption, or the service guardrail","ight demand to follow; the base case assumes 90%, which was never measured. * **Fee"
+dashboard/app.py,₹25,input,fee tested,"0%, which was never measured. * **Fees above ₹25 were never tested.** The simulator"
+dashboard/app.py,₹25,input,fee tested,* The simulator extrapolates linearly beyond ₹25. * **Discounts are a second open q
+dashboard/app.py,"₹2,300",input,cost sheet,"assumes a closed store-night saves the whole ₹2,300."
+dashboard/app.py,₹25,input,fee tested,s:** end the free-delivery waiver and charge ₹25 everywhere. Move Gurugram and Hyde
+dashboard/app.py,₹35,input,proposed test fee,"ght, a load not yet seen on average); test a ₹35 fee in one city; re-forecast."
+dashboard/app.py,90%,input,retention assumption,"at 90%:  {} , 95% sampling interval  {}"
+dashboard/app.py,95%,input,interval level,"at 90%:  {} , 95% sampling interval  {}  to  {}"
+dashboard/app.py,100%,input,"whole, or upper end of the retention prior","JUDGEMENT, not the slider · retention 70/90/100% ·  {}  with 60/80/100%"
+dashboard/app.py,100%,input,"whole, or upper end of the retention prior",der · retention 70/90/100% ·  {}  with 60/80/100%
+dashboard/app.py,95%,input,interval level,"stain, so it is never called best. Whiskers: 95% sampling interval."
+dashboard/app.py,90%,input,"retention assumption, or the service guardrail","ange at a time from the official plan ( {} , 90% retained). Ranges: retention 80–10"
+dashboard/app.py,80%,input,retention case or test power,"plan ( {} , 90% retained). Ranges: retention 80–100%, rider ±10%, others ±5% (illu"
+dashboard/app.py,100%,input,"whole, or upper end of the retention prior","n ( {} , 90% retained). Ranges: retention 80–100%, rider ±10%, others ±5% (illustrat"
+dashboard/app.py,10%,input,"rider-cost case, or the dropped hold-out","retained). Ranges: retention 80–100%, rider ±10%, others ±5% (illustrative); sampli"
+dashboard/app.py,5%,input,case settings,"anges: retention 80–100%, rider ±10%, others ±5% (illustrative); sampling noise is"
+dashboard/app.py,90%,input,"retention assumption, or the service guardrail",% to beat closing nights (base case assumes 90%).
+dashboard/app.py,₹21.52,named,night margin per order,· all cities since launch  Night margin was  −₹21.52 per order  over 8 weeks. Day order
+dashboard/app.py,₹97.17,named,day margin per order,per order  over 8 weeks. Day orders earned  +₹97.17  each before fixed costs. Charge ₹
+dashboard/app.py,₹25,input,fee tested,ed  +₹97.17  each before fixed costs. Charge ₹25 per night order and keep 11 stores
+dashboard/app.py,90%,input,"retention assumption, or the service guardrail","ght order and keep 11 stores open ( {} ). At 90% assumed demand retention, the hypo"
+dashboard/app.py,₹25,input,fee tested,**City volume decides it.** If everyone paid ₹25 with today's 4 night stores per ci
+dashboard/app.py,₹25,input,fee tested,{}  if all paid ₹25
+dashboard/app.py,10%,input,share or sensitivity step,Top 10% of customers earn  {} % of CM;  {}
+dashboard/app.py,95%,input,interval level,"ee delivery vs control:  {}  vs  {}  ( {} %, 95% CI  {} % to  {} %, p= {} ). Cheape"
+dashboard/app.py,95%,input,interval level,diff):** change in day orders per user  {}  (95% CI  {}  to  {} ). No daytime lift
+dashboard/app.py,53%,named,hold-out activity,Holdout activity is ~53% in every segment (lift ≈ 1.0): pas
+dashboard/app.py,1.0,input,rounding,ut activity is ~53% in every segment (lift ≈ 1.0): past night frequency does not pr
+dashboard/app.py,95%,input,interval level,95% CI  {} % to  {} %
+dashboard/app.py,95%,input,interval level,"slope: ** {}  night orders/user per week** (95% CI  {}  to  {} , p =  {} ; user-cl"
+dashboard/app.py,95%,input,interval level,by week 16. Early-vs-late lift gap  {}  pp (95% CI  {} – {} ). **This is a novelty
+dashboard/app.py,1.1,named,activity gap,"es differ significantly (pre-period activity +1.1 pp, tenure −3 days) but no standar"
+dashboard/app.py,0.1,input,balance rule,"than  {}  (practically negligible, threshold 0.1). Adjusting for city, cohort, pre-"
+dashboard/app.py,100%,input,"whole, or upper end of the retention prior",unassigned or invalid groups; fee compliance 100% (every night order charged per its
+dashboard/app.py,₹25,input,fee tested,ore** night margin per 8 weeks than charging ₹25 (full-window lift; worse with the
+dashboard/app.py,14.9%,named,lift,a **+ {} %** lift in night orders; observed +14.9% (fading to ~+4%). * No causal spil
+dashboard/app.py,4%,named,lift weeks 15-16,in night orders; observed +14.9% (fading to ~+4%). * No causal spillover to day ord
+dashboard/app.py,0.95%,named,day orders lift,"~+4%). * No causal spillover to day orders (+0.95%, n.s.) and no retention gain (week"
+dashboard/app.py,1.5%,named,late activity lift,"and no retention gain (weeks 13–16 activity +1.5%, n.s.). * **Verdict:** free delive"
+dashboard/app.py,95%,input,interval level,t in night orders per assigned user by  {}  (95% CI; blue = significant after Holm)
+dashboard/app.py,22%,input,goods margin in the cost sheet,22% × (GMV−disc) + fee
+dashboard/app.py,₹1 L,input,definition,"Night =  –  IST. Amounts in INR. ₹1 L = 100,000; ₹1 Cr = 10,000,000."
+dashboard/app.py,"100,000",input,definition,"Night =  –  IST. Amounts in INR. ₹1 L = 100,000; ₹1 Cr = 10,000,000."
+dashboard/app.py,₹1,input,definition,"t =  –  IST. Amounts in INR. ₹1 L = 100,000; ₹1 Cr = 10,000,000."
+dashboard/app.py,"10,000,000",input,definition,"IST. Amounts in INR. ₹1 L = 100,000; ₹1 Cr = 10,000,000."
+dashboard/app.py,110%,input,rule for Expand,se and conservative cases with utilisation ≥ 110% of paid break-even; Maintain = pro
+dashboard/app.py,90%,input,"retention assumption, or the service guardrail",eded retention is within 5 pp of the assumed 90%.
+dashboard/app.py,₹25,input,fee tested,ght contribution margin with everyone paying ₹25 · sidebar filters do not apply
+dashboard/app.py,90%,input,"retention assumption, or the service guardrail",Waiting costs assume 90% of demand follows. Detectable gap
+dashboard/app.py,5%,input,case settings,"rates are for the official margin, one-sided 5% test at 80% power, true retention"
+dashboard/app.py,80%,input,a what-if setting,"or the official margin, one-sided 5% test at 80% power, true retention 90%. ""Wrong"
+dashboard/app.py,90%,input,"retention assumption, or the service guardrail","e-sided 5% test at 80% power, true retention 90%. ""Wrong stop"" = closing a city tha"
+dashboard/app.py,₹25,input,fee tested,Break-even if all paid ₹25
+dashboard/app.py,"4,000",input,bootstrap draws,"* **Sampling interval:** 4,000 bootstrap resamples of assigned us"
+dashboard/app.py,"20,000",matched,decision_risk_summary.simulations,"stay together. * **Chance of making money:** 20,000 simulations combining that noise w"
+dashboard/app.py,₹25,input,fee tested,"ery lift is irrelevant here.** Everyone pays ₹25 in every option, and the control g"
+dashboard/app.py,₹25,input,fee tested,nd the control group already shows demand at ₹25. * **Not modelled:** cost of closi
+dashboard/app.py,"₹2,300",input,cost sheet,"assumes a closed store-night saves the full ₹2,300. * **Code:**  ; tables   and  ."
+dashboard/app.py,90%,input,retention assumption,has ever closed; the plan still assumes only 90%
+dashboard/app.py,90%,input,retention assumption,Never measured. The base case assumes 90%. Applies only where stores close.
+dashboard/app.py,₹48.71,named,margin before store cost,"t is the problem.** Night variable margin is +₹48.71/order, but each night order carrie"
+dashboard/app.py,₹70.23,named,store cost per order,"+₹48.71/order, but each night order carries ₹70.23 of store cost. Break-even needs ~4"
+dashboard/app.py,32.7,named,orders per store-night,s ~47 orders per store-night; the average is 32.7 (only 12% of store-nights clear it
+dashboard/app.py,12%,named,store-nights above break-even,s per store-night; the average is 32.7 (only 12% of store-nights clear it).
+dashboard/app.py,14.9%,named,lift,**Free delivery buys orders at a loss.** +14.9% night orders per assigned user (95
+dashboard/app.py,95%,input,interval level,"ss.** +14.9% night orders per assigned user (95% CI +10.0% to +19.7%), but night va"
+dashboard/app.py,10.0%,named,"lift, low","14.9% night orders per assigned user (95% CI +10.0% to +19.7%), but night variable mar"
+dashboard/app.py,19.7%,named,"lift, high","t orders per assigned user (95% CI +10.0% to +19.7%), but night variable margin per us"
+dashboard/app.py,31%,named,night margin per user,"+19.7%), but night variable margin per user −31% and total margin per user −₹7.47."
+dashboard/app.py,₹7.47,named,total margin per user,rgin per user −31% and total margin per user −₹7.47. The lift fades: +32% in weeks 9–1
+dashboard/app.py,32%,named,lift weeks 9-10,otal margin per user −₹7.47. The lift fades: +32% in weeks 9–10 → +3.7% in weeks 15–
+dashboard/app.py,3.7%,named,lift weeks 15-16,−₹7.47. The lift fades: +32% in weeks 9–10 → +3.7% in weeks 15–16.
+dashboard/app.py,95%,input,interval level,CM ₹  95% sampling interval ₹  to ₹    order
+dashboard/app.py,₹24.36,named,"night margin, refunds reversed",f the official CM; refund-adjusted CM: night −₹24.36 (refund reverses 22% take) / −₹34.
+dashboard/app.py,22%,input,goods margin in the cost sheet,-adjusted CM: night −₹24.36 (refund reverses 22% take) / −₹34.44 (full write-off).
+dashboard/app.py,₹34.44,named,"night margin, refunds written off",: night −₹24.36 (refund reverses 22% take) / −₹34.44 (full write-off).
+dashboard/app.py,"₹2,300",input,cost sheet,"(sidebar filters do not apply). Store cost: ₹2,300 per night-enabled store-night, spr"
+dashboard/app.py,₹58,input,cost sheet,Night hours: rider ₹58 (vs ₹34 by day) plus ~₹70 of store
+dashboard/app.py,₹34,input,cost sheet,Night hours: rider ₹58 (vs ₹34 by day) plus ~₹70 of store cost ag
+dashboard/app.py,₹70,named,store cost per order,Night hours: rider ₹58 (vs ₹34 by day) plus ~₹70 of store cost against ~₹114 of net
+dashboard/app.py,₹114,named,net revenue per night order,₹34 by day) plus ~₹70 of store cost against ~₹114 of net revenue. The store cost is
+dashboard/app.py,"₹2,300",input,cost sheet,"14 of net revenue. The store cost is a fixed ₹2,300 block per store-night spread over"
+dashboard/app.py,"42,000",matched,cust_summary.customers,"of 42,000 assigned users"
+dashboard/app.py,"2,500",input,k-means sample,"re?** (k-means on standardised RFM features, 2,500-customer sample)"
+dashboard/app.py,"42,000",matched,cust_summary.customers,"mer level on 28-Sep-  · ITT population = all 42,000 assigned users (zero-order users i"
+dashboard/app.py,₹0,input,zero,rs (zero-order users included) · treatment = ₹0 night fee vs ₹25 control · day fee
+dashboard/app.py,₹25,input,fee tested,sers included) · treatment = ₹0 night fee vs ₹25 control · day fee ₹15 for both · w
+dashboard/app.py,₹15,input,day fee,ment = ₹0 night fee vs ₹25 control · day fee ₹15 for both · window = weeks 9–16.
+dashboard/app.py,95%,input,interval level,Relative effect of free delivery with 95% CI (%)
+dashboard/app.py,100%,input,retention case,100% = nobody leaves
+dashboard/app.py,2.3%,named,discount share of night sales,Discounts as observed (about 2.3% of GMV)
+dashboard/app.py,₹25,input,fee tested,Fees above ₹25 are outside the tested range: dema
+dashboard/app.py,505,named,"night orders per night, forecast","s). The launch spike decays to a plateau of ~505 orders/night, so flat models beat"
+dashboard/app.py,50%,input,share of customers with free delivery,50% = as in the experiment
+dashboard/app.py,22%,input,goods margin in the cost sheet,22% = official formula
+dashboard/app.py,₹25,input,fee tested,"Plan: everyone pays ₹25,"
+dashboard/app.py,95%,input,interval level,"st orders per night by hour, next 28 nights (95% interval)"
+dashboard/app.py,"3,490",named,fake night orders,"Without the UTC→IST fix, 3,490 fake 'night' orders appear before"
+dashboard/app.py,₹33.33,named,margin without cleaning,"sted and night CM per order is overstated as −₹33.33. Exact-row dedupe alone misses 2,5"
+dashboard/app.py,"2,569",named,duplicates that are not identical copies,"ed as −₹33.33. Exact-row dedupe alone misses 2,569 UTC/IST duplicate twins."
+dashboard/app.py,3.7%,named,lift weeks 15-16,Last two weeks (+3.7%)
+dashboard/app.py,14.9%,named,lift,Whole experiment (+14.9%)
+dashboard/app.py,22%,input,goods margin in the cost sheet,Reverse the 22% margin
+dashboard/views.py,95%,input,interval level,OBSERVED · 95% interval  {} % to  {} %
+dashboard/views.py,95%,input,interval level,SERVED · busiest planned hour: up to  {}  on 95% of nights
+dashboard/views.py,₹25,input,fee tested,The ₹25 fee fixes the small-basket problem
+dashboard/views.py,₹295,named,"basket needed, free","lem by itself.  Without it, an order needs a ₹295 basket to cover its rider and pack"
+dashboard/views.py,₹182,named,"basket needed, paid","more than one in five falls short. With it, ₹182 is enough. A minimum order would a"
+dashboard/views.py,22%,input,goods margin in the cost sheet,deducts no refunds and lets Zippto bear only 22% of each discount. The cost sheet d
+dashboard/views.py,95%,input,interval level,95% interval  {}  to  {}
+dashboard/views.py,95%,input,interval level,95% interval  {}  to  {}
+dashboard/views.py,75%,input,"action line, our judgement","s paid break-even ( {} – {} ), on time below 75%, more than 8% refunded, margin bel"
+dashboard/views.py,8%,input,"action line, our judgement","en ( {} – {} ), on time below 75%, more than 8% refunded, margin below zero. The f"
+dashboard/views.py,75%,input,"action line, our judgement",The first and last come from the cost sheet; 75% and 8% are our judgement.
+dashboard/views.py,8%,input,"action line, our judgement",t and last come from the cost sheet; 75% and 8% are our judgement.
+dashboard/views.py,95%,input,interval level,"ery  {}  weeks towards about  {} %, and with 95% confidence settles below  {} %. A"
+dashboard/views.py,0.001,input,upper bound of the slope p-value,w  {} %. A constant effect is ruled out (p < 0.001). In any two weeks the test can on
+dashboard/views.py,0.5,input,AUC of a guess,"OBSERVED ·  {}  with order count alone (0.5 = coin toss, 1 = perfect)"
+dashboard/views.py,95%,input,interval level,aunch the excess over chance is  {}  points (95% interval  {}  to  {} ): real but s
+dashboard/views.py,95%,input,interval level,FORECAST · 95% interval  {} – {}
+dashboard/views.py,₹25,input,fee tested,roven:** offering free delivery instead of a ₹25 fee caused more night orders. Cust
+dashboard/views.py,₹62,named,margin of a paid order,ould have come anyway are free too. It earns ₹62.
+dashboard/views.py,95%,input,interval level,OBSERVED · of the level when they are open (95% interval): no loss found
+dashboard/views.py,90%,input,"retention assumption, or the service guardrail",ht. That supports the plan's assumption that 90% of demand follows. It does not pro
+dashboard/views.py,₹25,input,fee tested,"OBSERVED · free delivery → with the ₹25 fee, before store cost"
+dashboard/views.py,₹25,input,fee tested,"HYPOTHETICAL: 8 weeks, everyone pays ₹25, 90% of demand kept where stores c"
+dashboard/views.py,90%,input,"retention assumption, or the service guardrail","HYPOTHETICAL: 8 weeks, everyone pays ₹25, 90% of demand kept where stores close."
+dashboard/views.py,₹25,input,fee tested,"THETICAL: weekly expectation = everyone pays ₹25 and all demand follows, from the e"
+dashboard/views.py,95%,input,interval level,he lift under 17 different analysis choices (95% interval)
+dashboard/views.py,80%,input,retention case or test power,Demand kept after closures is an assumption (80–100%); see Demand & Capacity for t
+dashboard/views.py,100%,input,retention case,and kept after closures is an assumption (80–100%); see Demand & Capacity for the ev
+dashboard/views.py,90%,input,retention assumption,"ot** used in the plan, which keeps the lower 90%. They cannot capture a lasting cha"
+dashboard/views.py,₹25,input,fee tested,Once everyone pays ₹25
+dashboard/views.py,95%,input,interval level,95% band for all 8 looks
+dashboard/views.py,90%,input,"retention assumption, or the service guardrail","Plan, 90% follows (base case)"
+dashboard/views.py,22%,input,goods margin in the cost sheet,Refunds reverse the 22% margin
+dashboard/ask.py,95%,input,interval level,"{} , with 95% margin of error"
+ai_assistant/offline.py,"2,300",input,cost sheet,"ht store cost:  {}  per order, the fixed INR 2,300 per store-night spread over only"
+ai_assistant/offline.py,95%,input,interval level,"( {}  to  {} ), roughly  {}  a night. Daily 95% range about  {} - {}  orders (mode"
+ai_assistant/offline.py,95%,input,interval level,es. Sampling noise alone gives  {}  to  {}  (95% interval). The biggest risk is how
+ai_assistant/offline.py,"2,300",input,cost sheet,"{}  per order. Every city pays the same INR 2,300 per store-night, so cities with fe"
+ai_assistant/offline.py,"2,300",input,cost sheet,"ight includes the full night store cost (INR 2,300 x 16 stores x 56 nights). Day orde"
+ai_assistant/offline.py,95%,input,interval level,ers per assigned user was  {}  in week  {}  (95% CI  {}  to  {} ) and  {}  in week
+ai_assistant/offline.py,95%,input,interval level,(95% CI  {}  to  {} ) and  {}  in week  {}  (95% CI  {}  to  {} ).
+ai_assistant/offline.py,5%,input,sensitivity step or test level,"t INR 25 (from the control group). One-sided 5% test, 80% power, with observed nig"
+ai_assistant/offline.py,80%,input,retention case or test power,"(from the control group). One-sided 5% test, 80% power, with observed night-to-nigh"
+ai_assistant/offline.py,"20,000",matched,decision_risk_summary.simulations,"o-night dispersion; stopping rules simulated 20,000 times."
+ai_assistant/offline.py,90%,input,"retention assumption, or the service guardrail",Point estimates at 90% demand retention; the Decision Ris
+ai_assistant/offline.py,"4,000",input,bootstrap draws,"sampling noise from a user-level bootstrap (4,000 draws); probability from 20,000 si"
+ai_assistant/offline.py,"20,000",matched,decision_risk_summary.simulations,"el bootstrap (4,000 draws); probability from 20,000 simulations combining that noise w"
+ai_assistant/offline.py,70%,input,"the withdrawn guardrail, or the retention prior","lities rest on a prior for demand retention (70% / 90% / 100%), which is judgement,"
+ai_assistant/offline.py,90%,input,"retention assumption, or the service guardrail","rest on a prior for demand retention (70% / 90% / 100%), which is judgement, not d"
+ai_assistant/offline.py,100%,input,"whole, or upper end of the retention prior","on a prior for demand retention (70% / 90% / 100%), which is judgement, not data."
+ai_assistant/offline.py,"2,300",input,cost sheet,"Night store cost = the full cost sheet (INR 2,300 x 16 stores x 56 nights) divided b"
+ai_assistant/offline.py,95%,input,interval level,"week by week since launch, Welch t-test with 95% confidence intervals."
+ai_assistant/offline.py,"21,000",input,"customers per arm, rounded","tervals shown; single weeks are noisy (about 21,000 users per arm)."
+ai_assistant/offline.py,"2,300",input,cost sheet,"Break-even orders per store-night = INR 2,300 / the store's variable CM per nigh"
+ai_assistant/offline.py,95%,input,interval level,Daily 95% prediction intervals from backtest
+ai_assistant/offline.py,50%,input,share of customers with free delivery,Assumes the current pricing (50% free) and store network continue.
+ai_assistant/offline.py,"42,000",matched,cust_summary.customers,"experiment_summary (42,000 assigned users)"
+ai_assistant/decision_intents.py,95%,input,interval level,order  {} % as much at night as the others (95% interval  {} % to  {} %). The plan
+ai_assistant/decision_intents.py,95%,input,interval level,"duced later orders so far ( {} % per minute, 95% interval  {} % to  {} %)."
+ai_assistant/decision_intents.py,22%,input,goods margin in the cost sheet,the plan. The official margin charges Zippto 22% of each discount and the plan make
+ai_assistant/decision_intents.py,95%,input,interval level,"skets with the code are no larger ( {}  INR, 95% interval  {}  to  {} ). It pays on"
+ai_assistant/decision_intents.py,95%,input,interval level,ple order rarely. The excess is  {}  points (95% interval  {}  to  {} ). Order coun
+ai_assistant/decision_intents.py,0.5,input,AUC of a guess,"or slow orders predict nothing ( {} , where 0.5 is a coin toss). A win-back campai"
+ai_assistant/decision_intents.py,95%,input,interval level,"ought with free delivery costs  {}  in fees (95% interval  {}  to  {} ), because th"
+ai_assistant/decision_intents.py,90%,input,"retention assumption, or the service guardrail",hanges (FORECAST) and  {}  under the plan if 90% of demand follows (HYPOTHETICAL).
+ai_assistant/decision_intents.py,80%,input,a what-if setting,f 90% of demand follows (HYPOTHETICAL). With 80% following it is  {} ; charging eve
+ai_assistant/decision_intents.py,"2,300",input,cost sheet,"with it. The cost sheet gives one fixed INR 2,300 per store-night, so fewer stores i"
+ai_assistant/decision_intents.py,95%,input,interval level,"night delivery against  {}  without ( {} %, 95% interval  {} % to  {} %). So night"
+ai_assistant/decision_intents.py,95%,input,interval level,":  {}  night orders over the next 28 nights, 95% interval  {}  to  {} . In tests fr"
+ai_assistant/decision_intents.py,95%,input,interval level,it is still too small to pay. CAUSAL:  {} % (95% interval  {} % to  {} %).  {}  dif
+ai_assistant/decision_intents.py,95%,input,interval level,"the risk engine; weeks 2-7 allow for noise (95%), week 8 decides."
+ai_assistant/decision_intents.py,75%,input,"action line, our judgement",The on-time (75%) and refund (8%) lines are our jud
+ai_assistant/decision_intents.py,8%,input,"action line, our judgement",The on-time (75%) and refund (8%) lines are our judgement; the othe
+ai_assistant/decision_intents.py,25%,input,fee tested,Each city's margin with everyone paying INR 25 and 90% of demand kept where store
+ai_assistant/decision_intents.py,90%,input,"retention assumption, or the service guardrail","ity's margin with everyone paying INR 25 and 90% of demand kept where stores close,"
+ai_assistant/decision_intents.py,90%,input,"retention assumption, or the service guardrail",Point estimates at 90% of demand kept.
+ai_assistant/decision_intents.py,95%,input,interval level,95% interval from a Welch test.
+ai_assistant/decision_intents.py,22%,input,goods margin in the cost sheet,"packaging cost minus the fee, divided by the 22% goods margin."
+ai_assistant/decision_intents.py,95%,input,interval level,95% interval for the excess is shown.
+ai_assistant/decision_intents.py,95%,input,interval level,95% intervals from the experiment.
+ai_assistant/decision_intents.py,95%,input,interval level,95% intervals per analysis; they are n
+ai_assistant/decision_intents.py,95%,input,interval level,from the first night order's delivery time; 95% interval shown.
+ai_assistant/decision_intents.py,95%,input,interval level,"95% interval shown; 36,244 customers i"
+ai_assistant/decision_intents.py,"36,244",matched,churn_summary.train_customers,"95% interval shown; 36,244 customers in the second test."
+ai_assistant/related.py,"200,000",input,number of shuffles,"Random shuffles as extreme, of 200,000"
+src/reporting/build_report.py,"₹2,300",input,cost sheet,"before store cost, but a store-night costs ₹2,300 and gets  {}  orders where  {}  ar"
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail",mand follows the remaining stores; we assume 90%. The data supports that but cannot
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail",t stores turns  {}  into  {}  per 8 weeks if 90% of demand follows (HYPOTHETICAL).
+src/reporting/build_report.py,90%,input,retention assumption,"The assumption behind the plan: 90%.  When night stores close, we assu"
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail","0%.  When night stores close, we assume that 90% of the city's night orders still c"
+src/reporting/build_report.py,80%,input,a what-if setting,"surement: no night store has ever closed. If 80% follow, the plan makes  {} ; if 70"
+src/reporting/build_report.py,70%,input,a what-if setting,"osed. If 80% follow, the plan makes  {} ; if 70% follow,  {} ; it breaks even at  {"
+src/reporting/build_report.py,"4,602",named,excluded rows,"delivered +  {}  cancelled +  {}  refunds + 4,602 excluded (3,579 duplicate orders,"
+src/reporting/build_report.py,"3,579",named,duplicate orders,"cancelled +  {}  refunds + 4,602 excluded (3,579 duplicate orders, 123 duplicate re"
+src/reporting/build_report.py,123,named,duplicate refunds,"ds + 4,602 excluded (3,579 duplicate orders, 123 duplicate refunds, 900 test orders"
+src/reporting/build_report.py,900,named,test orders,"579 duplicate orders, 123 duplicate refunds, 900 test orders). Nothing is deleted s"
+src/reporting/build_report.py,0.22,input,goods margin in the cost sheet,Formula (per delivered order):  CM = 0.22 × (GMV − discount) + delivery fee
+src/reporting/build_report.py,₹7,input,cost sheet,unt) + delivery fee − rider cost(IST hour) − ₹7 − store-cost share. The store-cost
+src/reporting/build_report.py,"₹2,300",input,cost sheet,"− store-cost share. The store-cost share is ₹2,300 ÷ (delivered orders in that store-"
+src/reporting/build_report.py,896,input,16 stores x 56 nights,"lt from a grid of every store × every night (896 store-nights), so a store-night wi"
+src/reporting/build_report.py,"₹20,60,800",matched,econ_summary.overall.Night.store_cost_total,"d cost reconciles to the cost sheet exactly: ₹20,60,800."
+src/reporting/build_report.py,₹25,input,fee tested,"ivery is free, and  {}  if the customer pays ₹25.  {} % of free orders fall short,"
+src/reporting/build_report.py,95%,input,interval level,"nyway. Only  {}  points are left to explain (95% interval  {}  to  {} , so possibly"
+src/reporting/build_report.py,95%,input,interval level,"MSE, √forecast); on the backtest the total's 95% interval covered  {} % and its 80%"
+src/reporting/build_report.py,80%,input,"interval level, or the conservative retention case",e total's 95% interval covered  {} % and its 80% interval  {} % of actual nights. A
+src/reporting/build_report.py,505,named,"night orders per night, forecast",Reading: demand has levelled off at about 505 night orders per night. City forec
+src/reporting/build_report.py,0.1%,input,rounding of the city forecasts,ight. City forecasts sum to the total within 0.1%. The forecast assumes the current
+src/reporting/build_report.py,"27,309",matched,whatif_scenarios.night_orders,"f free delivery ends, the simulator projects 27,309 night orders per 8 weeks instead o"
+src/reporting/build_report.py,"29,343",matched,facts.night_orders,"s 27,309 night orders per 8 weeks instead of 29,343 (−7%) at the steady-state lift."
+src/reporting/build_report.py,7%,named,night orders if all pay,"night orders per 8 weeks instead of 29,343 (−7%) at the steady-state lift."
+src/reporting/build_report.py,"₹2,300",input,cost sheet,"re-level volume vs break-even ( {}  orders = ₹2,300 ÷  {} ).  {}  of 16 night stores m"
+src/reporting/build_report.py,22%,input,goods margin in the cost sheet,of the plan.** The cost sheet charges Zippto 22% of each discount. The plan stays p
+src/reporting/build_report.py,₹25,input,fee tested,"{}  orders** (today  {} ). If everyone paid ₹25, it needs ** {} **; if everyone go"
+src/reporting/build_report.py,22%,input,goods margin in the cost sheet,"Refund sensitivity: if a refund reverses the 22% margin, night CM is  {} ; if it is"
+src/reporting/build_report.py,95%,input,interval level,y day and at night spend  {}  less at night (95% interval  {}  to  {} ).
+src/reporting/build_report.py,95%,input,interval level,"y  {} . Baskets with it are no larger ( {} , 95% interval  {}  to  {} ). It pays on"
+src/reporting/build_report.py,0.031,named,largest standardised difference,"e standardised differences are tiny (|SMD| ≤ 0.031, far below the 0.1 rule of thumb)."
+src/reporting/build_report.py,0.1,input,balance rule,"ences are tiny (|SMD| ≤ 0.031, far below the 0.1 rule of thumb). City split p =  {}"
+src/reporting/build_report.py,95%,input,interval level,"gives up  {}  in fees for each extra order (95% interval  {}  to  {} ), and  {}  o"
+src/reporting/build_report.py,4%,named,lift weeks 15-16,"(p =  {} ). Use the steady-state lift (about 4%), not +15%, for planning."
+src/reporting/build_report.py,15%,named,lift,"). Use the steady-state lift (about 4%), not +15%, for planning."
+src/reporting/build_report.py,₹25,input,fee tested,"**Money:** each free order gives up the ₹25 fee, so night variable CM per orde"
+src/reporting/build_report.py,1.96,input,normal limit,widened for eight looks (z =  {}  instead of 1.96) the total still stands.
+src/reporting/build_report.py,3.1,named,Poisson mean,zero-truncated Poisson distribution with λ ≈ 3.1 almost exactly. An 86% repeat rate
+src/reporting/build_report.py,86%,named,repeat rate,distribution with λ ≈ 3.1 almost exactly. An 86% repeat rate is what random orderin
+src/reporting/build_report.py,95%,input,interval level,"he level of customers whose stores are open (95% interval  {} % to  {} %,  {}  cust"
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail","% to  {} %,  {}  customers). It supports the 90% assumption without proving it: tho"
+src/reporting/build_report.py,95%,input,interval level,"st night order goes with  {} % later orders (95% interval  {} % to + {} %), within"
+src/reporting/build_report.py,95%,input,interval level,was  {}  points smaller than the first rule (95% interval  {}  to  {} ) and  {}  po
+src/reporting/build_report.py,95%,input,interval level,more certain than any night.**  {}  orders (95% interval  {}  to  {} ); the typica
+src/reporting/build_report.py,84%,named,share of loss in two cities,"am to 2 night stores each, now.** They carry 84% of the night loss, and 4 stores is"
+src/reporting/build_report.py,85%,named,Hyderabad beats closing,he worst option there. Beating closure needs 85% and 89% of demand to follow; in Gu
+src/reporting/build_report.py,89%,named,Gurugram beats closing,option there. Beating closure needs 85% and 89% of demand to follow; in Gurugram t
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail",eriments:** store consolidation assumes that 90% of demand follows. The data suppor
+src/reporting/build_report.py,₹25,input,fee tested,Charge every customer ₹25 at night. Keep 4 night stores in B
+src/reporting/build_report.py,22%,input,goods margin in the cost sheet,22% × (GMV − discount) + delivery fee
+src/reporting/build_report.py,₹7,input,cost sheet,Net revenue − rider cost (by IST hour) − ₹7 packaging − night store cost
+src/reporting/build_report.py,"₹2,300",input,cost sheet,"₹2,300 per night-enabled store (16) per n"
+src/reporting/build_report.py,"₹20,60,800",matched,econ_summary.overall.Night.store_cost_total,"56), spread over that store-night's orders = ₹20,60,800"
+src/reporting/build_report.py,"42,000",matched,cust_summary.customers,"Night delivered orders per assigned user (42,000 users, zero-order users included)"
+src/reporting/build_report.py,"42,000",matched,cust_summary.customers,"promise. At the same time it randomised all 42,000 customers 50/50: one arm gets free"
+src/reporting/build_report.py,₹0,input,zero,"ers 50/50: one arm gets free night delivery (₹0), the control arm pays ₹25. Day de"
+src/reporting/build_report.py,₹25,input,fee tested,"ee night delivery (₹0), the control arm pays ₹25. Day delivery costs ₹15 for everyo"
+src/reporting/build_report.py,₹15,input,day fee,"the control arm pays ₹25. Day delivery costs ₹15 for everyone. After 8 weeks, the C"
+src/reporting/build_report.py,"17,710",named,rows that switch night and day,"ert UTC → IST (+ ); night/day flips avoided: 17,710"
+src/reporting/build_report.py,"1,133",named,byte-identical duplicates,"Keep first; only 1,133 are byte-identical"
+src/reporting/build_report.py,"₹1,647.50",named,outlier limit,"> Q3 + 3·IQR (₹1,647.50)"
+src/reporting/build_report.py,₹33.33,named,margin without cleaning,Reading: the UTC fix moves night CM from −₹33.33 to about −₹21 per order and moves
+src/reporting/build_report.py,₹21,input,"margin per night order, rounded","UTC fix moves night CM from −₹33.33 to about −₹21 per order and moves about 5,200 or"
+src/reporting/build_report.py,"5,200",input,"29,343 minus 24,154 night orders, rounded","3.33 to about −₹21 per order and moves about 5,200 orders into the night window. Dedu"
+src/reporting/build_report.py,₹21.52,named,night margin per order,and test removal then refine it to the final −₹21.52.
+src/reporting/build_report.py,"₹20,60,800",matched,econ_summary.overall.Night.store_cost_total,"ty; Q6/Q7 include the full night store cost (₹20,60,800); Q8 counts delivered night orders"
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail",The plan assumes 90% of night demand moves to the store
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail","ever closed, so nobody has measured it: the 90% is our judgement. The table shows"
+src/reporting/build_report.py,0.1%,input,rounding of the city forecasts,ch differs from the forecast of the total by 0.1%.
+src/reporting/build_report.py,3.67%,named,lift weeks 15-16,imulator assumptions: the steady-state lift (+3.67%) is used for fee changes (scenario
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail",ull-window lift); consolidating stores keeps 90% of that city's demand; costs come
+src/reporting/build_report.py,95%,input,interval level,95% sampling interval
+src/reporting/build_report.py,₹25,input,fee tested,"re is HYPOTHETICAL and assumes everyone pays ₹25. Sampling intervals come from 4,00"
+src/reporting/build_report.py,"4,000",input,bootstrap draws,"ryone pays ₹25. Sampling intervals come from 4,000 bootstrap resamples of customers."
+src/reporting/build_report.py,70%,input,"the withdrawn guardrail, or the retention prior","ecause retention was never measured: central 70% / 90% / 100%, pessimistic 60% / 80"
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail","retention was never measured: central 70% / 90% / 100%, pessimistic 60% / 80% / 10"
+src/reporting/build_report.py,100%,input,"whole, or upper end of the retention prior","tion was never measured: central 70% / 90% / 100%, pessimistic 60% / 80% / 100% (min"
+src/reporting/build_report.py,60%,input,retention prior,"sured: central 70% / 90% / 100%, pessimistic 60% / 80% / 100% (minimum, most likely"
+src/reporting/build_report.py,80%,input,retention case or test power,"central 70% / 90% / 100%, pessimistic 60% / 80% / 100% (minimum, most likely, maxi"
+src/reporting/build_report.py,100%,input,"whole, or upper end of the retention prior","al 70% / 90% / 100%, pessimistic 60% / 80% / 100% (minimum, most likely, maximum)."
+src/reporting/build_report.py,"₹2,300",input,cost sheet,"ed, does a closed store-night save the whole ₹2,300?"
+src/reporting/build_report.py,₹25,input,fee tested,Charge ₹25 at night to everyone.
+src/reporting/build_report.py,26%,named,NIGHT15 orders that must be extra,Extra orders above or below 26% of code orders
+src/reporting/build_report.py,₹35,input,proposed test fee,Test 3 stores in Bengaluru; test ₹35 against ₹25 in one city at random.
+src/reporting/build_report.py,₹25,input,fee tested,Test 3 stores in Bengaluru; test ₹35 against ₹25 in one city at random.
+src/reporting/build_report.py,3.11,input,Python version,"Stack: Python 3.11, pandas, DuckDB, SciPy and statsmo"
+src/reporting/build_report.py,₹70.23,named,store cost per order,build-up since launch. The night store cost (₹70.23 per order) turns a positive variab
+src/reporting/build_report.py,₹21,input,"margin per night order, rounded",er by IST hour. Every night hour loses about ₹21; day hours earn ₹90–99. Hours 04–0
+src/reporting/build_report.py,₹90,named,worst day hour,y night hour loses about ₹21; day hours earn ₹90–99. Hours 04–05 have no orders.
+src/reporting/build_report.py,₹25,input,fee tested,Once everyone pays ₹25
+src/reporting/build_report.py,₹25,input,fee tested,y while delivery is free; once customers pay ₹25 it costs more than it saves. It as
+src/reporting/build_report.py,95%,input,interval level,Figure 6. Left: weekly lift with 95% CI; by week 16 the CI includes 0.
+src/reporting/build_report.py,95%,input,interval level,where their orders before launch came from (95% intervals).
+src/reporting/build_report.py,95%,input,interval level,"ht: orders per store in the busiest hour, on 95% of nights, if all demand follows."
+src/reporting/build_report.py,80%,input,"interval level, or the conservative retention case",otal night orders: history and forecast with 80%/95% intervals.
+src/reporting/build_report.py,95%,input,interval level,night orders: history and forecast with 80%/95% intervals.
+src/reporting/build_report.py,95%,input,interval level,"ended store count by demand retained (bands: 95% interval); right, one driver chang"
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail","Options by city (official margin, 90% of demand retained where stores cl"
+src/reporting/build_report.py,"3,490",named,fake night orders,"orders before launch = 0. Naively there are 3,490."
+src/reporting/build_report.py,"2,569",named,duplicates that are not identical copies,"**Duplicates:** 2,569 of the 3,702 duplicates are the sa"
+src/reporting/build_report.py,"3,702",named,duplicates,"**Duplicates:** 2,569 of the 3,702 duplicates are the same order re-s"
+src/reporting/build_report.py,"42,000",matched,cust_summary.customers,"**Analysis:** intention-to-treat over all 42,000 assigned users (zero-order users c"
+src/reporting/build_report.py,1.7%,named,night conversion lift,"ame people, more orders:** night conversion (+1.7%) and any-order conversion (+0.05%)"
+src/reporting/build_report.py,0.05%,named,any-order conversion lift,conversion (+1.7%) and any-order conversion (+0.05%) are not significant. Free deliver
+src/reporting/build_report.py,"42,000",matched,cust_summary.customers,"ple-ratio mismatch, balanced groups, and all 42,000 assigned users are counted, also t"
+src/reporting/build_report.py,53%,named,hold-out activity,ach RFM segment built on weeks 9–14 is about 53% active in the hold-out weeks 15–16
+src/reporting/build_report.py,21%,named,customers who ordered at night,**Who orders at night:** about 21% of customers have ordered at night
+src/reporting/build_report.py,1.7%,named,night conversion lift,"tivity, and free delivery barely changes it (+1.7%, n.s.)."
+src/reporting/build_report.py,₹25,input,fee tested,End free night delivery now** (everyone pays ₹25). It is backed by a randomised exp
+src/reporting/build_report.py,₹25,input,fee tested,the control group already measures demand at ₹25.
+src/reporting/build_report.py,₹25,input,fee tested,nd the control group already shows demand at ₹25.
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail",n Hyderabad or Gurugram if retention is near 90%. The two options are then worth ne
+src/reporting/build_report.py,"₹2,300",input,cost sheet,"assumes a closed store-night saves the whole ₹2,300."
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail",check is the new promise: act if fewer than 90% of night orders arrive within 25 m
+src/reporting/build_report.py,128,input,4 cities x 4 measures x 8 weeks,mergency today.** Over the last 8 weeks 1 of 128 weekly values left its normal rang
+src/reporting/build_report.py,90%,input,"retention assumption, or the service guardrail","off (close more), a retention clearly above 90% (test 3 stores in Bengaluru earlie"
+src/reporting/build_report.py,"₹2,300",input,cost sheet,"ng from shared day/night fixed costs. If the ₹2,300 night store cost includes costs in"
+src/reporting/build_report.py,0.031,named,largest standardised difference,"riod imbalances** (activity, tenure; |SMD| ≤ 0.031) are statistically detectable beca"
+src/reporting/figures.py,95%,input,interval level,% effect of free delivery (95% CI)
+src/reporting/figures.py,95%,input,interval level,"extra night orders from free delivery, % (95% interval)"
+src/decision/recommendations.py,3.7%,input,last-fortnight lift,"rs pay INR 25, steady-state demand response (+3.7% lift for free delivery), consolida"
+src/decision/recommendations.py,90%,input,"retention assumption, or the service guardrail","lift for free delivery), consolidation keeps 90% of demand (base case); conservativ"
+docs/DASHBOARD.md,19 pages,count,project_counts.pages = 19,y page: `docs/screenshots/`.  ## Pages  19 pages in 4 groups. The first page has a six-s
+docs/DASHBOARD.md,19 pages,count,project_counts.pages = 19,"pts/smoke_dashboard.py --ask` opens all 19 pages in Streamlit's AppTest, fails on any ex"
+docs/ARCHITECTURE.md,32 attacks,count,project_counts.ai_attacks = 32,"star schema (17 tables) 95 questions, 32 attacks  figures, PDF report, memo, slides bund"
+docs/ARCHITECTURE.md,35 steps,count,project_counts.pipeline_steps = 35,"profile (last full run)  `run_all.py`: 35 steps, 278 s with the laptop in power-saving"
+docs/ARCHITECTURE.md,measures.py 76 checks,count,project_counts.dax_checks = 76,ounts.json    │         evidence_sql.py measures.py 76 checks    │         32 recounts         │
+docs/ARCHITECTURE.md,32 recounts,count,project_counts.evidence_checks = 32,l.py measures.py 76 checks    │         32 recounts         │         claims.py: every figu
+docs/DATA_LINEAGE.md,"(76/76).
+- `ai_ass",count,project_counts.dax_checks = 76,answers and an independent DuckDB query (76/76). - `ai_assistant/engine.py` loads `dashboard/data/
+docs/RUBRIC_MAPPING.md,19 pages,count,project_counts.pages = 19,"*Dashboard** | 12 | Streamlit + Plotly, 19 pages in 4 groups (Decide / Economics / Custo"
+docs/RUBRIC_MAPPING.md,19 pages,count,project_counts.pages = 19,"creenshots/` | Verified: AppTest on all 19 pages, plus every copilot suggestion, a follo"
+docs/RUBRIC_MAPPING.md,95-question evaluation,count,project_counts.ai_questions = 95,"s ids, sandbox, grounding, cross-check, 95-question evaluation; (2) forecast: 8 models, backtest, cali"
+docs/RUBRIC_MAPPING.md,32/32 attacks,count,project_counts.ai_attacks = 32,"ports/*.pdf` | Verified: AI eval 95/95, 32/32 attacks, 5/5 sandbox, metrics recounted in pand"
+docs/RUBRIC_MAPPING.md,28 real AI errors,count,project_counts.ai_errors = 28,public link** | | **AI judgment** | 8 | 28 real AI errors with how each was caught (three of them
+docs/BI_PLATFORM_EVALUATION.md,"76 of 76 checks, including",count,project_counts.dax_checks = 76,"and the what-if   simulator. It passed 76 of 76 checks, including a zero-order store-night test.  ## Stre"
+powerbi/README.md,76 of 76 checks pass,count,project_counts.dax_checks = 76,reproduces the SQL and Python numbers (76 of 76 checks pass). > > Building the PBIX from these file
+reports/TEST_REPORT.md,19 pages,count,project_counts.pages = 19,"ipts/smoke_dashboard.py --ask`) | 19 of 19 pages, 0 problems | | Fresh clone (`scripts/v"
+reports/TEST_REPORT.md,19 pages,count,project_counts.pages = 19,ncognito window without signing in. All 19 pages loaded in anonymous session tests. The
+reports/TEST_REPORT.md,95/95 questions,count,project_counts.ai_questions = 95,"ai_assistant/eval_suite.py`, offline) | 95/95 questions; 32/32 attacks blocked; 5/5 sandbox che"
+reports/TEST_REPORT.md,32 attacks,count,project_counts.ai_attacks = 32,"| evaluation suite size and categories, 32 attacks, sandbox, LIMIT capping, provenance, FO"
+reports/TEST_REPORT.md,32 attacks,count,project_counts.ai_attacks = 32,"imits`, `test_all_sql_attacks_blocked` (32 attacks), `test_union_gets_limit`, `test_large_"
+reports/TEST_REPORT.md,32/32 attacks,count,project_counts.ai_attacks = 32,"_suite.py`, offline) | 95/95 questions; 32/32 attacks blocked; 5/5 sandbox checks blocked | |"
+reports/TEST_REPORT.md,12 slides,count,project_counts.slides = 12,"nd 1 page, reviewed by eye | | Slides | 12 slides, opened and rendered in PowerPoint with"
+reports/TEST_REPORT.md,all 27 checks,count,project_counts.sql_python_checks = 27,conciliation.py` | 4 | SQL vs pandas on all 27 checks | | `test_experiment.py` | 3 | denomina
+reports/TEST_REPORT.md,all 27 checks,count,project_counts.sql_python_checks = 27,sql_and_pandas_agree_on_every_answer` | all 27 checks match (SQL path starts from the raw tab
+reports/TEST_REPORT.md,76/76 PASS,count,project_counts.dax_checks = 76,tion (`powerbi/validate_measures.py`) | 76/76 PASS | | Copilot evaluation (`ai_assistant/e

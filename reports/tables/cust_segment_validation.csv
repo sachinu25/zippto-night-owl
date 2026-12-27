@@ -1,0 +1,7 @@
+segment,rule,customers,holdout_metric,segment_mean,comparison_mean,comparison,expected_direction,t_stat,p_value,direction_ok,p_holm,validated
+Night loyalists,3+ night orders in weeks 9-14 and at least 30% of their since-launch orders at night,3807,night_orders_h,0.7717362752823745,0.10910376246956248,all other customers,higher,46.23056183079431,0.0,True,0.0,True
+High-value regulars,top 20% by contribution margin (weeks 1-14) with 8+ orders,7572,cm_h,162.43040059706124,61.308263421606036,all other customers,higher,50.75341857216004,0.0,True,0.0,True
+Discount-sensitive,3+ orders and at least half of them discounted,1522,discount_share_h,0.17677721088435372,0.1749465741414894,all other customers,higher,0.15226860116803406,0.8790094612743143,True,0.8790094612743143,False
+Occasional night shoppers,1-2 night orders in weeks 9-14,3421,night_orders_h,0.7439345220695703,0.7717362752823745,Night loyalists,lower,-1.3618057752657406,0.17330198768826174,True,0.3466039753765235,False
+Daytime-only,"no night order in weeks 9-14, at least one day order since launch",19411,night_orders_h,0.01937046004842615,0.29788835273805836,all other customers,lower,-60.831809380478056,0.0,True,0.0,True
+Inactive since launch,no order in weeks 9-14,6267,orders_h,0.39141535024732726,1.135337083368315,all other customers,lower,-68.5196362456826,0.0,True,0.0,True

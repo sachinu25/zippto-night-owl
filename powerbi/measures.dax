@@ -1,0 +1,171 @@
+// ============================================================================================
+// Zippto Night Owl - DAX measures for the star schema in powerbi/data (see data_model.md).
+// Create a blank table "_Measures" (Enter data, one dummy column) and add each measure to it.
+// Every measure below is mirrored in powerbi/validate_measures.py, which checks the logic against
+// the validated SQL/Python answers (see validation_report.md). Formats: INR measures "#,0.00".
+// ============================================================================================
+
+// ---------------------------------------------------------------- volume
+Total Orders = COUNTROWS ( FactOrders )
+Delivered Orders = CALCULATE ( COUNTROWS ( FactOrders ), FactOrders[status] = "DELIVERED" )
+Cancelled Orders = CALCULATE ( COUNTROWS ( FactOrders ), FactOrders[status] = "CANCELLED" )
+
+// ---------------------------------------------------------------- revenue
+// Cancelled rows carry gmv = 0 (their basket is kept in FactOrders[basket_value]).
+GMV = SUM ( FactOrders[gmv] )
+Discounts = SUM ( FactOrders[discount] )
+// Refunds are attributed to the PARENT order's date, hour, city, store and arm (FactRefunds keys).
+Refund GMV = SUM ( FactRefunds[refund_amount] )
+Net GMV = [GMV] - [Refund GMV]
+Net Revenue = SUM ( FactOrders[net_revenue] )
+
+// ---------------------------------------------------------------- costs
+Rider Cost = SUM ( FactOrders[rider_cost] )
+Packaging Cost = SUM ( FactOrders[packaging_cost] )
+Variable CM = SUM ( FactOrders[variable_cm] )
+Allocated Store Cost = SUM ( FactOrders[store_cost_alloc] )
+
+// Store-nights with ZERO orders have no order row to carry their INR 2,300; FactStoreCosts keeps it as
+// unabsorbed_cost. It is added only when the filter context still contains whole store-nights:
+// all four night hours visible and no customer / experiment-group / promo filter (those split a
+// store-night's cost by order, which a zero-order night does not have). This is the same rule as
+// src/metrics/core.py:unabsorbed_cost, so allocated + unabsorbed never double counts.
+Unabsorbed Store Cost =
+VAR AllNightHours =
+    COUNTROWS ( FILTER ( VALUES ( DimHour[hour] ), DimHour[hour] < 4 ) ) = 4
+VAR OrderLevelFilter =
+    ISFILTERED ( DimCustomer ) || ISFILTERED ( DimExperimentGroup ) || ISFILTERED ( FactOrders[promo_code] )
+RETURN
+    IF ( AllNightHours && NOT OrderLevelFilter, SUM ( FactStoreCosts[unabsorbed_cost] ), 0 )
+
+Night Store Cost = [Allocated Store Cost] + [Unabsorbed Store Cost]
+// Reconciliation view (store-night grain, ignores hour / customer / group filters by design)
+Night Store Cost (store-night grain) = SUM ( FactStoreCosts[store_cost] )
+Total Operating Cost = [Rider Cost] + [Packaging Cost] + [Night Store Cost]
+
+// ---------------------------------------------------------------- margin
+Contribution Margin = [Variable CM] - [Night Store Cost]
+CM per Order = DIVIDE ( [Contribution Margin], [Delivered Orders] )
+Variable CM per Order = DIVIDE ( [Variable CM], [Delivered Orders] )
+AOV = DIVIDE ( [GMV], [Delivered Orders] )
+
+// ---------------------------------------------------------------- operations
+Night Order Share =
+DIVIDE (
+    CALCULATE ( [Delivered Orders], DimHour[period] = "Night" ),
+    CALCULATE ( [Delivered Orders], REMOVEFILTERS ( DimHour ) )
+)
+On-Time % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( FactOrders ), FactOrders[status] = "DELIVERED", FactOrders[on_time] = 1 ),
+    [Delivered Orders]
+)
+Refund Rate = DIVIDE ( [Refund GMV], [GMV] )
+
+// Of customers with >= 1 delivered order in the current context, the share with >= 2.
+// Use with DimHour[period] = "Night" and DimDate[is_post_launch] = TRUE for the official night repeat rate.
+Repeat Rate =
+VAR t =
+    ADDCOLUMNS ( VALUES ( FactOrders[customer_id] ), "@n", CALCULATE ( [Delivered Orders] ) )
+RETURN
+    DIVIDE ( COUNTROWS ( FILTER ( t, [@n] >= 2 ) ), COUNTROWS ( FILTER ( t, [@n] >= 1 ) ) )
+
+// ---------------------------------------------------------------- store-night economics
+Store-Nights = COUNTROWS ( FactStoreCosts )
+Orders per Store-Night = DIVIDE ( SUM ( FactStoreCosts[n_orders] ), [Store-Nights] )
+Break-even Orders per Store-Night =
+VAR vcm_po =
+    CALCULATE ( DIVIDE ( [Variable CM], [Delivered Orders] ), DimHour[period] = "Night" )
+RETURN
+    DIVIDE ( 2300, vcm_po )
+Store-Nights Above Break-even % =
+VAR be = [Break-even Orders per Store-Night]
+RETURN
+    DIVIDE ( COUNTROWS ( FILTER ( FactStoreCosts, FactStoreCosts[n_orders] >= be ) ), [Store-Nights] )
+
+// ---------------------------------------------------------------- experiment (assigned-user grain)
+// FactExperiment holds one row per ASSIGNED user, including users with zero orders. It is not related
+// to DimDate / DimHour: its outcomes are already "since launch" and "night". Turn off slicer
+// interactions from date/hour slicers to experiment visuals.
+Assigned Users = COUNTROWS ( FactExperiment )
+Night Orders per Assigned User = DIVIDE ( SUM ( FactExperiment[night_orders] ), [Assigned Users] )
+Night Conversion = DIVIDE ( SUM ( FactExperiment[night_converted] ), [Assigned Users] )
+Night Variable CM per Assigned User = DIVIDE ( SUM ( FactExperiment[night_variable_cm] ), [Assigned Users] )
+Total Variable CM per Assigned User = DIVIDE ( SUM ( FactExperiment[total_variable_cm] ), [Assigned Users] )
+Night AOV (experiment) = DIVIDE ( SUM ( FactExperiment[night_gmv] ), SUM ( FactExperiment[night_orders] ) )
+
+Experiment Lift % =
+VAR t = CALCULATE ( [Night Orders per Assigned User], DimExperimentGroup[experiment_group] = "free_delivery" )
+VAR c = CALCULATE ( [Night Orders per Assigned User], DimExperimentGroup[experiment_group] = "control" )
+RETURN
+    DIVIDE ( t, c ) - 1
+Margin Lift per Assigned User % =
+VAR t = CALCULATE ( [Night Variable CM per Assigned User], DimExperimentGroup[experiment_group] = "free_delivery" )
+VAR c = CALCULATE ( [Night Variable CM per Assigned User], DimExperimentGroup[experiment_group] = "control" )
+RETURN
+    DIVIDE ( t, c ) - 1
+
+// Weekly novelty view (FactExperimentWeekly: week x group; assigned_users is constant per group)
+Weekly Night Orders per User =
+DIVIDE ( SUM ( FactExperimentWeekly[night_orders] ), SUM ( FactExperimentWeekly[assigned_users] ) )
+Weekly Lift % =
+VAR t = CALCULATE ( [Weekly Night Orders per User], DimExperimentGroup[experiment_group] = "free_delivery" )
+VAR c = CALCULATE ( [Weekly Night Orders per User], DimExperimentGroup[experiment_group] = "control" )
+RETURN
+    DIVIDE ( t, c ) - 1
+// Confidence intervals and p-values are NOT recomputed in DAX: they come from the validated Python
+// readout (ExperimentResults, FactExperimentWeekly[rel_lift_ci_low/high]) and are shown as-is.
+
+// ---------------------------------------------------------------- forecast (labelled)
+Actual Night Orders = CALCULATE ( SUM ( FactForecast[value] ), FactForecast[kind] = "Actual" )
+Forecast Night Orders = CALCULATE ( SUM ( FactForecast[value] ), FactForecast[kind] = "Forecast" )
+Forecast Lower 95 = CALCULATE ( SUM ( FactForecast[lo95] ), FactForecast[kind] = "Forecast" )
+Forecast Upper 95 = CALCULATE ( SUM ( FactForecast[hi95] ), FactForecast[kind] = "Forecast" )
+
+// ---------------------------------------------------------------- what-if (HYPOTHETICAL)
+// Parameters (Modeling > New parameter > Numeric range):
+//   'Night Fee'        = GENERATESERIES ( 0, 50, 5 )        default 25
+//   'Share Free'       = GENERATESERIES ( 0, 1, 0.1 )       default 0
+//   'Night Stores'     = GENERATESERIES ( 1, 4, 1 )         default 4   (applied to the cities in the slicer)
+//   'Demand Retention' = GENERATESERIES ( 0.5, 1, 0.05 )    default 0.9 (share of demand kept if stores < 4)
+// Mirrors src/bonus/whatif.py (steady-state lift +3.67%, all four night hours, costs as observed).
+Scenario Night CM =
+VAR Fee = SELECTEDVALUE ( 'Night Fee'[Night Fee], 25 )
+VAR ShareFree = SELECTEDVALUE ( 'Share Free'[Share Free], 0 )
+VAR Stores = SELECTEDVALUE ( 'Night Stores'[Night Stores], 4 )
+VAR Ret = SELECTEDVALUE ( 'Demand Retention'[Demand Retention], 0.9 )
+VAR L = 0.0367
+RETURN
+    SUMX (
+        VALUES ( DimCity[city_key] ),
+        VAR UsersFree = CALCULATE ( [Assigned Users], DimExperimentGroup[experiment_group] = "free_delivery" )
+        VAR UsersCtrl = CALCULATE ( [Assigned Users], DimExperimentGroup[experiment_group] = "control" )
+        VAR N = UsersFree + UsersCtrl
+        VAR RateCtrl = CALCULATE ( [Night Orders per Assigned User], DimExperimentGroup[experiment_group] = "control" )
+        VAR RatePaid = RateCtrl * MAX ( 0, 1 + L * ( 25 - Fee ) / 25 )
+        VAR RateFree = RateCtrl * ( 1 + L )
+        VAR Retention = IF ( Stores < 4, Ret, 1 )
+        VAR OrdersPaid = ( 1 - ShareFree ) * N * RatePaid * Retention
+        VAR OrdersFree = ShareFree * N * RateFree * Retention
+        VAR VcmExFee =
+            CALCULATE (
+                DIVIDE ( [Variable CM] - SUM ( FactOrders[delivery_fee] ), [Delivered Orders] ),
+                DimHour[period] = "Night",
+                DimDate[is_post_launch] = TRUE (),
+                REMOVEFILTERS ( DimExperimentGroup )
+            )
+        RETURN
+            ( OrdersPaid + OrdersFree ) * VcmExFee + OrdersPaid * Fee - Stores * 56 * 2300
+    )
+Scenario vs Observed Night CM =
+[Scenario Night CM]
+    - CALCULATE ( [Contribution Margin], DimHour[period] = "Night", DimDate[is_post_launch] = TRUE () )
+
+// ---------------------------------------------------------------- narrative (dynamic text)
+Headline Narrative =
+VAR n = CALCULATE ( [CM per Order], DimHour[period] = "Night", DimDate[is_post_launch] = TRUE () )
+VAR d = CALCULATE ( [CM per Order], DimHour[period] = "Day", DimDate[is_post_launch] = TRUE () )
+RETURN
+    "Night orders earn " & FORMAT ( n, "₹#,0.00" ) & " per order vs " & FORMAT ( d, "₹#,0.00" )
+        & " by day in the current selection."
+Dynamic Title CM = "Contribution margin - " & SELECTEDVALUE ( DimCity[city], "all cities" )

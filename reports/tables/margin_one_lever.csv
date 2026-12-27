@@ -1,0 +1,13 @@
+basis,lever,unit,needed,current
+Today (half of customers free),Night orders,% more,44.183821682678,29343.0
+Today (half of customers free),Basket size,% larger,21.07252765572661,475.07597246362
+Today (half of customers free),Night fee on every order,INR more,21.521774515216578,11.577718706335412
+Today (half of customers free),Rider cost per order,% lower,37.10650778485616,58.0
+Today (half of customers free),Store cost per night,% lower,30.64409111024844,2300.0
+Today (half of customers free),Night stores (all demand kept),of 16 must go,5.0,16.0
+Everyone pays INR 25,Night orders,% more,21.47088929066443,27305.425318151374
+Everyone pays INR 25,Basket size,% larger,13.061807445658077,475.07597246362
+Everyone pays INR 25,Night fee on every order,INR more,13.340273136632263,25.0
+Everyone pays INR 25,Rider cost per order,% lower,23.00047092522804,58.0
+Everyone pays INR 25,Store cost per night,% lower,17.675748828418737,2300.0
+Everyone pays INR 25,Night stores (all demand kept),of 16 must go,3.0,16.0

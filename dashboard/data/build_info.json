@@ -1,0 +1,10 @@
+{
+  "built_at_utc": "2026-12-26 10:37 UTC",
+  "data_from": "2026-08-03",
+  "data_through": "2026-11-22",
+  "delivered_orders": 316981,
+  "launch": "2026-09-28",
+  "raw_files": 7,
+  "published": "group totals only: at least 10 orders or customers per group, no order or customer rows",
+  "source": "official Zippto Night Owl dataset v1.1, cleaned by src/cleaning/pipeline.py"
+}

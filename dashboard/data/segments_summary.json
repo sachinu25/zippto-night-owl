@@ -1,0 +1,63 @@
+{
+  "build_window": "weeks 9-14",
+  "holdout": "weeks 15-16",
+  "holdout_base_active_rate": 0.5296331138287864,
+  "profile": [
+    {
+      "segment": "Loyal night owl",
+      "customers": 1679,
+      "avg_night_orders": 4.703990470518166,
+      "avg_recency_days": 5.81119714115545,
+      "avg_night_gmv": 2226.0966944609886,
+      "total_night_cm": -179016.0127602858,
+      "promo_share": 0.17735424525180332,
+      "pct_free_delivery_arm": 0.5902322811197142,
+      "holdout_active_rate": 0.5366289458010721,
+      "holdout_orders_per_customer": 0.7617629541393687,
+      "share_of_customers": 0.1974365004703669,
+      "holdout_lift_vs_base": 1.0132088266190757
+    },
+    {
+      "segment": "Regular",
+      "customers": 3715,
+      "avg_night_orders": 2.599192462987887,
+      "avg_recency_days": 9.80242261103634,
+      "avg_night_gmv": 1237.5640242261102,
+      "total_night_cm": -204023.41342911552,
+      "promo_share": 0.18113963126749127,
+      "pct_free_delivery_arm": 0.5133243606998654,
+      "holdout_active_rate": 0.5302826379542396,
+      "holdout_orders_per_customer": 0.7617765814266487,
+      "share_of_customers": 0.43685324553151456,
+      "holdout_lift_vs_base": 1.0012263661551628
+    },
+    {
+      "segment": "At-risk",
+      "customers": 1045,
+      "avg_night_orders": 2.50622009569378,
+      "avg_recency_days": 27.810526315789474,
+      "avg_night_gmv": 1204.1782870813397,
+      "total_night_cm": -46269.473852173716,
+      "promo_share": 0.18188653451811346,
+      "pct_free_delivery_arm": 0.5416267942583732,
+      "holdout_active_rate": 0.5167464114832536,
+      "holdout_orders_per_customer": 0.737799043062201,
+      "share_of_customers": 0.12288334901222954,
+      "holdout_lift_vs_base": 0.9756686241682037
+    },
+    {
+      "segment": "Occasional",
+      "customers": 2065,
+      "avg_night_orders": 1.0,
+      "avg_recency_days": 21.858111380145278,
+      "avg_night_gmv": 470.29521065375303,
+      "total_night_cm": -37605.052158424936,
+      "promo_share": 0.19757869249394674,
+      "pct_free_delivery_arm": 0.423728813559322,
+      "holdout_active_rate": 0.5292978208232445,
+      "holdout_orders_per_customer": 0.7627118644067796,
+      "share_of_customers": 0.242826904985889,
+      "holdout_lift_vs_base": 0.9993669334549005
+    }
+  ]
+}

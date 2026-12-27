@@ -1,0 +1,37 @@
+refund_treatment,refund_label,zippto_bears_pct,city,plan_stores,plan_cm,best_stores,best_cm
+none,Official definition (refunds not deducted),22.0,Bengaluru,4,83231.7389732307,4,83231.7389732307
+none,Official definition (refunds not deducted),22.0,Mumbai,3,69914.24394814076,3,69914.24394814076
+none,Official definition (refunds not deducted),22.0,Gurugram,2,3186.128391391103,2,3186.128391391103
+none,Official definition (refunds not deducted),22.0,Hyderabad,2,14098.470540442388,2,14098.470540442388
+none,Official definition (refunds not deducted),61.0,Bengaluru,4,43212.060432703,4,43212.060432703
+none,Official definition (refunds not deducted),61.0,Mumbai,3,38837.55132322083,3,38837.55132322083
+none,Official definition (refunds not deducted),61.0,Gurugram,2,-14930.62244114597,0,0.0
+none,Official definition (refunds not deducted),61.0,Hyderabad,2,-4597.892172234919,0,0.0
+none,Official definition (refunds not deducted),100.0,Bengaluru,4,3192.381892175472,4,3192.381892175472
+none,Official definition (refunds not deducted),100.0,Mumbai,3,7760.858698300901,3,7760.858698300901
+none,Official definition (refunds not deducted),100.0,Gurugram,2,-33047.37327368304,0,0.0
+none,Official definition (refunds not deducted),100.0,Hyderabad,2,-23294.254884912167,0,0.0
+margin,Goods margin on refunded amount reversed,22.0,Bengaluru,4,55307.73651373875,4,55307.73651373875
+margin,Goods margin on refunded amount reversed,22.0,Mumbai,3,48232.354862068896,3,48232.354862068896
+margin,Goods margin on refunded amount reversed,22.0,Gurugram,2,-8865.352598596888,0,0.0
+margin,Goods margin on refunded amount reversed,22.0,Hyderabad,2,3147.4952550763846,2,3147.4952550763846
+margin,Goods margin on refunded amount reversed,61.0,Bengaluru,4,15288.057973211166,4,15288.057973211166
+margin,Goods margin on refunded amount reversed,61.0,Mumbai,3,17155.662237148965,3,17155.662237148965
+margin,Goods margin on refunded amount reversed,61.0,Gurugram,2,-26982.10343113396,0,0.0
+margin,Goods margin on refunded amount reversed,61.0,Hyderabad,2,-15548.867457600922,0,0.0
+margin,Goods margin on refunded amount reversed,100.0,Bengaluru,4,-24731.62056731648,0,0.0
+margin,Goods margin on refunded amount reversed,100.0,Mumbai,3,-13921.030387771025,0,0.0
+margin,Goods margin on refunded amount reversed,100.0,Gurugram,2,-45098.85426367106,0,0.0
+margin,Goods margin on refunded amount reversed,100.0,Hyderabad,2,-34245.23017027817,0,0.0
+full,Refunded amount fully written off,22.0,Bengaluru,4,-43695.54493355076,0,0.0
+full,Refunded amount fully written off,22.0,Mumbai,3,-28639.797352186055,0,0.0
+full,Refunded amount fully written off,22.0,Gurugram,2,-51593.330654008925,0,0.0
+full,Refunded amount fully written off,22.0,Hyderabad,2,-35678.6898475849,0,0.0
+full,Refunded amount fully written off,61.0,Bengaluru,4,-83715.2234740784,0,0.0
+full,Refunded amount fully written off,61.0,Mumbai,3,-59716.489977105986,0,0.0
+full,Refunded amount fully written off,61.0,Gurugram,2,-69710.081486546,0,0.0
+full,Refunded amount fully written off,61.0,Hyderabad,2,-54375.05256026218,0,0.0
+full,Refunded amount fully written off,100.0,Bengaluru,4,-123734.90201460599,0,0.0
+full,Refunded amount fully written off,100.0,Mumbai,3,-90793.18260202592,0,0.0
+full,Refunded amount fully written off,100.0,Gurugram,2,-87826.83231908307,0,0.0
+full,Refunded amount fully written off,100.0,Hyderabad,2,-73071.41527293943,0,0.0

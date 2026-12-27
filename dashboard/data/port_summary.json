@@ -1,0 +1,62 @@
+{
+  "routing_night": {
+    "city": "All cities",
+    "stores": 4,
+    "repeat_pairs": 20375,
+    "same_store_pct": 25.074846625766874,
+    "expected_if_random_pct": 25.009400502225787,
+    "diff_pp": 0.06544612354108525,
+    "ci_low_pp": -0.5292050990379346,
+    "ci_high_pp": 0.6600973461201051,
+    "customers_4plus": 3571,
+    "multi_store_pct": 98.87986558387006
+  },
+  "routing_day": {
+    "city": "All cities",
+    "stores": 7,
+    "repeat_pairs": 247789,
+    "same_store_pct": 14.340426734035812,
+    "expected_if_random_pct": 14.28685704412096,
+    "diff_pp": 0.05356968991485356,
+    "ci_low_pp": -0.0842169531893119,
+    "ci_high_pp": 0.19135633301901903,
+    "customers_4plus": 28694,
+    "multi_store_pct": 99.95469436119049
+  },
+  "as_if_closure": {
+    "effect_orders": 0.03804058669426958,
+    "se": 0.024993571753104002,
+    "p_value": 0.1280053665326241,
+    "baseline_orders": 0.6838453377109646,
+    "demand_kept_pct": 105.5627471003316,
+    "ci_low_pct": 98.39922664699937,
+    "ci_high_pct": 112.72626755366385,
+    "customers": 36244
+  },
+  "speed": {
+    "customers": 7496,
+    "mean_later_orders": 1.564434364994664,
+    "per_minute_pct": -0.05215346685863863,
+    "per_minute_ci_pct": [
+      -0.5761759527171874,
+      0.4718690189999101
+    ],
+    "late_effect_pct": -0.890615855633074,
+    "late_effect_ci_pct": [
+      -5.4918654884028975,
+      3.7106337771367492
+    ],
+    "min_minutes": 4.0,
+    "max_minutes": 26.0
+  },
+  "load": {
+    "on_time_pp_per_extra_order": 0.020411774279930992,
+    "ci": [
+      -0.10597871209558318,
+      0.14680226065544516
+    ],
+    "max_store_hour": 36,
+    "p99_store_hour": 25.0
+  },
+  "base_retention": 0.9
+}

@@ -1,0 +1,8 @@
+# Development, QA and CI only (not needed to run the dashboard).
+-r requirements.txt
+pytest==9.2.0
+pypdfium2==5.16.0      # render PDF pages for visual QA
+nbformat==5.11.1       # regenerate the executed notebook
+nbclient==0.11.0
+ipykernel==7.4.0
+websockets==17.4       # scripts/capture_screenshots.py (Chrome DevTools protocol)

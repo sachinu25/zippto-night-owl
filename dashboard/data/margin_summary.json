@@ -1,0 +1,33 @@
+{
+  "night15": {
+    "orders": 5317,
+    "share_pct": 18.120164945642912,
+    "basket_diff": -3.3460319839055064,
+    "basket_diff_ci": [
+      -10.024471759335556,
+      3.3324077915245436
+    ],
+    "discount_total": 318078.94,
+    "margin_cost_official": 69977.3668,
+    "margin_cost_if_zippto_pays_all": 318078.94,
+    "orders_that_must_be_extra_pct": 26.02371771431431,
+    "orders_that_must_be_extra_pct_full": 118.28962597415595,
+    "later_orders_diff": -0.10523086065679665,
+    "later_orders_diff_ci": [
+      -0.19603081364161726,
+      -0.014430907671976051
+    ]
+  },
+  "same_customer": {
+    "customers": 7740,
+    "night_basket": 474.9730259008971,
+    "day_basket": 574.3746591763438,
+    "diff": -99.40163327544676,
+    "ci": [
+      -104.46756948850981,
+      -94.3356970623837
+    ],
+    "night_users_day_aov": 574.7244886842617,
+    "other_users_day_aov": 575.4573105750345
+  }
+}

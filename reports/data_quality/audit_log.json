@@ -1,0 +1,372 @@
+[
+  {
+    "step":"0",
+    "issue":"Raw load",
+    "rows_affected":0,
+    "detection_logic":"orders.csv read as strings",
+    "action":"none",
+    "rows_before":340249,
+    "rows_after":340249,
+    "reason":"340249 raw rows, 336547 distinct order_id values"
+  },
+  {
+    "step":"1",
+    "issue":"Mixed UTC and IST timestamps",
+    "rows_affected":102224,
+    "detection_logic":"created_at matches ISO-8601 'YYYY-MM-DDTHH:MM:SSZ' (Z = UTC). All such rows come from source_system='legacy_pos' (102224); app rows are naive IST. Format\/source mismatches: 0.",
+    "action":"Converted UTC -> IST (+05:30). Naive rows kept as IST. Date rolls over where needed.",
+    "rows_before":340249,
+    "rows_after":340249,
+    "reason":"Night (00:00-04:00) and launch boundary are defined in IST; legacy UTC hours are 5.5h behind and would mis-classify night\/day and since-launch."
+  },
+  {
+    "step":"1",
+    "issue":"Unparseable \/ invalid timestamp format",
+    "rows_affected":0,
+    "detection_logic":"created_at matches neither accepted format, or fails strict parsing",
+    "action":"Would be excluded (none found)",
+    "rows_before":340249,
+    "rows_after":340249,
+    "reason":"Cannot place order in time"
+  },
+  {
+    "step":"1",
+    "issue":"Midnight-window misclassification if UTC is not converted",
+    "rows_affected":17710,
+    "detection_logic":"Compare night flag on raw clock time vs IST-converted time",
+    "action":"Night flag derived only from IST time",
+    "rows_before":340249,
+    "rows_after":340249,
+    "reason":"Without conversion 4663 raw rows would appear as 'night' orders before launch (after conversion: 1473 rows, of which 1473 are refund rows stamped parent+6h, i.e. 0 real orders) and 201 rows would flip across the 28-Sep launch boundary."
+  },
+  {
+    "step":"2",
+    "issue":"Inconsistent city spellings",
+    "rows_affected":102359,
+    "detection_logic":"Raw city not in canonical set. Variants: {\"'Bombay'\": 15687, \"'mumbai'\": 15577, \"'bengaluru '\": 11624, \"'Bangalore'\": 11578, \"'BLR'\": 11501, \"'Gurgaon'\": 9228, \"'gurugram'\": 9088, \"'hyderabad '\": 9041, \"'Hyd'\": 9035}",
+    "action":"Mapped via strip+lower+alias table (Bangalore\/BLR->Bengaluru, Bombay->Mumbai, Gurgaon->Gurugram, Hyd->Hyderabad)",
+    "rows_before":340249,
+    "rows_after":340249,
+    "reason":"Same city spelled 13 ways would split city-level metrics"
+  },
+  {
+    "step":"2",
+    "issue":"Unmappable city values",
+    "rows_affected":0,
+    "detection_logic":"city not in alias table",
+    "action":"Would fall back to store city (none found)",
+    "rows_before":340249,
+    "rows_after":340249,
+    "reason":""
+  },
+  {
+    "step":"2",
+    "issue":"Order city disagrees with store city",
+    "rows_affected":0,
+    "detection_logic":"city_clean != stores.city for the order's store_id",
+    "action":"None needed (0 found); store city is the source of truth",
+    "rows_before":340249,
+    "rows_after":340249,
+    "reason":"Consistency check"
+  },
+  {
+    "step":"3",
+    "issue":"Refunds represented as negative rows",
+    "rows_affected":10128,
+    "detection_logic":"status='REFUNDED' AND gmv<0 AND order_id ends with '-R' (the three markers agree on every row: True)",
+    "action":"Moved to a separate refunds table, linked to parent order via order_id minus '-R'; refund amount stored as positive number on the parent order",
+    "rows_before":340249,
+    "rows_after":330121,
+    "reason":"Refund rows are not orders: counting them would inflate order counts and summing them blindly would net GMV by the refund's own (6h later) timestamp"
+  },
+  {
+    "step":"4",
+    "issue":"Duplicate order rows",
+    "rows_affected":3579,
+    "detection_logic":"Same order_id appears more than once. Verified identical on all business fields after IST conversion + city normalisation (conflicting groups: 0). 1091 are byte-identical copies; 2488 are the same order re-sent with a different timestamp format (UTC vs IST) and\/or city spelling.",
+    "action":"Kept the first occurrence (lowest raw row id); removed the rest",
+    "rows_before":330121,
+    "rows_after":326542,
+    "reason":"Duplicates double-count orders, GMV and costs. A naive exact-row dedupe would miss 2488 of them."
+  },
+  {
+    "step":"4",
+    "issue":"Duplicate refund rows",
+    "rows_affected":123,
+    "detection_logic":"Same order_id appears more than once. Verified identical on all business fields after IST conversion + city normalisation (conflicting groups: 0). 42 are byte-identical copies; 81 are the same order re-sent with a different timestamp format (UTC vs IST) and\/or city spelling.",
+    "action":"Kept the first occurrence (lowest raw row id); removed the rest",
+    "rows_before":10128,
+    "rows_after":10005,
+    "reason":"Duplicates double-count orders, GMV and costs. A naive exact-row dedupe would miss 81 of them."
+  },
+  {
+    "step":"4",
+    "issue":"Duplicate rows removed (total)",
+    "rows_affected":3702,
+    "detection_logic":"orders + refund rows with repeated order_id",
+    "action":"Removed",
+    "rows_before":340249,
+    "rows_after":336547,
+    "reason":"Answer to Q10"
+  },
+  {
+    "step":"5",
+    "issue":"Test orders",
+    "rows_affected":900,
+    "detection_logic":"is_test=True OR customer_id='C_TEST_QA' OR order_id starts with 'T' (all three markers agree: True); typical GMV = INR 1.00",
+    "action":"Excluded (kept in excluded_rows with reason)",
+    "rows_before":326542,
+    "rows_after":325642,
+    "reason":"QA traffic is not customer demand"
+  },
+  {
+    "step":"5",
+    "issue":"Refunds attached to test orders",
+    "rows_affected":0,
+    "detection_logic":"parent order is a test order",
+    "action":"Excluded",
+    "rows_before":10005,
+    "rows_after":10005,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Invalid order status",
+    "rows_affected":0,
+    "detection_logic":"status not in ['CANCELLED', 'DELIVERED'] (orders) \/ REFUNDED (refunds). Observed: {'DELIVERED': 316981, 'CANCELLED': 8661}",
+    "action":"Would be excluded (none found)",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Missing delivered_minutes",
+    "rows_affected":8661,
+    "detection_logic":"delivered_minutes blank",
+    "action":"Blank only on CANCELLED rows (delivered rows missing it: 0; cancelled rows having it: 0) - expected, kept",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":"Structural missingness, not an error"
+  },
+  {
+    "step":"6",
+    "issue":"Missing mandatory fields",
+    "rows_affected":0,
+    "detection_logic":"blank\/NaN in mandatory columns: {'gmv': 0, 'discount': 0, 'delivery_fee': 0, 'promised_minutes': 0, 'order_id': 0, 'customer_id': 0, 'store_id': 0, 'rider_id': 0, 'city': 0, 'created_at': 0, 'status': 0}",
+    "action":"none needed",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Blank promo_code",
+    "rows_affected":267070,
+    "detection_logic":"promo_code empty",
+    "action":"Kept; means 'no promo' (discount is 0 on all such rows)",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":"Valid business state"
+  },
+  {
+    "step":"6",
+    "issue":"Invalid amounts",
+    "rows_affected":0,
+    "detection_logic":"gmv<=0, negative discount\/fee, discount>GMV, or discount without promo code",
+    "action":"Would be excluded (none found)",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Discount above observed promo cap (15% capped at INR 75)",
+    "rows_affected":0,
+    "detection_logic":"discount > 75",
+    "action":"Flag only",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":"Promo rule check"
+  },
+  {
+    "step":"6",
+    "issue":"GMV outliers (> Q3 + 3*IQR)",
+    "rows_affected":1662,
+    "detection_logic":"gmv > 1647.50; max = 4088.40",
+    "action":"Flagged (is_gmv_outlier) but KEPT",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":"Large baskets are plausible grocery orders (smooth right tail, no spikes, max ~INR 4.1k); removing them would bias GMV down. Sensitivity reported in DATA_AUDIT.md"
+  },
+  {
+    "step":"6",
+    "issue":"Implausible delivery times (>60 min or <=0)",
+    "rows_affected":0,
+    "detection_logic":"delivered_minutes range 4.0-27.0",
+    "action":"none needed",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Refunds without a valid parent order",
+    "rows_affected":0,
+    "detection_logic":"parent_order_id not in cleaned orders",
+    "action":"Would be excluded (none found)",
+    "rows_before":10005,
+    "rows_after":10005,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Refund > parent GMV \/ refund of non-delivered order",
+    "rows_affected":0,
+    "detection_logic":"refund_amount > parent gmv, or parent status != DELIVERED",
+    "action":"Would be excluded (none found)",
+    "rows_before":10005,
+    "rows_after":10005,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Refund timestamp differs from parent order timestamp",
+    "rows_affected":10005,
+    "detection_logic":"refund row time - parent order time: min 0 days 06:00:00, max 0 days 06:00:00",
+    "action":"Refunds attributed to the PARENT order's IST time\/city\/night flag (not the refund row's)",
+    "rows_before":10005,
+    "rows_after":10005,
+    "reason":"A night order refunded 6h later would otherwise be counted as a day refund, and refunds of 27-Sep evening orders would leak into the since-launch window"
+  },
+  {
+    "step":"6",
+    "issue":"Refund customer\/store differs from parent",
+    "rows_affected":0,
+    "detection_logic":"",
+    "action":"none needed",
+    "rows_before":10005,
+    "rows_after":10005,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Multiple refunds for one order",
+    "rows_affected":0,
+    "detection_logic":"parent_order_id repeated after dedupe",
+    "action":"Would be summed (none found)",
+    "rows_before":10005,
+    "rows_after":10005,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Broken customer_id reference",
+    "rows_affected":0,
+    "detection_logic":"customer_id not found in dimension table",
+    "action":"Would be excluded (none found)",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Broken store_id reference",
+    "rows_affected":0,
+    "detection_logic":"store_id not found in dimension table",
+    "action":"Would be excluded (none found)",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Broken rider_id reference",
+    "rows_affected":0,
+    "detection_logic":"rider_id not found in dimension table",
+    "action":"Would be excluded (none found)",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Rider \/ customer city mismatch with order city",
+    "rows_affected":0,
+    "detection_logic":"riders.city or customers.city != order city",
+    "action":"none needed",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Orders from customers without experiment assignment",
+    "rows_affected":0,
+    "detection_logic":"customer_id not in experiment_assignment",
+    "action":"none needed",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":"Every real customer is assigned (42,000 = all customers)"
+  },
+  {
+    "step":"6",
+    "issue":"Impossible timestamps",
+    "rows_affected":0,
+    "detection_logic":"IST time outside 16-week window [2026-08-03 00:00:00 , 2026-11-23 00:00:00) or before customer signup",
+    "action":"Would be excluded (none found)",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"6",
+    "issue":"Night orders before launch \/ at non-night-enabled stores (after IST fix)",
+    "rows_affected":0,
+    "detection_logic":"hour<4 and (date<28-Sep or store night_enabled=False)",
+    "action":"none found after timezone fix",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":"Confirms the UTC->IST conversion: night demand appears only after launch and only at night stores"
+  },
+  {
+    "step":"6",
+    "issue":"Delivery fee inconsistent with fee policy",
+    "rows_affected":0,
+    "detection_logic":"Observed policy: day fee 15; night fee 25 (control) \/ 0 (free_delivery)",
+    "action":"none found - experiment treatment was applied exactly as assigned",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":"Confirms treatment compliance (no crossover)"
+  },
+  {
+    "step":"6",
+    "issue":"NIGHT15 promo used outside night window",
+    "rows_affected":0,
+    "detection_logic":"",
+    "action":"none found",
+    "rows_before":325642,
+    "rows_after":325642,
+    "reason":""
+  },
+  {
+    "step":"7",
+    "issue":"Cancelled orders",
+    "rows_affected":8661,
+    "detection_logic":"status='CANCELLED'",
+    "action":"Kept in orders_clean (needed for experiment sensitivity) but excluded from the delivered analysis population",
+    "rows_before":325642,
+    "rows_after":316981,
+    "reason":"Primary population = delivered orders"
+  },
+  {
+    "step":"7",
+    "issue":"FINAL cleaned delivered orders (Q1)",
+    "rows_affected":316981,
+    "detection_logic":"",
+    "action":"",
+    "rows_before":340249,
+    "rows_after":316981,
+    "reason":"Raw rows -> refunds split -> dedupe -> tests removed -> delivered only"
+  }
+]

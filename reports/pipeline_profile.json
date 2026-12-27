@@ -1,0 +1,251 @@
+{
+  "total_seconds": 109.1,
+  "peak_rss_mb": 1039.0,
+  "steps": [
+    {
+      "step": 1,
+      "name": "cleaning pipeline + audit log",
+      "seconds": 7.02,
+      "rss_mb": 453.1,
+      "status": "ok"
+    },
+    {
+      "step": 2,
+      "name": "unit economics + store-night allocation",
+      "seconds": 0.86,
+      "rss_mb": 360.5,
+      "status": "ok"
+    },
+    {
+      "step": 3,
+      "name": "DuckDB database (raw + SQL cleaning views)",
+      "seconds": 4.58,
+      "rss_mb": 484.4,
+      "status": "ok"
+    },
+    {
+      "step": 4,
+      "name": "12 answers: SQL vs pandas reconciliation",
+      "seconds": 2.67,
+      "rss_mb": 647.7,
+      "status": "ok"
+    },
+    {
+      "step": 5,
+      "name": "experiment readout",
+      "seconds": 4.1,
+      "rss_mb": 455.8,
+      "status": "ok"
+    },
+    {
+      "step": 6,
+      "name": "advanced experiment science (HTE, contamination, evidence)",
+      "seconds": 1.21,
+      "rss_mb": 596.9,
+      "status": "ok"
+    },
+    {
+      "step": 7,
+      "name": "experiment robustness (shuffles, specifications, peeking, steady state)",
+      "seconds": 6.0,
+      "rss_mb": 495.8,
+      "status": "ok"
+    },
+    {
+      "step": 8,
+      "name": "unit-economics deep dive + cleaning impact",
+      "seconds": 3.18,
+      "rss_mb": 1039.0,
+      "status": "ok"
+    },
+    {
+      "step": 9,
+      "name": "profitability intelligence engine",
+      "seconds": 0.62,
+      "rss_mb": 694.9,
+      "status": "ok"
+    },
+    {
+      "step": 10,
+      "name": "margin drivers (order size, NIGHT15, single levers)",
+      "seconds": 0.79,
+      "rss_mb": 709.9,
+      "status": "ok"
+    },
+    {
+      "step": 11,
+      "name": "spillover",
+      "seconds": 2.11,
+      "rss_mb": 704.2,
+      "status": "ok"
+    },
+    {
+      "step": 12,
+      "name": "night segmentation (RFM)",
+      "seconds": 0.16,
+      "rss_mb": 806.2,
+      "status": "ok"
+    },
+    {
+      "step": 13,
+      "name": "customer intelligence (validated segments, cohorts, clustering)",
+      "seconds": 1.07,
+      "rss_mb": 680.5,
+      "status": "ok"
+    },
+    {
+      "step": 14,
+      "name": "churn: out-of-time model and no-churn benchmark",
+      "seconds": 4.65,
+      "rss_mb": 517.2,
+      "status": "ok"
+    },
+    {
+      "step": 15,
+      "name": "forecast: daily, city, hourly + backtest",
+      "seconds": 0.34,
+      "rss_mb": 774.2,
+      "status": "ok"
+    },
+    {
+      "step": 16,
+      "name": "what-if scenarios + presets",
+      "seconds": 1.47,
+      "rss_mb": 822.9,
+      "status": "ok"
+    },
+    {
+      "step": 17,
+      "name": "city recommendation engine",
+      "seconds": 0.79,
+      "rss_mb": 769.6,
+      "status": "ok"
+    },
+    {
+      "step": 18,
+      "name": "decision risk: refunds, sampling noise, pilot design, cost of waiting",
+      "seconds": 1.5,
+      "rss_mb": 864.9,
+      "status": "ok"
+    },
+    {
+      "step": 19,
+      "name": "demand portability: routing, as-if closures, speed, load",
+      "seconds": 1.39,
+      "rss_mb": 602.0,
+      "status": "ok"
+    },
+    {
+      "step": 20,
+      "name": "forecast validation, 4-week scenarios, capacity",
+      "seconds": 0.54,
+      "rss_mb": 859.1,
+      "status": "ok"
+    },
+    {
+      "step": 21,
+      "name": "weekly risk monitor and trip-wires",
+      "seconds": 0.32,
+      "rss_mb": 748.7,
+      "status": "ok"
+    },
+    {
+      "step": 22,
+      "name": "evidence recounted in SQL from the raw file",
+      "seconds": 1.13,
+      "rss_mb": 704.4,
+      "status": "ok"
+    },
+    {
+      "step": 23,
+      "name": "headline facts: one register of the quoted numbers",
+      "seconds": 0.04,
+      "rss_mb": 545.8,
+      "status": "ok"
+    },
+    {
+      "step": 24,
+      "name": "metric definitions doc",
+      "seconds": 0.0,
+      "rss_mb": 545.8,
+      "status": "ok"
+    },
+    {
+      "step": 25,
+      "name": "dashboard data bundle",
+      "seconds": 31.67,
+      "rss_mb": 963.0,
+      "status": "ok"
+    },
+    {
+      "step": 26,
+      "name": "data validation framework",
+      "seconds": 3.81,
+      "rss_mb": 919.5,
+      "status": "ok"
+    },
+    {
+      "step": 27,
+      "name": "Power BI star-schema export",
+      "seconds": 3.78,
+      "rss_mb": 997.9,
+      "status": "ok"
+    },
+    {
+      "step": 28,
+      "name": "Power BI DAX measure validation (emulated vs SQL/Python)",
+      "seconds": 12.81,
+      "rss_mb": 1010.9,
+      "status": "ok"
+    },
+    {
+      "step": 29,
+      "name": "AI copilot evaluation suite (offline, guard, sandbox)",
+      "seconds": 1.8,
+      "rss_mb": 727.2,
+      "status": "ok"
+    },
+    {
+      "step": 30,
+      "name": "project counts quoted in the documents",
+      "seconds": 2.41,
+      "rss_mb": 727.5,
+      "status": "ok"
+    },
+    {
+      "step": 31,
+      "name": "report figures",
+      "seconds": 3.46,
+      "rss_mb": 752.9,
+      "status": "ok"
+    },
+    {
+      "step": 32,
+      "name": "PDF report + CFO memo PDF",
+      "seconds": 1.45,
+      "rss_mb": 774.9,
+      "status": "ok"
+    },
+    {
+      "step": 33,
+      "name": "slide deck with speaker notes",
+      "seconds": 0.52,
+      "rss_mb": 759.5,
+      "status": "ok"
+    },
+    {
+      "step": 34,
+      "name": "every figure in the documents and slides checked against the tables",
+      "seconds": 0.76,
+      "rss_mb": 731.3,
+      "status": "ok"
+    },
+    {
+      "step": 35,
+      "name": "refresh dashboard bundle with final reports and PDFs",
+      "seconds": 0.08,
+      "rss_mb": 731.3,
+      "status": "ok"
+    }
+  ]
+}

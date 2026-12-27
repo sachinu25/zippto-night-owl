@@ -1,0 +1,64 @@
+# --- competition data and anything with one row per order or customer: never committed
+data/*
+!data/README.md
+*.duckdb
+*.duckdb.wal
+id_key.txt
+**/orders.parquet
+**/experiment_users.parquet
+**/customer_features.parquet
+**/night_segments.parquet
+**/*top_customers*
+powerbi/data/
+# dashboard/data holds group totals and result tables only, and IS committed (the hosted dashboard needs it)
+
+# --- synthetic demo output (python scripts/run_demo.py)
+demo_output/
+
+# --- secrets
+.env
+*.key
+.streamlit/secrets.toml
+
+# --- python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# --- run logs
+reports/logs/
+
+# Private exports, local environments and generated QA runs
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.log
+*.zip
+*.pbix
+*.sqlite*
+*.db
+*.xlsx
+*.parquet
+!/dashboard/data/order_totals.parquet
+!/dashboard/data/customer_counts.parquet
+!/dashboard/data/store_nights.parquet
+!/dashboard/data/store_night_pnl.parquet
+**/customers.csv
+**/orders.csv
+**/riders.csv
+**/stores.csv
+**/experiment_assignment.csv
+**/cost_sheet.json
+**/cost_rider_by_hour.csv
+reports/test_results.xml
+reports/test_report.txt
+reports/release_audit.json
+reports/fresh_clone_check.json
